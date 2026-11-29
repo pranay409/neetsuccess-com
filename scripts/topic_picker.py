@@ -24,6 +24,37 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODEL = "claude-haiku-4-5-20251001"
 
 
+# Each NEET site has its own angle, so the 7 sites stop writing the same chapter on the
+# same day (on 29 Nov 2026 five of them all wrote about photosynthesis).
+SITE_FOCUS = {
+    "neetaspirant.com": "first-attempt NEET aspirants in Class 11-12: clear concept explainers of NCERT chapters, with examples and common doubts",
+    "neetdropper.com": "NEET droppers and repeaters: one-year plans, how to fix weak chapters, revision and mock-test strategy for a second attempt",
+    "neet2027.org": "the NEET 2027 batch: month-by-month plans, syllabus coverage, chapter priority and timetables for students writing NEET in 2027",
+    "neet2028.org": "students writing NEET in 2028 (now in Class 11): building strong basics early, Class 11 chapters, habits and long-term planning",
+    "neetsuccess.com": "scoring strategy: time management in the exam, avoiding silly mistakes, how toppers-style revision works, mock test analysis, last-month plans",
+    "neetexam.org": "facts about the NEET exam itself: pattern, marking scheme, chapter weightage, previous-year question trends and high-yield question practice",
+    "neetgov.com": "getting a government medical college seat: state-wise cutoffs, counselling rounds, quotas, fees, bonds and college choices",
+}
+OTHER_SITES = [d for d in SITE_FOCUS]
+
+
+def other_sites_recent_titles(domain, per_site=12):
+    """Recent titles on our other NEET sites (public articles.json). Never fails the run."""
+    import urllib.request
+    out = []
+    for d in OTHER_SITES:
+        if d == domain:
+            continue
+        try:
+            with urllib.request.urlopen(f"https://{d}/articles.json", timeout=8) as r:
+                items = json.loads(r.read().decode("utf-8", "ignore"))
+            items = sorted(items, key=lambda a: str(a.get("date", "")), reverse=True)
+            out += [a["title"] for a in items[:per_site] if a.get("title")]
+        except Exception:
+            pass
+    return out
+
+
 def _norm(text):
     return re.sub(r"[^a-z0-9]+", "", str(text).lower())
 
@@ -79,6 +110,11 @@ def _new_topic_from_claude(topics, published, site_name, domain):
     sample = [_title_of(t) for t in topics[:15]]
     subjects = sorted({t.get("subject") for t in topics if isinstance(t, dict) and t.get("subject")})
     recent = published[-200:]
+    focus = SITE_FOCUS.get(domain.replace("www.", ""))
+    focus_text = f"This site's focus is {focus}. The new title must clearly fit this focus.\n\n" if focus else ""
+    others = other_sites_recent_titles(domain.replace("www.", "")) if focus else []
+    others_text = ("Our sister sites recently covered these. Do NOT pick the same chapter or topic as any of them:\n"
+                   + json.dumps(others, ensure_ascii=False, indent=1) + "\n\n") if others else ""
     prompt = f"""You plan articles for the website {domain} ({site_name}).
 Typical topics on this site:
 {json.dumps(sample, ensure_ascii=False, indent=1)}
@@ -86,7 +122,7 @@ Typical topics on this site:
 Titles ALREADY published (do not repeat or closely overlap any of them):
 {json.dumps(recent, ensure_ascii=False, indent=1)}
 
-Suggest ONE new article title for the same audience that a student would really search
+{focus_text}{others_text}Suggest ONE new article title for the same audience that a student would really search
 on Google. It must cover a different angle, chapter, question or problem from all of the
 published titles. Keep it specific and under 90 characters.
 {"Pick its subject from: " + ", ".join(subjects) if subjects else ""}
