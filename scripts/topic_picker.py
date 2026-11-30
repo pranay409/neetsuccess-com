@@ -55,6 +55,28 @@ def other_sites_recent_titles(domain, per_site=12):
     return out
 
 
+# Chapter words used to make sure a new title is not on the same chapter as a sister
+# site's recent post (the prompt alone was not always followed, e.g. 30 Nov 2026).
+CHAPTER_WORDS = [
+    "photosynthe", "respiration", "genetic", "mendel", "inheritance", "evolution", "reproduct",
+    "gametogenesis", "cell cycle", "cell division", "biomolecule", "enzyme", "plant growth",
+    "ecolog", "ecosystem", "biodiversity", "digestion", "breathing", "circulation", "excretion",
+    "locomotion", "neural", "hormone", "endocrine", "biotechnolog", "human health", "microbe",
+    "morpholog", "anatomy", "kingdom", "taxonom", "thermodynamic", "kinematic", "rotational",
+    "circular motion", "gravitation", "oscillation", "waves", "electrostatic", "current electricity",
+    "magnetism", "electromagnetic", "optics", "photoelectric", "photon", "atoms", "nuclei",
+    "semiconductor", "fluid", "laws of motion", "work energy", "equilibrium", "electrochemi",
+    "chemical kinetics", "solutions", "hydrocarbon", "aldehyde", "amine", "coordination",
+    "p-block", "s-block", "d-block", "periodic", "chemical bonding", "mole concept", "redox",
+    "haloalkane", "alcohol", "polymer", "molecular basis",
+]
+
+
+def _chapters(title):
+    t = str(title).lower()
+    return {w for w in CHAPTER_WORDS if w in t}
+
+
 def _norm(text):
     return re.sub(r"[^a-z0-9]+", "", str(text).lower())
 
@@ -129,7 +151,7 @@ published titles. Keep it specific and under 90 characters.
 
 Reply with JSON only: {{"title": "...", "subject": "..."}}"""
 
-    for _ in range(3):
+    for attempt in range(5):
         msg = client.messages.create(
             model=MODEL, max_tokens=200,
             messages=[{"role": "user", "content": prompt}],
@@ -141,6 +163,11 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
         data = json.loads(m.group(0))
         title = data.get("title", "").strip()
         if not title or _norm(title) in {_norm(p) for p in published}:
+            continue
+        clash = _chapters(title) & set().union(*[_chapters(o) for o in others]) if others else set()
+        if clash and attempt < 4:  # last try: accept rather than fail the day's post
+            print(f"Rejected '{title}': sister site covered {', '.join(sorted(clash))} recently.")
+            prompt += f"\n\nDo not use '{title}': that chapter ({', '.join(sorted(clash))}) was just covered on a sister site. Pick a different chapter."
             continue
         subject = data.get("subject") or (subjects[0] if subjects else "Strategy")
         return title, subject

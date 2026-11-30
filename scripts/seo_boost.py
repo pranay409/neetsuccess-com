@@ -208,6 +208,11 @@ def refresh_after_publish(article_html, canonical_url):
     try:
         ensure_key_file()
         html = add_related(article_html, canonical_url)
+        try:
+            import faq_schema
+            html = faq_schema.add_faq_schema(html)
+        except Exception as e:
+            print(f"faq_schema: skipped ({e})")
         llms()
         try:
             import insta  # only on sites with an Instagram hub
@@ -232,6 +237,9 @@ if __name__ == "__main__":
         print("related links added:", related())
     if cmd == "all":
         ensure_key_file()
+    if cmd == "faq":
+        import faq_schema
+        print("FAQ data added:", len(faq_schema.run()))
     if cmd == "indexnow-new":
         indexnow_new()
     if cmd == "indexnow-all":
