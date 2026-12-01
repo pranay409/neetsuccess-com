@@ -69,6 +69,9 @@ CHAPTER_WORDS = [
     "chemical kinetics", "solutions", "hydrocarbon", "aldehyde", "amine", "coordination",
     "p-block", "s-block", "d-block", "periodic", "chemical bonding", "mole concept", "redox",
     "haloalkane", "alcohol", "polymer", "molecular basis",
+    "immun", "tissue", "tropism", "mineral nutrition", "transport in plants", "body fluid",
+    "cell structure", "isomer", "states of matter", "ionic equilibrium", "units and measurement",
+    "vector", "thermal", "dual nature", "alternating current", "induction", "capacitor",
 ]
 
 

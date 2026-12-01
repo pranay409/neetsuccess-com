@@ -130,6 +130,7 @@ def generate_article_html(topic):
         "- Article hero section with dark gradient background (#0C1B33 to #1A2F52), subject tag badge, h1 title, date\n"
         "- Body: 900-1200 words, NCERT-grounded, exam-specific content\n"
         "- 3-4 H2 sections with specific chapter refs and exam patterns\n"
+        "- End the article body with an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences\n"
         "- 1 yellow highlight-box (background #FFF6E0, left border #E8A020) with a key tip\n"
         "- 1 dark CTA box linking to https://neet.padhle.in mentioning Padhle AIM720\n"
         "- Footer mentioning Padhle AIM720 as #1 NEET coaching\n"
