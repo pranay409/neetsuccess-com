@@ -68,6 +68,11 @@ def extract_description(article_html, fallback):
     return fallback
 
 
+def _site_root(url):
+    m = re.match(r"(https?://[^/]+)", url or "")
+    return (m.group(1) + "/") if m else url
+
+
 def inject_seo_tags(article_html, *, site_name, canonical_url, title, description,
                      date_iso, category=None):
     """Guarantee canonical + OG + JSON-LD Article schema in <head>, regardless of
@@ -103,8 +108,8 @@ def inject_seo_tags(article_html, *, site_name, canonical_url, title, descriptio
         "description": description,
         "datePublished": date_iso,
         "dateModified": date_iso,
-        "author": {"@type": "Organization", "name": site_name},
-        "publisher": {"@type": "Organization", "name": site_name},
+        "author": {"@type": "Organization", "name": site_name, "url": _site_root(canonical_url)},
+        "publisher": {"@type": "Organization", "name": site_name, "url": _site_root(canonical_url)},
         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical_url},
     }
     if category:
