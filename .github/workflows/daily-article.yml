@@ -10,6 +10,8 @@ on:
 jobs:
   generate-article:
     runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Kolkata  # dates on posts follow Indian time
     permissions:
       contents: write
     steps:
