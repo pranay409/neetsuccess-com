@@ -150,6 +150,7 @@ Titles ALREADY published (do not repeat or closely overlap any of them):
 {focus_text}{others_text}Suggest ONE new article title for the same audience that a student would really search
 on Google. It must cover a different angle, chapter, question or problem from all of the
 published titles. Keep it specific and under 90 characters.
+NEET UG is only multiple-choice (180 questions, 4 marks each, 720 total): never suggest titles about long-answer or 'X-mark' questions.
 {"Pick its subject from: " + ", ".join(subjects) if subjects else ""}
 
 Reply with JSON only: {{"title": "...", "subject": "..."}}"""

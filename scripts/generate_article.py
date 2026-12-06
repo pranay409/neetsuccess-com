@@ -121,6 +121,7 @@ def generate_article_html(topic):
         f"Slug: {slug}\n"
         f"Date: {today}\n\n"
         "Requirements:\n"
+        "- Facts to keep right: NEET UG is a multiple-choice paper of 180 questions (4 marks for a right answer, minus 1 for a wrong one, 720 total); it has no long-answer or 'X-mark' questions. Do not invent dates, seat numbers, cutoffs or student counts: if a number changes every year, say so and point students to the official NTA, MCC or NMC notices.\n"
         f"- Title tag: {title} | NEETSuccess\n"
         "- Add a compelling 140-155 char meta description\n"
         f"- Canonical URL: https://neetsuccess.com/{slug}.html\n"
