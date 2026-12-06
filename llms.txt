@@ -11,6 +11,7 @@ Independent study guidance from neetsuccess.com. For structured coaching, see Pa
 
 ## All Articles
 
+- [Logarithms in NEET Chemistry: Solve pH, Ka, and Rate Law Problems Fast](https://neetsuccess.com/logarithms-in-neet-chemistry-solve-ph-ka-and-rate-law-problems-fast.html): Master logarithms for NEET Chemistry: solve pH, Ka, and rate law problems in seconds with NCERT-grounded strategies.
 - [Numerical Accuracy in Physics for NEET: Avoid Unit Conversion Mistakes](https://neetsuccess.com/numerical-accuracy-in-physics-for-neet-avoid-unit-conversion-mistakes.html): Master numerical accuracy in physics for NEET. Learn critical unit conversion techniques to avoid costly mistakes in exams. Expert tips for 180+ marks.
 - [F-Block Elements for NEET: Lanthanides, Actinides & Exam Patterns](https://neetsuccess.com/f-block-elements-for-neet-lanthanides-actinides-exam-patterns.html): Master F-Block Elements (Lanthanides & Actinides) for NEET. Learn exam patterns, key reactions, properties & scoring strategies.
 - [Thermochemistry for NEET: Enthalpy Calculations and Exam Shortcuts](https://neetsuccess.com/thermochemistry-for-neet-enthalpy-calculations-and-exam-shortcuts.html): Master NEET thermochemistry with enthalpy calculations, Hess's law shortcuts, and exam-specific strategies. NCERT-grounded tips to score 180+.
