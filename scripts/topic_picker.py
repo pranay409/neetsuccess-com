@@ -161,12 +161,21 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
             messages=[{"role": "user", "content": prompt}],
         )
         text = msg.content[0].text
-        m = re.search(r"\{.*\}", text, re.S)
-        if not m:
+        start = text.find("{")
+        if start < 0:
             continue
-        data = json.loads(m.group(0))
+        try:  # read only the first JSON object; the model sometimes adds a second one or notes after it
+            data, _ = json.JSONDecoder().raw_decode(text[start:])
+        except ValueError:
+            continue
+        if not isinstance(data, dict):
+            continue
         title = data.get("title", "").strip()
         if not title or _norm(title) in {_norm(p) for p in published}:
+            continue
+        if re.search(r"\b\d+\s*-?\s*marks?\s+(question|answer)", title, re.I) or re.search(r"long[- ]answer|short[- ]answer", title, re.I):
+            print(f"Rejected '{title}': NEET has only MCQs (no X-mark or long-answer questions).")
+            prompt += f"\n\nDo not use '{title}': NEET has only 4-mark MCQs, never 'X-mark' or long-answer questions."
             continue
         clash = _chapters(title) & set().union(*[_chapters(o) for o in others]) if others else set()
         if clash and attempt < 4:  # last try: accept rather than fail the day's post
