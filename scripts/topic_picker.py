@@ -128,6 +128,15 @@ def _is_used(topic, used_norm):
     return False
 
 
+def own_recent_titles(n=20):
+    """This site's newest titles (articles.json is newest first)."""
+    try:
+        with open(os.path.join(ROOT, "articles.json"), encoding="utf-8") as f:
+            return [a["title"] for a in json.load(f)[:n] if a.get("title")]
+    except Exception:
+        return []
+
+
 def _new_topic_from_claude(topics, published, site_name, domain):
     import anthropic
 
@@ -181,6 +190,11 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
         if clash and attempt < 4:  # last try: accept rather than fail the day's post
             print(f"Rejected '{title}': sister site covered {', '.join(sorted(clash))} recently.")
             prompt += f"\n\nDo not use '{title}': that chapter ({', '.join(sorted(clash))}) was just covered on a sister site. Pick a different chapter."
+            continue
+        own = _chapters(title) & set().union(set(), *[_chapters(o) for o in own_recent_titles()])
+        if own and attempt < 4:  # this site wrote the same chapter in its last 20 posts
+            print(f"Rejected '{title}': this site covered {', '.join(sorted(own))} recently.")
+            prompt += f"\n\nDo not use '{title}': this site already wrote about {', '.join(sorted(own))} recently. Pick a different chapter."
             continue
         subject = data.get("subject") or (subjects[0] if subjects else "Strategy")
         return title, subject
