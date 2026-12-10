@@ -132,6 +132,7 @@ def generate_article_html(topic):
         "- Body: 900-1200 words, NCERT-grounded, exam-specific content\n"
         "- 3-4 H2 sections with specific chapter refs and exam patterns\n"
         "- End the article body with an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences\n"
+        "- Include exactly one summary table in the body (an HTML <table> with a <thead> header row and 3-6 rows), e.g. key terms vs meaning, formula vs use, or common mistake vs fix; style it inline: border-collapse:collapse; width:100%; cells with padding:8px and border:1px solid #ddd. Only facts you are sure of. If you add any <img>, give it a descriptive alt text\n"
         "- 1 yellow highlight-box (background #FFF6E0, left border #E8A020) with a key tip\n"
         "- 1 dark CTA box linking to https://neet.padhle.in mentioning Padhle AIM720\n"
         "- Footer mentioning Padhle AIM720 as #1 NEET coaching\n"
