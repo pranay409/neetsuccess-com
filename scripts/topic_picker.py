@@ -72,6 +72,8 @@ CHAPTER_WORDS = [
     "immun", "tissue", "tropism", "mineral nutrition", "transport in plants", "body fluid",
     "cell structure", "isomer", "states of matter", "ionic equilibrium", "units and measurement",
     "vector", "thermal", "dual nature", "alternating current", "induction", "capacitor",
+    "carbohydrate", "lipid", "amino acid", "protein", "nucleic acid", "muscle", "skeletal",
+    "animal husbandry", "pigment", "homeostasis", "thermoregulation",
 ]
 
 
