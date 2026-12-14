@@ -209,6 +209,11 @@ def refresh_after_publish(article_html, canonical_url):
         ensure_key_file()
         html = add_related(article_html, canonical_url)
         try:
+            import sister_links  # one topic link to a sister site, only when a chapter matches
+            html = sister_links.add_for_new(html, canonical_url)
+        except Exception as e:
+            print(f"sister_links: skipped ({e})")
+        try:
             import faq_schema
             html = faq_schema.add_faq_schema(html)
         except Exception as e:
