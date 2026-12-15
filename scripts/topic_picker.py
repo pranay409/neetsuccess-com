@@ -61,7 +61,7 @@ CHAPTER_WORDS = [
     "photosynthe", "respiration", "genetic", "mendel", "inheritance", "evolution", "reproduct",
     "gametogenesis", "cell cycle", "cell division", "biomolecule", "enzyme", "plant growth",
     "ecolog", "ecosystem", "biodiversity", "digestion", "breathing", "circulation", "excretion",
-    "locomotion", "neural", "hormone", "endocrine", "biotechnolog", "human health", "microbe",
+    "locomotion", "neural", "hormone", "hormonal", "endocrine", "biotechnolog", "human health", "microbe",
     "morpholog", "anatomy", "kingdom", "taxonom", "thermodynamic", "kinematic", "rotational",
     "circular motion", "gravitation", "oscillation", "waves", "electrostatic", "current electricity",
     "magnetism", "electromagnetic", "optics", "photoelectric", "photon", "atoms", "nuclei",
@@ -73,13 +73,18 @@ CHAPTER_WORDS = [
     "cell structure", "isomer", "states of matter", "ionic equilibrium", "units and measurement",
     "vector", "thermal", "dual nature", "alternating current", "induction", "capacitor",
     "carbohydrate", "lipid", "amino acid", "protein", "nucleic acid", "muscle", "skeletal",
-    "animal husbandry", "pigment", "homeostasis", "thermoregulation",
+    "animal husbandry", "pigment", "homeostasis", "thermoregulation", "prokaryot", "organelle",
+    "cell membrane", "coordination compound",
 ]
+# Different words for the same chapter (15 Dec 2026: neetaspirant "Prokaryotic vs Eukaryotic
+# Cells" and neetexam "Cell Structure: Organelles" went out on the same morning).
+SAME_CHAPTER = {"prokaryot": "cell structure", "organelle": "cell structure", "cell membrane": "cell structure",
+                "endocrine": "hormone", "hormonal": "hormone"}
 
 
 def _chapters(title):
     t = str(title).lower()
-    return {w for w in CHAPTER_WORDS if w in t}
+    return {SAME_CHAPTER.get(w, w) for w in CHAPTER_WORDS if w in t}
 
 
 def _norm(text):
@@ -162,7 +167,7 @@ Titles ALREADY published (do not repeat or closely overlap any of them):
 on Google. It must cover a different angle, chapter, question or problem from all of the
 published titles. Keep it specific and under 90 characters.
 NEET UG is only multiple-choice (180 questions, 4 marks each, 720 total): never suggest titles about long-answer or 'X-mark' questions.
-Only use chapters in the current NEET UG syllabus (NCERT Class 11-12). Animal behaviour / ethology is NOT in it.
+Only use chapters in the current NEET UG syllabus (NCERT Class 11-12). Animal behaviour / ethology and apoptosis are NOT chapters in it.
 {"Pick its subject from: " + ", ".join(subjects) if subjects else ""}
 
 Reply with JSON only: {{"title": "...", "subject": "..."}}"""
@@ -189,9 +194,9 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
             print(f"Rejected '{title}': NEET has only MCQs (no X-mark or long-answer questions).")
             prompt += f"\n\nDo not use '{title}': NEET has only 4-mark MCQs, never 'X-mark' or long-answer questions."
             continue
-        if re.search(r"animal behavio|ethology|imprinting|classical conditioning|operant conditioning", title, re.I):
-            print(f"Rejected '{title}': animal behaviour / ethology is not in the NEET UG syllabus.")
-            prompt += f"\n\nDo not use '{title}': animal behaviour (ethology) is not in the current NEET UG syllabus. Pick an NCERT chapter."
+        if re.search(r"apoptosis|programmed cell death|animal behavio|ethology|imprinting|classical conditioning|operant conditioning", title, re.I):
+            print(f"Rejected '{title}': not a chapter in the NEET UG syllabus.")
+            prompt += f"\n\nDo not use '{title}': it is not a chapter in the current NEET UG syllabus. Pick an NCERT chapter."
             continue
         clash = _chapters(title) & set().union(*[_chapters(o) for o in others]) if others else set()
         if clash and attempt < 4:  # last try: accept rather than fail the day's post
