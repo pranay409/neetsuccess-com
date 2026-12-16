@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numerical Traps in Electrostatics: Avoid These 10 Mistakes in NEET | NEETSuccess</title>
+    <meta name="description" content="Master 10 critical numerical traps in electrostatics for NEET. Learn where students slip up and secure more marks on Physics questions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9fafb;
+        }
+
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #e5e7eb;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #0C1B33;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #0C1B33;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0C1B33 0%, #1A2F52 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .subject-badge {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .article-date {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        article {
+            background-color: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-top: -2rem;
+            position: relative;
+            z-index: 10;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        article p {
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        h2 {
+            color: #0C1B33;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.6rem;
+            border-bottom: 2px solid #E8A020;
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            color: #1A2F52;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .highlight-box {
+            background-color: #FFF6E0;
+            border-left: 4px solid #E8A020;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            font-weight: 500;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+
+        table thead {
+            background-color: #0C1B33;
+            color: white;
+        }
+
+        table th, table td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+
+        table tr:hover {
+            background-color: #f0f0f0;
+        }
+
+        .cta-box {
+            background-color: #0C1B33;
+            color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .cta-box h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .cta-box a {
+            display: inline-block;
+            background-color: #E8A020;
+            color: #0C1B33;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            margin-top: 1rem;
+        }
+
+        .cta-box a:hover {
+            background-color: #d4951a;
+        }
+
+        footer {
+            background-color: #0C1B33;
+            color: white;
+            padding: 2rem;
+            margin-top: 3rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #E8A020;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+
+            article {
+                padding: 1.5rem;
+            }
+
+            table {
+                font-size: 0.85rem;
+            }
+
+            table th, table td {
+                padding: 8px;
+            }
+        }
+    </style>
+<link rel="canonical" href="https://neetsuccess.com/numerical-traps-in-electrostatics-avoid-these-10-mistakes-in-neet.html">
+<meta property="og:title" content="Numerical Traps in Electrostatics: Avoid These 10 Mistakes in NEET">
+<meta property="og:description" content="Master 10 critical numerical traps in electrostatics for NEET. Learn where students slip up and secure more marks on Physics questions.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://neetsuccess.com/numerical-traps-in-electrostatics-avoid-these-10-mistakes-in-neet.html">
+<meta property="og:site_name" content="NEETSuccess">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Numerical Traps in Electrostatics: Avoid These 10 Mistakes in NEET">
+<meta name="twitter:description" content="Master 10 critical numerical traps in electrostatics for NEET. Learn where students slip up and secure more marks on Physics questions.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Numerical Traps in Electrostatics: Avoid These 10 Mistakes in NEET", "description": "Master 10 critical numerical traps in electrostatics for NEET. Learn where students slip up and secure more marks on Physics questions.", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "publisher": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://neetsuccess.com/numerical-traps-in-electrostatics-avoid-these-10-mistakes-in-neet.html"}, "articleSection": "Physics"}</script>
+<script type="application/ld+json" id="padhle-faq-schema">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When should I use Coulomb's constant k versus permittivity ε₀?", "acceptedAnswer": {"@type": "Answer", "text": "Use k = 9 × 10⁹ N·m²/C² when applying Coulomb's law directly: F = kq₁q₂/r² or E = kq/r². Use ε₀ ≈ 8.85 × 10⁻¹² when dealing with electric flux and Gauss's law, or when the formula is explicitly written in terms of ε₀, such as C = ε₀A/d for a parallel-plate capacitor. The two are related by k = 1/(4πε₀), but do not confuse them in a single calculation."}}, {"@type": "Question", "name": "How do I know when to add electric fields as vectors versus when to add their magnitudes?", "acceptedAnswer": {"@type": "Answer", "text": "Always treat the electric field as a vector and add component-wise. Add magnitudes only if you have already confirmed that the fields point in the same direction. If two charges are symmetrically placed and you are finding the field at a point on their perpendicular bisector, the perpendicular components cancel and only the parallel components add—you must draw this out or use geometry to verify, never just add magnitudes."}}, {"@type": "Question", "name": "In a problem with a charged conductor and an external electric field, do I include the field inside the conductor?", "acceptedAnswer": {"@type": "Answer", "text": "No. By definition, the electric field inside a conductor in electrostatic equilibrium is zero. All charges reside on the surface. If the problem states the system is in equilibrium, the field inside the conductor is zero; this is covered in the NCERT chapter Electric Charges and Fields under the topic of conductors."}}, {"@type": "Question", "name": "If a capacitor is connected to a battery and I insert a dielectric, does the charge increase or stay the same?", "acceptedAnswer": {"@type": "Answer", "text": "The charge increases. When a dielectric is inserted while the capacitor remains connected to the battery at a fixed voltage, the capacitance increases by a factor κ, and since Q = CV, the charge also increases by a factor κ. If you disconnect the battery first and then insert the dielectric, the charge stays constant and the voltage decreases."}}, {"@type": "Question", "name": "Can potential difference ever be negative?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, potential difference is a signed quantity. If a point B is at a lower potential than point A, then V_B − V_A is negative. However, the potential energy of a positive charge moving to lower potential decreases, and work is done by the field, which is positive. Always be careful to track signs and understand what the question is asking: potential, potential difference, or change in potential energy?"}}]}</script>
+</head>
+<body>
+<!-- padhle-insta-top --><div style="background:linear-gradient(90deg,#962FBF,#D62976,#FA7E1E);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;line-height:1.4;text-align:center;padding:8px 12px"><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#fff;text-decoration:none;font-weight:600">&#128247; Follow @neetchanakya on Instagram</a><span style="opacity:.7"> &nbsp;·&nbsp; </span><a href="/ig/" style="color:#fff;text-decoration:underline">Reel notes</a></div><div style="max-width:800px;margin:20px auto 0;padding:0 24px;font-family:-apple-system,sans-serif;font-size:0.88rem;color:#6b7280;">By <a href="https://neet.padhle.in" style="color:#E8A020;text-decoration:none;font-weight:600;">Arjun Mehta</a> &middot; 📅 December 17, 2026</div>
+    <header>
+        <nav>
+            <div class="logo">NEETSuccess</div>
+            <ul>
+                <li><a href="/strategy.html">Strategy</a></li>
+                <li><a href="/motivation.html">Motivation</a></li>
+                <li><a href="/best-neet-coaching-2025.html">Coaching</a></li>
+                <li><a href="/resources.html">Resources</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-container">
+            <span class="subject-badge">Physics</span>
+            <h1>Numerical Traps in Electrostatics: Avoid These 10 Mistakes in NEET</h1>
+            <p class="article-date">December 17, 2026</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <article>
+            <p>Electrostatics questions in NEET Physics often involve tricky numerical calculations where a single wrong step can flip your answer. With 45 Physics questions in the full NEET UG paper and only 180 minutes total, you have roughly 4 minutes per question on average—calculators are not allowed, so speed and accuracy are both critical. Electrostatics, covered in NCERT's <em>Electric Charges and Fields</em> and <em>Electrostatic Potential and Capacitance</em> chapters, appears frequently with numerical problems that test both conceptual understanding and computational precision.</p>
+
+            <p>This article walks you through 10 common numerical traps that students fall into, how to spot them, and how to avoid losing marks on what should be straightforward problems.</p>
+
+            <h2>Understanding NEET's Scoring Structure</h2>
+            <p>In NEET UG, every correct answer awards 4 marks and every wrong one deducts 1 mark, for a total of 720 marks across 180 questions. Physics carries 45 questions, so a single error in an electrostatics problem costs you 5 marks relative to a correct answer—a swing of 1.4% of your Physics score. The more numerically intensive topics are, the more students rush and make careless mistakes. Electrostatics, being formula-heavy and requiring careful handling of powers of 10 and unit conversions, is a hotbed for such errors.</p>
+
+            <h2>Trap 1: Confusing Coulomb's Constant and Permittivity</h2>
+            <p>Many students mix up k (Coulomb's constant, approximately 9 × 10⁹ N·m²/C²) with ε₀ (permittivity of free space, approximately 8.85 × 10⁻¹² C²/N·m²). They are related: k = 1 / (4πε₀), but using one instead of the other will make your answer wrong by a factor of 4π. Always check whether your formula uses k or ε₀. The NCERT chapters <em>Electric Charges and Fields</em> clearly state Coulomb's law as F = k·q₁·q₂/r², so use k directly in that form unless your problem explicitly involves ε₀.</p>
+
+            <h2>Trap 2: Forgetting to Square the Distance</h2>
+            <p>Coulomb's law and electric field formulas both have r² in the denominator. A rushed student might write r instead of r² and get an answer 100 times larger or smaller (if r is in centimeters). Always double-check: does your formula have r in the denominator, or r²? Write the formula from memory, then verify it against NCERT.</p>
+
+            <h2>Trap 3: Unit Conversion Errors</h2>
+            <p>NEET problems often mix centimeters, millimeters, and meters. If two charges are 10 cm apart and you forget to convert to 0.1 m, your r becomes 100 times too large, making r² wrong by 10,000 times. Write down the conversion explicitly: 10 cm = 10 × 10⁻² m = 0.1 m. Do this step on paper, never in your head when speed-testing.</p>
+
+            <highlight-box style="background-color: #FFF6E0; border-left: 4px solid #E8A020; padding: 1.5rem; margin: 1.5rem 0; border-radius: 4px;">
+                <p><strong>Key Tip:</strong> Always convert all distances to SI units (meters) and all charges to Coulombs before substituting into formulas. Write the unit conversion as a separate line in your working.</p>
+            </highlight-box>
+
+            <h2>Trap 4: Mixing up Charge Sign and Magnitude</h2>
+            <p>When calculating electric field or force, the sign of the charge determines direction, but the magnitude of the field depends on the absolute value of the charge. If a problem asks for "the magnitude of the electric field at a point," you must report |E|, not a negative value. Conversely, if it asks for "the force on a charge," sign matters—it tells you direction. Read the question carefully: does it ask for magnitude (always positive) or force (which can be negative, indicating direction)?</p>
+
+            <h2>Trap 5: Applying Superposition Without Vector Addition</h2>
+            <p>When two or more charges create fields at a point, you must add the field vectors, not just add the magnitudes. If two equal charges are equidistant from a point and symmetrically placed, components cancel. Many students add |E₁| + |E₂| instead of properly resolving components and adding vectors. Sketch a diagram, resolve each field into x and y components, add them, then find the magnitude and direction of the resultant.</p>
+
+            <h2>Trap 6: Confusing Potential and Electric Field</h2>
+            <p>Electric potential V (in volts) is a scalar; electric field E (in N/C or V/m) is a vector. For a point charge, E = kq/r² and V = kq/r. Notice the difference: E has r² in the denominator, V has r. If you use the electric field formula to find potential, your answer will be dimensionally wrong and numerically off. The NCERT chapter <em>Electrostatic Potential and Capacitance</em> carefully distinguishes these; review the definitions side by side.</p>
+
+            <h2>Trap 7: Forgetting Charge in the Potential Difference Formula</h2>
+            <p>Work done on a charge in an electric field is W = qV, not just W = V. If the problem gives you potential and asks for work, you must multiply by the charge. Many students write W = V and lose marks. Always include the charge q in work-related calculations.</p>
+
+            <h2>Trap 8: Misapplying the Capacitance Formula</h2>
+            <p>Capacitance is C = ε₀A/d (or with a dielectric, C = κε₀A/d). Students often forget that it depends on the geometry—area and separation—and not on voltage or charge directly. If a problem asks "how does capacitance change if voltage doubles?" the answer is "it doesn't"—capacitance is geometry-dependent, not voltage-dependent. If charge or voltage doubles, the relationship Q = CV tells you how charge changes, but C remains constant for a fixed capacitor.</p>
+
+            <h2>Trap 9: Ignoring the Effect of Dielectrics</h2>
+            <p>When a dielectric is inserted into a capacitor, the capacitance increases by a factor of κ (the dielectric constant), so C_new = κ·C_original. The charge stored increases to Q_new = κ·Q_original (if the capacitor remains connected to a battery at fixed voltage). But if the capacitor is isolated (disconnected), charge stays constant and voltage drops: V_new = V_original / κ. Many students forget whether the capacitor is connected or isolated, leading to opposite answers. Always identify the boundary condition first.</p>
+
+            <h2>Trap 10: Arithmetic and Powers-of-10 Errors</h2>
+            <p>With large numbers like 9 × 10⁹ and tiny numbers like 8.85 × 10⁻¹², power-of-10 mistakes are rampant. When multiplying and dividing, handle powers separately: (9 × 10⁹) × (2 × 10⁻⁶) = (9 × 2) × 10^(9−6) = 18 × 10³ = 1.8 × 10⁴. Write out the step-by-step power arithmetic. Do not rely on mental shortcuts; with no calculators, written working is your safety net.</p>
+
+            <h2>Common Mistakes and Fixes: Quick Reference</h2>
+            <table style="border-collapse: collapse; width: 100%;">
+                <thead>
+                    <tr style="background-color: #0C1B33; color: white;">
+                        <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Mistake</th>
+                        <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Why It Happens</th>
+                        <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Quick Fix</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: #f9fafb;">
+                        <td style="padding: 12px; border: 1px solid #ddd;">Using r instead of r² in Coulomb's law</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Careless reading or rushed substitution</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Write F = kq₁q₂/r² clearly; underline r²</td>
+                    </tr>
+                    <tr style="background-color: white;">
+                        <td style="padding: 12px; border: 1px solid #ddd;">Not converting cm to m before calculation</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Assumes given units match SI</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Always convert and write: 10 cm = 0.1 m</td>
+                    </tr>
+                    <tr style="background-color: #f9fafb;">
+                        <td style="padding: 12px; border: 1px solid #ddd;">Adding field magnitudes instead of vectors</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Forgetting that field is a vector</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Resolve into components, add x and y separately</td>
+                    </tr>
+                    <tr style="background-color: white;">
+                        <td style="padding: 12px; border: 1px solid #ddd;">Using E = kq/r² for potential instead of V = kq/r</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Confusing field and potential formulas</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Memorize: V has r, E has r²; E is vector, V is scalar</td>
+                    </tr>
+                    <tr style="background-color: #f9fafb;">
+                        <td style="padding: 12px; border: 1px solid #ddd;">Forgetting the charge q in work formula W = qV</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Focusing only on potential, not on work</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Always ask: does the formula need q? Yes for work.</td>
+                    </tr>
+                    <tr style="background-color: white;">
+                        <td style="padding: 12px; border: 1px solid #ddd;">Not identifying whether capacitor is connected or isolated</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Overlooking boundary conditions</td>
+                        <td style="padding: 12px; border: 1px solid #ddd;">Read the problem; note if battery stays connected or is removed</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>Study Strategy for Electrostatics Numericals</h2>
+            <p>Work through NCERT examples and end-of-chapter problems in <em>Electric Charges and Fields</em> and <em>Electrostatic Potential and Capacitance</em> at least twice. The first time, understand the concepts; the second time, focus on identifying which formula applies and checking units and signs. Write down standard values (k ≈ 9 × 10⁹, ε₀ ≈ 8.85 × 10⁻¹², e ≈ 1.6 × 10⁻¹⁹) on a practice sheet so you can look them up during timed practice—this reduces mental load and prevents mis-recall errors.</p>
+
+            <p>When practicing, time yourself strictly: allocate about 2–3 minutes per numerical electrostatics problem in mock tests. If you consistently exceed that, slow down your mental arithmetic by practicing powers-of-10 manipulations separately. Never skip the "check your answer" step: does the sign make sense? Is the magnitude reasonable compared to the given values?</p>
+
+            <div class="cta-box">
+                <h3>Accelerate Your NEET Physics Preparation</h3>
+                <p>Master electrostatics, mechanics, and all core NEET Physics topics with structured lessons and thousands of numericals.</p>
+                <a href="https://neet.padhle.in">Join Padhle AIM720 Today</a>
+            </div>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <h3>When should I use Coulomb's constant k versus permittivity ε₀?</h3>
+            <p>Use k = 9 × 10⁹ N·m²/C² when applying Coulomb's law directly: F = kq₁q₂/r² or E = kq/r². Use ε₀ ≈ 8.85 × 10⁻¹² when dealing with electric flux and Gauss's law, or when the formula is explicitly written in terms of ε₀, such as C = ε₀A/d for a parallel-plate capacitor. The two are related by k = 1/(4πε₀), but do not confuse them in a single calculation.</p>
+
+            <h3>How do I know when to add electric fields as vectors versus when to add their magnitudes?</h3>
+            <p>Always treat the electric field as a vector and add component-wise. Add magnitudes only if you have already confirmed that the fields point in the same direction. If two charges are symmetrically placed and you are finding the field at a point on their perpendicular bisector, the perpendicular components cancel and only the parallel components add—you must draw this out or use geometry to verify, never just add magnitudes.</p>
+
+            <h3>In a problem with a charged conductor and an external electric field, do I include the field inside the conductor?</h3>
+            <p>No. By definition, the electric field inside a conductor in electrostatic equilibrium is zero. All charges reside on the surface. If the problem states the system is in equilibrium, the field inside the conductor is zero; this is covered in the NCERT chapter <em>Electric Charges and Fields</em> under the topic of conductors.</p>
+
+            <h3>If a capacitor is connected to a battery and I insert a dielectric, does the charge increase or stay the same?</h3>
+            <p>The charge increases. When a dielectric is inserted while the capacitor remains connected to the battery at a fixed voltage, the capacitance increases by a factor κ, and since Q = CV, the charge also increases by a factor κ. If you disconnect the battery first and then insert the dielectric, the charge stays constant and the voltage decreases.</p>
+
+            <h3>Can potential difference ever be negative?</h3>
+            <p>Yes, potential difference is a signed quantity. If a point B is at a lower potential than point A, then V_B − V_A is negative. However, the potential energy of a positive charge moving to lower potential decreases, and work is done by the field, which is positive. Always be careful to track signs and understand what the question is asking: potential, potential difference, or change in potential energy?</p>
+        </article>
+    </div>
+
+    <!-- padhle-related --><nav aria-label="Related articles" style="max-width:760px;margin:32px auto;padding:0 20px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div style="font-size:18px;font-weight:700;margin-bottom:8px;color:#1F1F1F">Related articles</div><ul style="margin:0;padding-left:18px;font-size:16px;line-height:1.5"><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-circular-motion-avoid-these-5-mistakes-in-neet.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Circular Motion: Avoid These 5 Mistakes in NEET</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/photometry-and-intensity-for-neet-numerical-problems-and-exam-shortcut.html" style="color:#C2410C;text-decoration:none">Photometry and Intensity for NEET: Numerical Problems and Exam Shortcuts</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/image-formation-in-mirrors-and-lenses-for-neet-sign-convention-mistake.html" style="color:#C2410C;text-decoration:none">Image Formation in Mirrors and Lenses for NEET: Sign Convention Mistakes That Cost Marks</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/harmonic-motion-and-waves-for-neet-common-numerical-errors-and-time-sh.html" style="color:#C2410C;text-decoration:none">Harmonic Motion and Waves for NEET: Common Numerical Errors and Time Shortcuts</a></li></ul></nav>
+<!-- padhle-insta --><div style="max-width:760px;margin:24px auto;padding:14px 18px;border-radius:12px;background:#fff;border:1px solid #F1E3D6;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box"><span style="font-size:15px;color:#1F1F1F">Short NEET reels by <b>NEET Chanakya</b> on Instagram</span><span><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#C2410C;font-weight:600;text-decoration:none;margin-right:14px">Follow @neetchanakya</a><a href="/ig/" style="color:#C2410C;font-weight:600;text-decoration:none">Reel notes</a></span></div>
+<footer>
+        <p>NEETSuccess is powered by <a href="https://neet.padhle.in">Padhle AIM720</a>, the #1 NEET coaching platform in India.</p>
+        <p>&copy; 2026 NEETSuccess. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+<!-- padhle-tracker --><script>(function(){var E="https://padhle-blog-tracker.lovable.app/api/public/track";var s=location.hostname.replace(/^www\./,"");var v="anon";try{v=localStorage.getItem("pt_vid");if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("pt_vid",v)}}catch(e){}function send(d){d.site=s;d.path=location.pathname;d.visitor_id=v;d.referrer=document.referrer||"";var b=JSON.stringify(d);try{if(navigator.sendBeacon&&navigator.sendBeacon(E,b))return}catch(e){}try{fetch(E,{method:"POST",body:b,keepalive:true,headers:{"Content-Type":"text/plain"}})}catch(e){}}send({event:"view"});document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a&&/(^|\.)padhle\.in$/i.test(a.hostname)){send({event:"click",target:a.href})}},true)})();</script>
+</body>
+</html>
