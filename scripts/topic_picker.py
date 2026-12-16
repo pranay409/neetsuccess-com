@@ -75,11 +75,19 @@ CHAPTER_WORDS = [
     "carbohydrate", "lipid", "amino acid", "protein", "nucleic acid", "muscle", "skeletal",
     "animal husbandry", "pigment", "homeostasis", "thermoregulation", "prokaryot", "organelle",
     "cell membrane", "coordination compound",
+    "thermochem", "enthalpy", "hess", "bone", "joint", "skeleton", "nervous", "neuron", "synap",
+    "glycolysis", "krebs", "heart", "circulatory",
 ]
 # Different words for the same chapter (15 Dec 2026: neetaspirant "Prokaryotic vs Eukaryotic
 # Cells" and neetexam "Cell Structure: Organelles" went out on the same morning).
 SAME_CHAPTER = {"prokaryot": "cell structure", "organelle": "cell structure", "cell membrane": "cell structure",
-                "endocrine": "hormone", "hormonal": "hormone"}
+                "endocrine": "hormone", "hormonal": "hormone",
+                # 16 Dec 2026: neet2028 + neetsuccess both posted Thermochemistry; bones/muscles repeated within 2 days
+                "thermochem": "thermodynamic", "enthalpy": "thermodynamic", "hess": "thermodynamic",
+                "bone": "locomotion", "joint": "locomotion", "skeleton": "locomotion", "skeletal": "locomotion",
+                "muscle": "locomotion", "nervous": "neural", "neuron": "neural", "synap": "neural",
+                "glycolysis": "respiration", "krebs": "respiration", "heart": "circulation", "body fluid": "circulation",
+                "circulatory": "circulation"}
 
 
 def _chapters(title):
@@ -190,7 +198,7 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
         title = data.get("title", "").strip()
         if not title or _norm(title) in {_norm(p) for p in published}:
             continue
-        if re.search(r"\b\d+\s*-?\s*marks?\s+(question|answer)", title, re.I) or re.search(r"long[- ]answer|short[- ]answer", title, re.I):
+        if re.search(r"\b\d+\s*-?\s*marks?\b", title, re.I) or re.search(r"long[- ]answer|short[- ]answer", title, re.I):
             print(f"Rejected '{title}': NEET has only MCQs (no X-mark or long-answer questions).")
             prompt += f"\n\nDo not use '{title}': NEET has only 4-mark MCQs, never 'X-mark' or long-answer questions."
             continue
