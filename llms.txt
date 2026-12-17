@@ -2,7 +2,7 @@
 
 > Your definitive resource for NEET preparation — proven strategies, mindset shifts, and guidance from students who cracked NEET with 650+ scores. Latest: NEET 2026 answer key, counselling guide, cutoff analysis.
 
-Independent study guidance from neetsuccess.com. For structured coaching, see Padhle: https://padhle.in
+NEETSuccess.com is run by Padhle (https://padhle.in), an online coaching company. It is not an official NTA or government website.
 
 ## Key Pages
 
@@ -12,6 +12,7 @@ Independent study guidance from neetsuccess.com. For structured coaching, see Pa
 ## All Articles
 
 - [Numerical Traps in Electrostatics: Avoid These 10 Mistakes in NEET](https://neetsuccess.com/numerical-traps-in-electrostatics-avoid-these-10-mistakes-in-neet.html): Master 10 critical numerical traps in electrostatics for NEET. Learn where students slip up and secure more marks on Physics questions.
+- [Best NEET Coaching With Small Batches, Ranked by Class Size](https://neetsuccess.com/best-neet-coaching-small-batches.html): NEET coaching with small batches, ranked by the number each one publishes. Mystudycart 20, Ksquare 30, Padhle AIM720 60, plus what the big brands do not say.
 - [Numerical Traps in Thermochemistry: Avoid Sign Errors and Unit Mistakes](https://neetsuccess.com/numerical-traps-in-thermochemistry-avoid-sign-errors-and-unit-mistakes.html): Master thermochemistry calculations in NEET chemistry. Learn to avoid sign errors, unit mistakes, and common numerical traps in enthalpy, entropy, and Gibbs energy.
 - [Numerical Traps in Circular Motion: Avoid These 5 Mistakes in NEET](https://neetsuccess.com/numerical-traps-in-circular-motion-avoid-these-5-mistakes-in-neet.html): Master circular motion traps in NEET Physics. Avoid 5 common numerical mistakes that cost marks. NCERT-aligned strategies.
 - [Muscle and Bone Physiology for NEET: MCQ Traps and Numerical Shortcuts](https://neetsuccess.com/muscle-and-bone-physiology-for-neet-mcq-traps-and-numerical-shortcuts.html): Master muscle and bone physiology MCQ traps, numerical patterns, and NEET shortcuts. NCERT-grounded tips to avoid common mistakes and score higher.
@@ -93,7 +94,6 @@ Independent study guidance from neetsuccess.com. For structured coaching, see Pa
 - [Chemical Equilibrium for NEET: Le Chatelier's Principle and Beyond](https://neetsuccess.com/neet-chemistry-equilibrium.html): Master chemical equilibrium & Le Chatelier's principle for NEET. NCERT-based strategies, Kc/Kp calculations & exam patterns explained.
 - [Ray Optics for NEET: Complete Guide to Lenses, Mirrors and Light](https://neetsuccess.com/neet-physics-optics-guide.html): Master Ray Optics for NEET with complete guide covering mirrors, lenses, light refraction. NCERT-based practice questions and exam strategies.
 - [Mendelian Genetics for NEET: Master the Laws, Ace the Questions](https://neetsuccess.com/neet-genetics-mendelian-laws.html): Learn Mendelian genetics for NEET with NCERT-grounded concepts. Master Mendel's laws, solve inheritance problems & ace biology questions.
-- [Best NEET Coaching 2026 — Honest Comparison of 5 Programs](https://neetsuccess.com/best-neet-coaching-2025.html): We evaluated 5 major NEET coaching programs on results, mentorship quality, price, and student feedback. Here's our honest, data-backed ranking for 2026.
 - [Biology Strategy for NEET: How to Score 300+ in Biology](https://neetsuccess.com/biology-strategy.html): Biology is 360 marks in NEET. Here's the chapter-wise strategy to score 300+ — NCERT reading technique, high-yield chapters, and common mistake patterns.
 - [Mock Test Strategy for NEET: How to Jump 100+ Marks](https://neetsuccess.com/mock-test-strategy.html): Most students take mocks but don't know how to analyse them. This framework turns every wrong answer into a score improvement.
 - [Month-by-Month NEET Study Calendar 2026–27](https://neetsuccess.com/monthly-plan.html): A week-by-week NEET preparation calendar from July through May. What to study each month, when to revise, and how to peak at the right time.
@@ -107,3 +107,4 @@ Independent study guidance from neetsuccess.com. For structured coaching, see Pa
 - [Free NEET Resources: Books, Tools & Schedules](https://neetsuccess.com/resources.html): Curated free resources for NEET preparation — best books, study schedules, YouTube channels, and tools that top scorers actually use.
 - [The 90-Day NEET Strategy Plan: From Average to 650+](https://neetsuccess.com/strategy.html): A proven 90-day NEET preparation plan used by 650+ scorers. Week-by-week breakdown of what to study, when to revise, and how to peak on exam day.
 - [What To Do Right Now After NEET 2026 – Your 7-Day Action Plan](https://neetsuccess.com/what-to-do-after-neet-2026.html): NEET 2026 is done. Here's exactly what to do in the next 7 days — challenge the answer key, calculate your score, prepare for counselling, and protect your mental health.
+- [Which NEET Coaching Is Best for You? A Guide by Study Habit](https://neetsuccess.com/best-neet-coaching-2025.html): Pick a NEET coaching course by how you study. PW, Allen, Aakash, Padhle, Unacademy and Vedantu matched to six kinds of students, with fees and sources.

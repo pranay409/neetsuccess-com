@@ -134,7 +134,7 @@ def rebuild_sitemap(manifest, domain, path="sitemap.xml"):
     ]
     for a in manifest:
         entries.append(
-            f"  <url>\n    <loc>{_xml_escape(a['url'])}</loc>\n    <lastmod>{a['date']}</lastmod>\n"
+            f"  <url>\n    <loc>{_xml_escape(a['url'])}</loc>\n    <lastmod>{a.get('updated') or a['date']}</lastmod>\n"
             f"    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>"
         )
     xml = (

@@ -102,7 +102,7 @@ def llms():
         t = re.search(r"<title>(.*?)</title>", idx, re.S | re.I)
         d = re.search(r'<meta name="description" content="([^"]*)"', idx, re.I)
         head = f"# {(t.group(1).strip() if t else dom)}\n\n> {(d.group(1) if d else '')}\n\n" \
-               f"Independent study guidance from {dom}. For structured coaching, see Padhle: https://padhle.in"
+               f"{dom} is run by Padhle (https://padhle.in), an online coaching company. It is not an official NTA, CBSE or government website."
     arts = sorted(manifest(), key=lambda a: a.get("date", ""), reverse=True)
     lines = [head, "", "## Key Pages", "", f"- [Home](https://{dom}/)", f"- [All articles](https://{dom}/articles.html)", "",
              "## All Articles", ""]

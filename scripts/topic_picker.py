@@ -23,6 +23,13 @@ from datetime import datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODEL = "claude-haiku-4-5-20251001"
 
+# 17 Dec 2026: comparison, fee and coaching-review articles are written by hand from each provider's
+# own page (category "Comparative"). The daily writer must not choose them, because it invents fees.
+BLOCKED_TOPIC = re.compile(
+    r"\bcoaching\b|\bvs\.? (?:allen|aakash|pw|physics wallah|unacademy|vedantu|byju|padhle)"
+    r"|aim720|yodd?ha|vijay batch|\bpadhle\b|\ballen\b|\baakash\b|unacademy|vedantu|physics wallah|\bbyju"
+    r"|\bbatch(?:es)? (?:fee|for|details)|best (?:online )?(?:batch|course|platform|app|institute|test series)", re.I)
+
 
 # Each NEET site has its own angle, so the 7 sites stop writing the same chapter on the
 # same day (on 29 Nov 2026 five of them all wrote about photosynthesis).
@@ -174,6 +181,7 @@ Titles ALREADY published (do not repeat or closely overlap any of them):
 {focus_text}{others_text}Suggest ONE new article title for the same audience that a student would really search
 on Google. It must cover a different angle, chapter, question or problem from all of the
 published titles. Keep it specific and under 90 characters.
+Never suggest a title about coaching institutes, their courses or fees, brands, or comparisons between them.
 NEET UG is only multiple-choice (180 questions, 4 marks each, 720 total): never suggest titles about long-answer or 'X-mark' questions.
 Only use chapters in the current NEET UG syllabus (NCERT Class 11-12). Animal behaviour / ethology and apoptosis are NOT chapters in it.
 {"Pick its subject from: " + ", ".join(subjects) if subjects else ""}
@@ -216,6 +224,10 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
             print(f"Rejected '{title}': this site covered {', '.join(sorted(own))} recently.")
             prompt += f"\n\nDo not use '{title}': this site already wrote about {', '.join(sorted(own))} recently. Pick a different chapter."
             continue
+        if BLOCKED_TOPIC.search(title):
+            print(f"Rejected '{title}': comparison and coaching articles are written by hand.")
+            prompt += f"\n\nDo not use '{title}': no titles about coaching institutes, their courses or fees, brands, or comparisons between them."
+            continue
         subject = data.get("subject") or (subjects[0] if subjects else "Strategy")
         return title, subject
     raise RuntimeError("Could not get a fresh topic from Claude")
@@ -223,6 +235,7 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
 
 def pick_topic(topics, site_name, domain):
     """Return an unpublished topic in the same shape as the TOPICS list items."""
+    topics = [t for t in topics if not BLOCKED_TOPIC.search(_title_of(t))] or topics
     published = published_titles()
     used = {_norm(t) for t in published}
 
