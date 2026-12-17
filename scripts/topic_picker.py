@@ -31,6 +31,20 @@ BLOCKED_TOPIC = re.compile(
     r"|\bbatch(?:es)? (?:fee|for|details)|best (?:online )?(?:batch|course|platform|app|institute|test series)", re.I)
 
 
+# 17 Dec 2026: checked against the official NEET UG 2026 syllabus (NMC notice, 22 Dec 2025):
+# https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf
+# These old NCERT chapters are not in it, and the sites had posted about 20 articles on them.
+# Update this list when the NEET UG 2027 syllabus comes out.
+NOT_IN_SYLLABUS = re.compile(
+    r"apoptosis|programmed cell death|animal behavio|ethology|imprinting|classical conditioning|operant conditioning"
+    r"|surface chemistry|adsorption|colloid|solid state|crystal (?:system|lattice|defect)|unit cell|states of matter|gaseous state"
+    r"|\bs[- ]block|alkali(?:ne)? (?:earth )?metal|polymers?\b|everyday life|metallurg|isolation of elements|environmental chem"
+    r"|digestion|digestive|alimentary|mineral nutrition|nitrogen (?:cycle|fixation)|transport in plants|transpiration|water potential|translocation in plants"
+    r"|asexual|vegetative propagation|reproduction in organisms|animal husbandry|poultry|fisher(?:y|ies)|apiculture|bee-?keeping|plant breeding"
+    r"|tissue culture|single cell protein|food production|environmental issues|pollution|greenhouse effect|ozone (?:layer|depletion)|thermoregulation"
+    r"|doppler|transistor|radioactiv|cyclotron|potentiometer|communication systems?|heat engine|carnot|refrigerator", re.I)
+
+
 # Each NEET site has its own angle, so the 7 sites stop writing the same chapter on the
 # same day (on 29 Nov 2026 five of them all wrote about photosynthesis).
 SITE_FOCUS = {
@@ -183,7 +197,7 @@ on Google. It must cover a different angle, chapter, question or problem from al
 published titles. Keep it specific and under 90 characters.
 Never suggest a title about coaching institutes, their courses or fees, brands, or comparisons between them.
 NEET UG is only multiple-choice (180 questions, 4 marks each, 720 total): never suggest titles about long-answer or 'X-mark' questions.
-Only use chapters in the current NEET UG syllabus (NCERT Class 11-12). Animal behaviour / ethology and apoptosis are NOT chapters in it.
+Only use chapters in the current NEET UG syllabus (NCERT Class 11-12). Animal behaviour / ethology and apoptosis are NOT chapters in it. These old chapters are NOT in it either: solid state, states of matter, surface chemistry and colloids, s-block, hydrogen, metallurgy, polymers, chemistry in everyday life, environmental chemistry, digestion, mineral nutrition, transport in plants, reproduction in organisms, food production and animal husbandry, environmental issues, communication systems, transistors, Doppler effect, radioactivity.
 {"Pick its subject from: " + ", ".join(subjects) if subjects else ""}
 
 Reply with JSON only: {{"title": "...", "subject": "..."}}"""
@@ -210,7 +224,7 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
             print(f"Rejected '{title}': NEET has only MCQs (no X-mark or long-answer questions).")
             prompt += f"\n\nDo not use '{title}': NEET has only 4-mark MCQs, never 'X-mark' or long-answer questions."
             continue
-        if re.search(r"apoptosis|programmed cell death|animal behavio|ethology|imprinting|classical conditioning|operant conditioning", title, re.I):
+        if NOT_IN_SYLLABUS.search(title):
             print(f"Rejected '{title}': not a chapter in the NEET UG syllabus.")
             prompt += f"\n\nDo not use '{title}': it is not a chapter in the current NEET UG syllabus. Pick an NCERT chapter."
             continue
@@ -235,7 +249,7 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
 
 def pick_topic(topics, site_name, domain):
     """Return an unpublished topic in the same shape as the TOPICS list items."""
-    topics = [t for t in topics if not BLOCKED_TOPIC.search(_title_of(t))] or topics
+    topics = [t for t in topics if not BLOCKED_TOPIC.search(_title_of(t)) and not NOT_IN_SYLLABUS.search(_title_of(t))] or topics
     published = published_titles()
     used = {_norm(t) for t in published}
 
