@@ -11,6 +11,7 @@ NEETSuccess.com is run by Padhle (https://padhle.in), an online coaching company
 
 ## All Articles
 
+- [Numerical Traps in Chemical Kinetics: Rate Law and Half-Life Mistakes](https://neetsuccess.com/numerical-traps-in-chemical-kinetics-rate-law-and-half-life-mistakes.html): Master rate law and half-life calculations in chemical kinetics. Avoid numerical traps and common NEET mistakes with NCERT-grounded strategies.
 - [Numerical Traps in Electrostatics: Avoid These 10 Mistakes in NEET](https://neetsuccess.com/numerical-traps-in-electrostatics-avoid-these-10-mistakes-in-neet.html): Master 10 critical numerical traps in electrostatics for NEET. Learn where students slip up and secure more marks on Physics questions.
 - [Best NEET Coaching With Small Batches, Ranked by Class Size](https://neetsuccess.com/best-neet-coaching-small-batches.html): NEET coaching with small batches, ranked by the number each one publishes. Mystudycart 20, Ksquare 30, Padhle AIM720 60, plus what the big brands do not say.
 - [Numerical Traps in Thermochemistry: Avoid Sign Errors and Unit Mistakes](https://neetsuccess.com/numerical-traps-in-thermochemistry-avoid-sign-errors-and-unit-mistakes.html): Master thermochemistry calculations in NEET chemistry. Learn to avoid sign errors, unit mistakes, and common numerical traps in enthalpy, entropy, and Gibbs energy.
