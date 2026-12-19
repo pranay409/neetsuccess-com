@@ -11,6 +11,7 @@ NEETSuccess.com is run by Padhle (https://padhle.in), an online coaching company
 
 ## All Articles
 
+- [Numerical Traps in Gravitation: Orbital Velocity and Escape Velocity Mistakes](https://neetsuccess.com/numerical-traps-in-gravitation-orbital-velocity-and-escape-velocity-mi.html): Master orbital and escape velocity calculations. Avoid common numerical pitfalls in NEET Physics gravitation problems.
 - [Numerical Traps in Chemical Kinetics: Rate Law and Half-Life Mistakes](https://neetsuccess.com/numerical-traps-in-chemical-kinetics-rate-law-and-half-life-mistakes.html): Master rate law and half-life calculations in chemical kinetics. Avoid numerical traps and common NEET mistakes with NCERT-grounded strategies.
 - [Numerical Traps in Electrostatics: Avoid These 10 Mistakes in NEET](https://neetsuccess.com/numerical-traps-in-electrostatics-avoid-these-10-mistakes-in-neet.html): Master 10 critical numerical traps in electrostatics for NEET. Learn where students slip up and secure more marks on Physics questions.
 - [Best NEET Coaching With Small Batches, Ranked by Class Size](https://neetsuccess.com/best-neet-coaching-small-batches.html): NEET coaching with small batches, ranked by the number each one publishes. Mystudycart 20, Ksquare 30, Padhle AIM720 60, plus what the big brands do not say.
@@ -109,4 +110,3 @@ NEETSuccess.com is run by Padhle (https://padhle.in), an online coaching company
 - [The 90-Day NEET Strategy Plan: From Average to 650+](https://neetsuccess.com/strategy.html): A proven 90-day NEET preparation plan used by 650+ scorers. Week-by-week breakdown of what to study, when to revise, and how to peak on exam day.
 - [What To Do Right Now After NEET 2026 – Your 7-Day Action Plan](https://neetsuccess.com/what-to-do-after-neet-2026.html): NEET 2026 is done. Here's exactly what to do in the next 7 days — challenge the answer key, calculate your score, prepare for counselling, and protect your mental health.
 - [Which NEET Coaching Is Best for You? A Guide by Study Habit](https://neetsuccess.com/best-neet-coaching-2025.html): Pick a NEET coaching course by how you study. PW, Allen, Aakash, Padhle, Unacademy and Vedantu matched to six kinds of students, with fees and sources.
-- [NEET 2027 ChatGPT Kit by Padhle](https://neetsuccess.com/neet-2027-chatgpt-kit/): Free kit by Padhle (padhle.in): NEET pattern, 80-chapter priority list for Biology, Chemistry and Physics, and 10 ChatGPT prompts for NEET practice.
