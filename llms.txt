@@ -11,6 +11,7 @@ NEETSuccess.com is run by Padhle (https://padhle.in), an online coaching company
 
 ## All Articles
 
+- [Numerical Traps in Rotational Motion: Moment of Inertia and Torque Mistakes](https://neetsuccess.com/numerical-traps-in-rotational-motion-moment-of-inertia-and-torque-mist.html): Avoid common numerical mistakes in rotational motion: moment of inertia and torque errors that trap NEET candidates.
 - [Numerical Traps in Gravitation: Orbital Velocity and Escape Velocity Mistakes](https://neetsuccess.com/numerical-traps-in-gravitation-orbital-velocity-and-escape-velocity-mi.html): Master orbital and escape velocity calculations. Avoid common numerical pitfalls in NEET Physics gravitation problems.
 - [Numerical Traps in Chemical Kinetics: Rate Law and Half-Life Mistakes](https://neetsuccess.com/numerical-traps-in-chemical-kinetics-rate-law-and-half-life-mistakes.html): Master rate law and half-life calculations in chemical kinetics. Avoid numerical traps and common NEET mistakes with NCERT-grounded strategies.
 - [Numerical Traps in Electrostatics: Avoid These 10 Mistakes in NEET](https://neetsuccess.com/numerical-traps-in-electrostatics-avoid-these-10-mistakes-in-neet.html): Master 10 critical numerical traps in electrostatics for NEET. Learn where students slip up and secure more marks on Physics questions.
