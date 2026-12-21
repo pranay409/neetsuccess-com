@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numerical Traps in Electromagnetism: Magnetic Force and Field Mistakes | NEETSuccess</title>
+    <meta name="description" content="Master magnetic force and field calculations. Learn NEET physics numerical traps in electromagnetism with NCERT-grounded strategies.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #0C1B33 0%, #1A2F52 100%);
+            color: white;
+            padding: 20px 0;
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        nav .logo {
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: opacity 0.3s;
+        }
+        
+        nav a:hover {
+            opacity: 0.7;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #0C1B33 0%, #1A2F52 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .subject-badge {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        
+        .hero-date {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+        
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            font-size: 1.6rem;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            color: #0C1B33;
+            border-bottom: 3px solid #E8A020;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            font-size: 1.1rem;
+            margin-top: 20px;
+            margin-bottom: 12px;
+            color: #1A2F52;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+        
+        .highlight-box {
+            background-color: #FFF6E0;
+            border-left: 5px solid #E8A020;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+        
+        .highlight-box strong {
+            color: #0C1B33;
+        }
+        
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 25px 0;
+            background: white;
+        }
+        
+        table th,
+        table td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+        
+        table th {
+            background-color: #0C1B33;
+            color: white;
+            font-weight: 600;
+        }
+        
+        table tr:nth-child(even) {
+            background-color: #f5f5f5;
+        }
+        
+        .cta-box {
+            background-color: #0C1B33;
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 35px 0;
+            text-align: center;
+        }
+        
+        .cta-box h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+        
+        .cta-box p {
+            margin-bottom: 20px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #E8A020;
+            color: #0C1B33;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        
+        .cta-button:hover {
+            background-color: #d4921a;
+        }
+        
+        footer {
+            background-color: #0C1B33;
+            color: white;
+            text-align: center;
+            padding: 25px 20px;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+        
+        footer p {
+            margin-bottom: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            nav ul {
+                gap: 15px;
+                font-size: 0.85rem;
+            }
+            
+            main {
+                padding: 25px 15px;
+            }
+            
+            h2 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+<link rel="canonical" href="https://neetsuccess.com/numerical-traps-in-electromagnetism-magnetic-force-and-field-mistakes.html">
+<meta property="og:title" content="Numerical Traps in Electromagnetism: Magnetic Force and Field Mistakes">
+<meta property="og:description" content="Master magnetic force and field calculations. Learn NEET physics numerical traps in electromagnetism with NCERT-grounded strategies.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://neetsuccess.com/numerical-traps-in-electromagnetism-magnetic-force-and-field-mistakes.html">
+<meta property="og:site_name" content="NEETSuccess">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Numerical Traps in Electromagnetism: Magnetic Force and Field Mistakes">
+<meta name="twitter:description" content="Master magnetic force and field calculations. Learn NEET physics numerical traps in electromagnetism with NCERT-grounded strategies.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Numerical Traps in Electromagnetism: Magnetic Force and Field Mistakes", "description": "Master magnetic force and field calculations. Learn NEET physics numerical traps in electromagnetism with NCERT-grounded strategies.", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "author": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "publisher": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://neetsuccess.com/numerical-traps-in-electromagnetism-magnetic-force-and-field-mistakes.html"}, "articleSection": "Physics"}</script>
+<script type="application/ld+json" id="padhle-faq-schema">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I quickly check if my magnetic force direction is correct without drawing the diagram?", "acceptedAnswer": {"@type": "Answer", "text": "Use the right-hand rule as a habit, not a shortcut. Take 10 seconds to point your fingers and curl your thumb. This builds muscle memory and catches sign errors. For electrons, reverse your result. Skipping this step often leads to 4-mark losses on multiple-choice questions where direction is key."}}, {"@type": "Question", "name": "Why does the period of circular motion not depend on velocity?", "acceptedAnswer": {"@type": "Answer", "text": "Faster particles travel in larger circles (r ∝ v), but they also move faster (v appears in the numerator of r). When you calculate T = 2πr/v, the v cancels out, leaving T = 2πm/(qB), which is independent of v. This counter-intuitive result is a frequent question source; understanding it boosts confidence."}}, {"@type": "Question", "name": "In a solenoid problem, should I use total turns or turns per unit length?", "acceptedAnswer": {"@type": "Answer", "text": "Always use n (turns per unit length) in the formula B = μ₀nI. If the problem gives total turns N and length L, calculate n = N/L first. Using N directly is a common mistake that shifts your answer by a large factor and costs 4 marks."}}, {"@type": "Question", "name": "When I calculate magnetic flux, should the angle be between B and the area vector or between B and the plane?", "acceptedAnswer": {"@type": "Answer", "text": "Use the angle between B and the normal (perpendicular) to the area . If the field makes angle α with the plane itself, then θ = 90° − α with respect to the normal. Always think \"normal,\" not \"plane,\" to avoid this common slip."}}, {"@type": "Question", "name": "Can a magnetic field do work on a moving charge?", "acceptedAnswer": {"@type": "Answer", "text": "No. The magnetic force is always perpendicular to velocity, so F · v = 0, and the work done is zero. The kinetic energy of a charge in a magnetic field never changes due to the magnetic force alone. If KE changes, an electric field or non-magnetic force is at play. This concept clears up many confusion-based errors."}}]}</script>
+</head>
+<body>
+<!-- padhle-insta-top --><div style="background:linear-gradient(90deg,#962FBF,#D62976,#FA7E1E);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;line-height:1.4;text-align:center;padding:8px 12px"><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#fff;text-decoration:none;font-weight:600">&#128247; Follow @neetchanakya on Instagram</a><span style="opacity:.7"> &nbsp;·&nbsp; </span><a href="/ig/" style="color:#fff;text-decoration:underline">Reel notes</a></div><div style="max-width:800px;margin:20px auto 0;padding:0 24px;font-family:-apple-system,sans-serif;font-size:0.88rem;color:#6b7280;">By <a href="https://neet.padhle.in" style="color:#E8A020;text-decoration:none;font-weight:600;">Rohan Verma</a> &middot; 📅 December 21, 2026</div>
+    <header>
+        <nav>
+            <div class="logo">NEETSuccess</div>
+            <ul>
+                <li><a href="/strategy.html">Strategy</a></li>
+                <li><a href="/motivation.html">Motivation</a></li>
+                <li><a href="/best-neet-coaching-2025.html">Coaching</a></li>
+                <li><a href="/resources.html">Resources</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <span class="subject-badge">Physics</span>
+            <h1>Numerical Traps in Electromagnetism: Magnetic Force and Field Mistakes</h1>
+            <p class="hero-date">December 21, 2026</p>
+        </div>
+    </section>
+    
+    <main>
+        <p>Electromagnetism is a cornerstone of NEET UG Physics, with questions often testing both conceptual clarity and numerical precision. The magnetic force and field chapters—covered in the NCERT chapter <em>Moving Charges and Magnetism</em>—demand careful attention to sign conventions, vector directions, and unit consistency. With 45 physics questions in a 180-minute paper (one minute per question on average) and no calculator access, numerical traps in magnetism can cost you marks rapidly if you're not alert.</p>
+        
+        <p>This article walks you through the most common pitfalls and how to avoid them, grounded in NCERT content and exam strategy.</p>
+        
+        <h2>Understanding Magnetic Force: Direction and Magnitude Errors</h2>
+        
+        <p>The Lorentz force on a charge moving in a magnetic field is given by <strong>F = qv × B</strong>. This cross-product is where students often stumble. The force is perpendicular to both velocity and field, and its direction depends on the sign of the charge and the right-hand rule application.</p>
+        
+        <p><strong>Common trap 1: Ignoring the charge sign.</strong> A negative charge experiences a force in the <em>opposite</em> direction to that given by the right-hand rule applied to <strong>v × B</strong>. If you apply the rule directly for an electron without reversing, your direction will be 180° wrong. Many students lose marks by selecting the correct magnitude but wrong direction, or vice versa.</p>
+        
+        <p><strong>Common trap 2: Confusing velocity with momentum.</strong> The force depends on <strong>v</strong> (velocity), not <strong>p</strong> (momentum). Some students mistakenly use mass or assume the mass cancels in a ratio. It doesn't—be explicit about what <strong>v</strong> is.</p>
+        
+        <p><strong>Common trap 3: Unit mismatch.</strong> Ensure velocity is in m/s and magnetic field in Tesla (T = kg/(A·s²)). If field is given in Gauss (G), convert: 1 T = 10⁴ G. Without a calculator, unit conversion errors propagate quickly.</p>
+        
+        <div class="highlight-box">
+            <strong>Key tip:</strong> Always draw the vector diagram for F = qv × B. Sketch v, B, and apply the right-hand rule with fingers along v and curling toward B; thumb points in the direction of v × B. For negative charges, reverse that direction. This takes 15 seconds but prevents 4-mark errors.
+        </div>
+        
+        <h2>Circular Motion in Magnetic Fields: Radius and Period Traps</h2>
+        
+        <p>When a charged particle enters a uniform magnetic field perpendicularly, it undergoes circular motion. The radius is <strong>r = mv/(qB)</strong>, and the period is <strong>T = 2πm/(qB)</strong>. These formulas appear in the NCERT chapter <em>Moving Charges and Magnetism</em> and are tested regularly.</p>
+        
+        <p><strong>Common trap 4: Forgetting the mass or charge in the denominator.</strong> Students often write r = v/B (missing m and q), or leave m in the numerator but forget q in the denominator. The formula <strong>must include all four quantities</strong>. A quick dimensional check: [m/(qB)] has dimensions of time, so [mv/(qB)] has dimensions of length. Use this to catch errors.</p>
+        
+        <p><strong>Common trap 5: Mixing up frequency and period.</strong> The cyclotron frequency is f = qB/(2πm), and T = 1/f. Some questions ask for frequency, others for period. Read carefully. Frequency is independent of velocity and radius—a key insight that trips up many students who assume all three vary together.</p>
+        
+        <p><strong>Common trap 6: Assuming the same speed after deflection.</strong> In a magnetic field, the force is always perpendicular to v, so the speed doesn't change, only direction. However, if the particle passes through an electric field first or exits the field region, the speed may change. Don't assume constancy without justification.</p>
+        
+        <table style="border-collapse: collapse; width: 100%;">
+            <thead>
+                <tr style="background-color: #0C1B33; color: white;">
+                    <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Quantity</th>
+                    <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Formula</th>
+                    <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Depends on v?</th>
+                    <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Common Error</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="background-color: #f5f5f5;">
+                    <td style="padding: 12px; border: 1px solid #ddd;">Radius</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">r = mv/(qB)</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Yes (linear)</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Forgetting m or q</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Period</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">T = 2πm/(qB)</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">No</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Confusing with frequency or thinking v matters</td>
+                </tr>
+                <tr style="background-color: #f5f5f5;">
+                    <td style="padding: 12px; border: 1px solid #ddd;">Cyclotron Frequency</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">f = qB/(2πm)</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">No</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Including v or mixing 2π placement</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Kinetic Energy</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">KE = ½mv²</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Yes (quadratic)</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Assuming B does work (it doesn't)</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h2>Magnetic Field from Current-Carrying Wires: Formula and Geometry Errors</h2>
+        
+        <p>The NCERT chapter <em>Moving Charges and Magnetism</em> covers field strength from straight wires, circular loops, and solenoids. The field around a long straight wire is <strong>B = (μ₀I)/(2πr)</strong>, where μ₀ = 4π × 10⁻⁷ T·m/A is the permeability of free space.</p>
+        
+        <p><strong>Common trap 7: Dropping factors like 2π or μ₀.</strong> Students memorize the formula carelessly and omit the 2 or π. Without a calculator, you can't just "close your eyes" and pick the nearest option. Write the formula in full, every time.</p>
+        
+        <p><strong>Common trap 8: Confusing field direction (Ampère's rule vs. right-hand rule).</strong> For a straight wire, the field circles the wire. Use the right-hand rule: thumb along current, fingers curl in the direction of B. Many students reverse this or forget it entirely. If asked about the field direction at a specific point, draw it out.</p>
+        
+        <p><strong>Common trap 9: Superposition errors in multi-wire problems.</strong> If two wires carry current in the same or opposite directions, fields add or subtract depending on relative position. Some questions ask for net field at a point; students often calculate one field and forget to combine with the other, or add magnitudes instead of vectors.</p>
+        
+        <p><strong>Common trap 10: Solenoid field formula misremembered.</strong> Inside a solenoid, <strong>B = μ₀nI</strong>, where <strong>n</strong> is the number of turns per unit length (not total turns). A solenoid with 100 turns over 0.1 m has n = 1000 turns/m. Many students use total turns (100) instead, getting answers off by a factor of 10.</p>
+        
+        <div class="highlight-box">
+            <strong>Key tip:</strong> For every field formula, write down the constant μ₀ separately. Don't memorize "it's this number times that number"—break it into (μ₀) × (current and geometry factor). This habit catches dropped constants before you submit.
+        </div>
+        
+        <h2>Magnetic Flux and Induced EMF: Angle and Rate Errors</h2>
+        
+        <p>Faraday's law, covered in the NCERT chapter <em>Electromagnetic Induction</em>, links changing magnetic flux to induced EMF. The flux is <strong>Φ = BA cos θ</strong>, where θ is the angle between the field and the normal to the area.</p>
+        
+        <p><strong>Common trap 11: Using the wrong angle.</strong> If the problem states the field makes an angle α with the plane of the loop, then θ = 90° − α. Some students use α directly and get the wrong cosine value. The normal to the plane, not the plane itself, defines the angle.</p>
+        
+        <p><strong>Common trap 12: Forgetting the negative sign in Faraday's law.</strong> The induced EMF is <strong>ε = −dΦ/dt</strong>. The minus sign (Lenz's law) indicates direction, but many numerical problems ask only for magnitude, so the sign is dropped. However, if the question asks "in which direction does current flow to oppose the change?", you need the minus sign logic. Read the question closely.</p>
+        
+        <p><strong>Common trap 13: Confusing flux change mechanisms.</strong> Flux can change because B changes, A changes, or θ changes. If a rectangular loop rotates in a constant field, Φ = BA cos(ωt), and dΦ/dt = −BAω sin(ωt). Many students forget the ω factor or fail to differentiate correctly. Use chain rule carefully; without a calculator, algebraic mistakes are easier to make and harder to spot.</p>
+        
+        <h2>Frequently Asked Questions</h2>
+        
+        <h3>How do I quickly check if my magnetic force direction is correct without drawing the diagram?</h3>
+        <p>Use the right-hand rule as a habit, not a shortcut. Take 10 seconds to point your fingers and curl your thumb. This builds muscle memory and catches sign errors. For electrons, reverse your result. Skipping this step often leads to 4-mark losses on multiple-choice questions where direction is key.</p>
+        
+        <h3>Why does the period of circular motion not depend on velocity?</h3>
+        <p>Faster particles travel in larger circles (r ∝ v), but they also move faster (v appears in the numerator of r). When you calculate T = 2πr/v, the v cancels out, leaving T = 2πm/(qB), which is independent of v. This counter-intuitive result is a frequent question source; understanding it boosts confidence.</p>
+        
+        <h3>In a solenoid problem, should I use total turns or turns per unit length?</h3>
+        <p>Always use <strong>n</strong> (turns per unit length) in the formula B = μ₀nI. If the problem gives total turns N and length L, calculate n = N/L first. Using N directly is a common mistake that shifts your answer by a large factor and costs 4 marks.</p>
+        
+        <h3>When I calculate magnetic flux, should the angle be between B and the area vector or between B and the plane?</h3>
+        <p>Use the angle between <strong>B</strong> and the <strong>normal (perpendicular) to the area</strong>. If the field makes angle α with the plane itself, then θ = 90° − α with respect to the normal. Always think "normal," not "plane," to avoid this common slip.</p>
+        
+        <h3>Can a magnetic field do work on a moving charge?</h3>
+        <p>No. The magnetic force is always perpendicular to velocity, so F · v = 0, and the work done is zero. The kinetic energy of a charge in a magnetic field never changes due to the magnetic force alone. If KE changes, an electric field or non-magnetic force is at play. This concept clears up many confusion-based errors.</p>
+    </main>
+    
+    <div style="max-width: 900px; margin: 0 auto; padding: 0 20px;">
+        <div class="cta-box">
+            <h3>Sharpen Your Electromagnetism with Our Own Course</h3>
+            <p>Numerical accuracy under time pressure is a skill. Our own course includes concept breakdowns, formula tracking, and timed mock questions in electromagnetism to help you internalize these traps before exam day.</p>
+            <a href="https://neet.padhle.in" class="cta-button">Explore Padhle AIM720</a>
+        </div>
+    </div>
+    
+    <!-- padhle-related --><nav aria-label="Related articles" style="max-width:760px;margin:32px auto;padding:0 20px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div style="font-size:18px;font-weight:700;margin-bottom:8px;color:#1F1F1F">Related articles</div><ul style="margin:0;padding-left:18px;font-size:16px;line-height:1.5"><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-rotational-motion-moment-of-inertia-and-torque-mist.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Rotational Motion: Moment of Inertia and Torque Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-gravitation-orbital-velocity-and-escape-velocity-mi.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Gravitation: Orbital Velocity and Escape Velocity Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-electrostatics-avoid-these-10-mistakes-in-neet.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Electrostatics: Avoid These 10 Mistakes in NEET</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-circular-motion-avoid-these-5-mistakes-in-neet.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Circular Motion: Avoid These 5 Mistakes in NEET</a></li></ul></nav>
+<!-- padhle-insta --><div style="max-width:760px;margin:24px auto;padding:14px 18px;border-radius:12px;background:#fff;border:1px solid #F1E3D6;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box"><span style="font-size:15px;color:#1F1F1F">Short NEET reels by <b>NEET Chanakya</b> on Instagram</span><span><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#C2410C;font-weight:600;text-decoration:none;margin-right:14px">Follow @neetchanakya</a><a href="/ig/" style="color:#C2410C;font-weight:600;text-decoration:none">Reel notes</a></span></div>
+<footer>
+        <p>NEETSuccess.com is run by Padhle, an online coaching company. It is not an official NTA or government website.</p>
+    </footer>
+<!-- padhle-tracker --><script>(function(){var E="https://padhle-blog-tracker.lovable.app/api/public/track";var s=location.hostname.replace(/^www\./,"");var v="anon";try{v=localStorage.getItem("pt_vid");if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("pt_vid",v)}}catch(e){}function send(d){d.site=s;d.path=location.pathname;d.visitor_id=v;d.referrer=document.referrer||"";var b=JSON.stringify(d);try{if(navigator.sendBeacon&&navigator.sendBeacon(E,b))return}catch(e){}try{fetch(E,{method:"POST",body:b,keepalive:true,headers:{"Content-Type":"text/plain"}})}catch(e){}}send({event:"view"});document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a&&/(^|\.)padhle\.in$/i.test(a.hostname)){send({event:"click",target:a.href})}},true)})();</script>
+</body>
+</html>
