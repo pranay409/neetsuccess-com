@@ -11,6 +11,7 @@ NEETSuccess.com is run by Padhle (https://padhle.in), an online coaching company
 
 ## All Articles
 
+- [Numerical Traps in Nuclear Physics: Decay, Half-Life and Mass Defect Mistakes](https://neetsuccess.com/numerical-traps-in-nuclear-physics-decay-half-life-and-mass-defect-mis.html): Master nuclear physics numerical traps: decay, half-life, mass defect. NEET UG Physics solutions with NCERT fundamentals.
 - [Numerical Traps in Fluid Mechanics: Pressure, Flow and Buoyancy Mistakes](https://neetsuccess.com/numerical-traps-in-fluid-mechanics-pressure-flow-and-buoyancy-mistakes.html): Master fluid mechanics numerical traps: pressure, flow, and buoyancy mistakes that cost marks on NEET UG.
 - [Numerical Traps in Electromagnetism: Magnetic Force and Field Mistakes](https://neetsuccess.com/numerical-traps-in-electromagnetism-magnetic-force-and-field-mistakes.html): Master magnetic force and field calculations. Learn NEET physics numerical traps in electromagnetism with NCERT-grounded strategies.
 - [Numerical Traps in Rotational Motion: Moment of Inertia and Torque Mistakes](https://neetsuccess.com/numerical-traps-in-rotational-motion-moment-of-inertia-and-torque-mist.html): Avoid common numerical mistakes in rotational motion: moment of inertia and torque errors that trap NEET candidates.
