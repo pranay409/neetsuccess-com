@@ -28,6 +28,8 @@ MODEL = "claude-haiku-4-5-20251001"
 BLOCKED_TOPIC = re.compile(
     r"\bcoaching\b|\bvs\.? (?:allen|aakash|pw|physics wallah|unacademy|vedantu|byju|padhle)"
     r"|aim720|yodd?ha|vijay batch|\bpadhle\b|\ballen\b|\baakash\b|unacademy|vedantu|physics wallah|\bbyju"
+    # 22 Dec 2026: neetgov wrote wrong facts on these two (ranks are not made from percentiles; PwD seats are not supernumerary)
+    r"|supernumerary|marks? (?:to|vs\.?) rank|rank (?:predict|calculat|conversion)|score calculator|safe score|expected cut-?off"
     r"|\bbatch(?:es)? (?:fee|for|details)|best (?:online )?(?:batch|course|platform|app|institute|test series)", re.I)
 
 
@@ -42,6 +44,7 @@ NOT_IN_SYLLABUS = re.compile(
     r"|digestion|digestive|alimentary|mineral nutrition|nitrogen (?:cycle|fixation)|transport in plants|transpiration|water potential|translocation in plants"
     r"|asexual|vegetative propagation|reproduction in organisms|animal husbandry|poultry|fisher(?:y|ies)|apiculture|bee-?keeping|plant breeding"
     r"|tissue culture|single cell protein|food production|environmental issues|pollution|greenhouse effect|ozone (?:layer|depletion)|thermoregulation"
+    r"|photomorphogen|phytochrome|photoperiod|vernali[sz]|etiolat|\bdental\b|oral health|\bteeth\b|\btooth\b"
     r"|doppler|transistor|radioactiv|cyclotron|potentiometer|communication systems?|heat engine|carnot|refrigerator", re.I)
 
 
@@ -98,6 +101,8 @@ CHAPTER_WORDS = [
     "cell membrane", "coordination compound",
     "thermochem", "enthalpy", "hess", "bone", "joint", "skeleton", "nervous", "neuron", "synap",
     "glycolysis", "krebs", "heart", "circulatory",
+    # 22 Dec 2026: neet2028 wrote photomorphogenesis twice, neet2027 wrote d-block and f-block on two days running
+    "germination", "dormancy", "auxin", "gibberellin", "carboxylic", "transition element", "f-block", "lanthan", "haloarene", "ethers",
 ]
 # Different words for the same chapter (15 Dec 2026: neetaspirant "Prokaryotic vs Eukaryotic
 # Cells" and neetexam "Cell Structure: Organelles" went out on the same morning).
@@ -108,7 +113,10 @@ SAME_CHAPTER = {"prokaryot": "cell structure", "organelle": "cell structure", "c
                 "bone": "locomotion", "joint": "locomotion", "skeleton": "locomotion", "skeletal": "locomotion",
                 "muscle": "locomotion", "nervous": "neural", "neuron": "neural", "synap": "neural",
                 "glycolysis": "respiration", "krebs": "respiration", "heart": "circulation", "body fluid": "circulation",
-                "circulatory": "circulation"}
+                "circulatory": "circulation",
+                "tropism": "plant growth", "germination": "plant growth", "dormancy": "plant growth", "auxin": "plant growth",
+                "gibberellin": "plant growth", "carboxylic": "aldehyde", "transition element": "d-block", "f-block": "d-block",
+                "lanthan": "d-block", "haloarene": "haloalkane", "ethers": "alcohol"}
 
 
 def _chapters(title):

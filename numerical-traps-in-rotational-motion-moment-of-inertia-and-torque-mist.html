@@ -196,7 +196,7 @@
         <h2>Torque Calculations: Unit and Direction Mistakes</h2>
         <p>Torque (τ) is defined as τ = r × F, or τ = rF sin(θ), where r is the position vector from the axis to the point of force application, F is the force, and θ is the angle between r and F. The NCERT chapter on System of Particles and Rotational Motion emphasizes that torque depends on the perpendicular component of force, not the total force.</p>
         <p>A major numerical trap: forgetting to use sin(θ). If a force is applied at an angle, only the perpendicular component contributes to torque. Many candidates use the full force value and multiply by r, ignoring the angle entirely. This can double or halve your answer depending on the angle given.</p>
-        <p>A second trap involves units. Torque is measured in newton-metre (N⋅m) or kilogram-metre squared per second squared (kg⋅m²⋅s⁻²). If force is given in dynes or distance in centimetres, unit conversion becomes essential. Under exam pressure, students often forget to convert, leading to answers that are off by factors of 100 or 1000. With no calculator allowed during NEET, manual unit conversion must be done carefully.</p>
+        <p>A second trap involves units. Torque is measured in newton-metre (N⋅m) or kilogram-metre squared per second squared (kg⋅m²⋅s⁻²). If force is given in dynes or distance in centimetres, unit conversion becomes essential. Under exam pressure, students often forget to convert, leading to answers that are off by a factor of 100 (cm to m) or 1,00,000 (dyne to newton). With no calculator allowed during NEET, manual unit conversion must be done carefully.</p>
         <p>A third, subtler error: sign confusion. Torque is a vector quantity with direction (clockwise or counterclockwise). When multiple torques act on a system, they must be added algebraically, with opposite directions cancelling. Some candidates add magnitudes without considering direction, resulting in an incorrect net torque and a cascade of wrong answers in rotational dynamics questions.</p>
 
         <table>
@@ -220,7 +220,7 @@
                 </tr>
                 <tr>
                     <td>Unit confusion (dynes, cm, etc.)</td>
-                    <td>Final answer off by 100 or 1000 due to unconverted units</td>
+                    <td>Final answer off by 100 (cm) or 10⁵ (dyne) due to unconverted units</td>
                     <td>Convert all quantities to SI units before calculating; check dimensional analysis</td>
                 </tr>
                 <tr>
@@ -243,7 +243,7 @@
 
         <h2>Practice Problem Patterns and Exam Expectations</h2>
         <p>Rotational motion questions on NEET usually carry a few questions and vary each year. They often combine multiple concepts: given moment of inertia, calculate torque; given torque, find angular acceleration; or use energy methods (rotational kinetic energy = ½Iω²) alongside dynamics. Each combination introduces new opportunities for numerical mistakes.</p>
-        <p>A realistic exam scenario: "A uniform disk of mass 2 kg and radius 0.5 m rotates about its central axis. A tangential force of 10 N is applied at the rim at 60° to the radius. Calculate the torque and angular acceleration." To solve this correctly, you must (1) identify that torque uses the perpendicular component: τ = rF sin(60°), (2) know that for a disk I = (1/2)MR², (3) use τ = Iα to find α, and (4) convert all units carefully. Miss any step, and your numerical answer fails.</p>
+        <p>A realistic exam scenario: "A uniform disk of mass 2 kg and radius 0.5 m rotates about its central axis. A force of 10 N is applied at the rim at 60° to the radius. Calculate the torque and angular acceleration." To solve this correctly, you must (1) identify that torque uses the perpendicular component: τ = rF sin(60°), (2) know that for a disk I = (1/2)MR², (3) use τ = Iα to find α, and (4) convert all units carefully. Here τ = 0.5 × 10 × 0.866 ≈ 4.33 N·m, I = ½ × 2 × 0.5² = 0.25 kg·m², so α ≈ 17.3 rad/s². Miss any step, and your numerical answer fails.</p>
         <p>The key to avoiding traps is methodical work: label axes, write formulas explicitly, show unit conversions, and check that your final answer has the correct dimensions and reasonable magnitude. With the NEET marking scheme (4 marks for correct, −1 for incorrect), an erroneous calculation is doubly costly—you lose the positive 4 marks and also lose an additional mark.</p>
 
         <div class="cta-box">
