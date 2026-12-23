@@ -18,6 +18,8 @@ Q_RE = re.compile(
     r"<h[23][^>]*>\s*(?:Q\d*\s*[:.]\s*)?(?P<q>[^<]{10,200}\?)\s*</h[23]>\s*"
     r"<p[^>]*>(?P<a>.*?)</p>", re.S | re.I)
 MARK = "padhle-faq-schema"
+# Padhle course boxes with a question as heading are adverts, not FAQs
+ADVERT = re.compile(r"^(struggling|ready to|want to|need help|looking for)\b", re.I)
 
 
 def _text(fragment):
@@ -32,7 +34,7 @@ def add_faq_schema(page):
     items, seen = [], set()
     for m in Q_RE.finditer(page):
         q, a = _text(m.group("q")), _text(m.group("a"))
-        if len(a) < 30 or q.lower() in seen:
+        if len(a) < 30 or q.lower() in seen or (ADVERT.search(q) and re.search(r"padhle|aim720|guidance|mentor", a, re.I)):
             continue
         seen.add(q.lower())
         items.append({"@type": "Question", "name": q,

@@ -45,7 +45,7 @@ NOT_IN_SYLLABUS = re.compile(
     r"|asexual|vegetative propagation|reproduction in organisms|animal husbandry|poultry|fisher(?:y|ies)|apiculture|bee-?keeping|plant breeding"
     r"|tissue culture|single cell protein|food production|environmental issues|pollution|greenhouse effect|ozone (?:layer|depletion)|thermoregulation"
     r"|photomorphogen|phytochrome|photoperiod|vernali[sz]|etiolat|\bdental\b|oral health|\bteeth\b|\btooth\b"
-    r"|doppler|transistor|radioactiv|cyclotron|potentiometer|communication systems?|heat engine|carnot|refrigerator", re.I)
+    r"|doppler|transistor|radioactiv|compton|davisson|nuclear decay|(?:alpha|beta|gamma)[- ]decay|decay (?:law|constant)|nucle(?:ar|i)\b.*(?:decay|half-life)|cyclotron|potentiometer|communication systems?|heat engine|carnot|refrigerator", re.I)
 
 
 # Each NEET site has its own angle, so the 7 sites stop writing the same chapter on the
