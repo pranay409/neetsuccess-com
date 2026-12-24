@@ -45,7 +45,9 @@ NOT_IN_SYLLABUS = re.compile(
     r"|asexual|vegetative propagation|reproduction in organisms|animal husbandry|poultry|fisher(?:y|ies)|apiculture|bee-?keeping|plant breeding"
     r"|tissue culture|single cell protein|food production|environmental issues|pollution|greenhouse effect|ozone (?:layer|depletion)|thermoregulation"
     r"|photomorphogen|phytochrome|photoperiod|vernali[sz]|etiolat|\bdental\b|oral health|\bteeth\b|\btooth\b"
-    r"|doppler|transistor|radioactiv|compton|davisson|nuclear decay|(?:alpha|beta|gamma)[- ]decay|decay (?:law|constant)|nucle(?:ar|i)\b.*(?:decay|half-life)|cyclotron|potentiometer|communication systems?|heat engine|carnot|refrigerator", re.I)
+    r"|doppler|transistor|radioactiv|compton|davisson|nuclear decay|(?:alpha|beta|gamma)[- ]decay|decay (?:law|constant)|nucle(?:ar|i)\b.*(?:decay|half-life)|cyclotron|potentiometer|communication systems?|heat engine|carnot|refrigerator"
+    # 24 Dec 2026: succession is not in the official syllabus or the current NCERT chapter
+    r"|\bsuccession\b", re.I)
 
 
 # Each NEET site has its own angle, so the 7 sites stop writing the same chapter on the
@@ -103,6 +105,8 @@ CHAPTER_WORDS = [
     "glycolysis", "krebs", "heart", "circulatory",
     # 22 Dec 2026: neet2028 wrote photomorphogenesis twice, neet2027 wrote d-block and f-block on two days running
     "germination", "dormancy", "auxin", "gibberellin", "carboxylic", "transition element", "f-block", "lanthan", "haloarene", "ethers",
+    # 24 Dec 2026: neetaspirant wrote DNA structure on two days running; neet2027 + neetdropper both wrote Hydrocarbons
+    "nucleotide", "dna", "double helix", "replication", "transcription", "aromatic", "benzene", "alkene", "alkyne", "structural organi",
 ]
 # Different words for the same chapter (15 Dec 2026: neetaspirant "Prokaryotic vs Eukaryotic
 # Cells" and neetexam "Cell Structure: Organelles" went out on the same morning).
@@ -116,7 +120,10 @@ SAME_CHAPTER = {"prokaryot": "cell structure", "organelle": "cell structure", "c
                 "circulatory": "circulation",
                 "tropism": "plant growth", "germination": "plant growth", "dormancy": "plant growth", "auxin": "plant growth",
                 "gibberellin": "plant growth", "carboxylic": "aldehyde", "transition element": "d-block", "f-block": "d-block",
-                "lanthan": "d-block", "haloarene": "haloalkane", "ethers": "alcohol"}
+                "lanthan": "d-block", "haloarene": "haloalkane", "ethers": "alcohol",
+                "nucleotide": "biomolecule", "nucleic acid": "biomolecule", "dna": "molecular basis", "double helix": "molecular basis",
+                "replication": "molecular basis", "transcription": "molecular basis", "aromatic": "hydrocarbon", "benzene": "hydrocarbon",
+                "alkene": "hydrocarbon", "alkyne": "hydrocarbon", "structural organi": "tissue"}
 
 
 def _chapters(title):
