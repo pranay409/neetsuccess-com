@@ -17,7 +17,7 @@
 <meta name="twitter:title" content="Numerical Traps in Acid-Base Equilibria: Ka, Kb and Buffer Mistakes">
 <meta name="twitter:description" content="Master Ka, Kb, and buffer calculations in acid-base equilibria. Avoid numerical traps and common mistakes in NEET Chemistry.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Numerical Traps in Acid-Base Equilibria: Ka, Kb and Buffer Mistakes", "description": "Master Ka, Kb, and buffer calculations in acid-base equilibria. Avoid numerical traps and common mistakes in NEET Chemistry.", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "author": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "publisher": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://neetsuccess.com/numerical-traps-in-acid-base-equilibria-ka-kb-and-buffer-mistakes.html"}, "articleSection": "Chemistry"}</script>
-<script type="application/ld+json" id="padhle-faq-schema">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When should I use the weak acid approximation?", "acceptedAnswer": {"@type": "Answer", "text": "Use it when the degree of dissociation α is likely to be very small. Calculate α = √(Ka/C). If α < 5% of C, the approximation is reliable and saves time. If α ≥ 5%, solve the quadratic equation: Ka = α²C / (1 − α), rearranged as Kaα² + Kaα − KaC = 0."}}, {"@type": "Question", "name": "How do I handle the common ion effect in Ka problems?", "acceptedAnswer": {"@type": "Answer", "text": "Write the equilibrium expression and account for the ion from both sources. For example, if you add acetate ions from sodium acetate, the initial [A⁻] in your ICE table is not zero; it is the concentration of acetate you added. This shifts the equilibrium and reduces [H⁺]. Solve the full Ka expression with this new initial condition."}}, {"@type": "Question", "name": "Is the Henderson-Hasselbalch equation always correct for buffers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is derived from the Ka expression and is always valid for buffer solutions where both the weak acid and its conjugate base are present in significant amounts. However, you must use equilibrium concentrations, not initial amounts, and account for any changes caused by added acid or base."}}, {"@type": "Question", "name": "What is the relationship between Ka and Kb for a conjugate pair?", "acceptedAnswer": {"@type": "Answer", "text": "For a conjugate acid-base pair (like acetic acid and acetate ion), Ka × Kb = Kw = 1.0 × 10⁻¹⁴ at 25°C. This relationship does not apply to two unrelated species. Use it to find Kb if you know Ka of the conjugate acid, or vice versa."}}, {"@type": "Question", "name": "Can I use a calculator in NEET to avoid arithmetic mistakes?", "acceptedAnswer": {"@type": "Answer", "text": "No. Calculators are not allowed in NEET. All calculations must be done by hand. This is why pre-computing logarithms and estimating values mentally are essential skills. Practice mental math and logarithmic approximations before exam day."}}]}</script>
+<script type="application/ld+json" id="padhle-faq-schema">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When should I use the weak acid approximation?", "acceptedAnswer": {"@type": "Answer", "text": "Use it when the degree of dissociation α is likely to be very small. Calculate α = √(Ka/C). If α < 0.05 (5%), the approximation is reliable and saves time. If α ≥ 5%, solve the quadratic equation: Ka = α²C / (1 − α), rearranged as Cα² + Kaα − Ka = 0."}}, {"@type": "Question", "name": "How do I handle the common ion effect in Ka problems?", "acceptedAnswer": {"@type": "Answer", "text": "Write the equilibrium expression and account for the ion from both sources. For example, if you add acetate ions from sodium acetate, the initial [A⁻] in your ICE table is not zero; it is the concentration of acetate you added. This shifts the equilibrium and reduces [H⁺]. Solve the full Ka expression with this new initial condition."}}, {"@type": "Question", "name": "Is the Henderson-Hasselbalch equation always correct for buffers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is derived from the Ka expression and is always valid for buffer solutions where both the weak acid and its conjugate base are present in significant amounts. In NEET problems you can use the amounts you mixed, because very little of the weak acid dissociates in a buffer. If acid or base is added, do the neutralisation step first."}}, {"@type": "Question", "name": "What is the relationship between Ka and Kb for a conjugate pair?", "acceptedAnswer": {"@type": "Answer", "text": "For a conjugate acid-base pair (like acetic acid and acetate ion), Ka × Kb = Kw = 1.0 × 10⁻¹⁴ at 25°C. This relationship does not apply to two unrelated species. Use it to find Kb if you know Ka of the conjugate acid, or vice versa."}}, {"@type": "Question", "name": "Can I use a calculator in NEET to avoid arithmetic mistakes?", "acceptedAnswer": {"@type": "Answer", "text": "No. Calculators are not allowed in NEET. All calculations must be done by hand. This is why pre-computing logarithms and estimating values mentally are essential skills. Practice mental math and logarithmic approximations before exam day."}}]}</script>
 </head>
 <body>
 <!-- padhle-insta-top --><div style="background:linear-gradient(90deg,#962FBF,#D62976,#FA7E1E);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;line-height:1.4;text-align:center;padding:8px 12px"><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#fff;text-decoration:none;font-weight:600">&#128247; Follow @neetchanakya on Instagram</a><span style="opacity:.7"> &nbsp;·&nbsp; </span><a href="/ig/" style="color:#fff;text-decoration:underline">Reel notes</a></div><div style="max-width:800px;margin:20px auto 0;padding:0 24px;font-family:-apple-system,sans-serif;font-size:0.88rem;color:#6b7280;">By <a href="https://neet.padhle.in" style="color:#E8A020;text-decoration:none;font-weight:600;">Sneha Iyer</a> &middot; 📅 December 25, 2026</div>
@@ -54,7 +54,7 @@
 
         <p>The second trap is <strong>neglecting the common ion effect</strong>. If you add sodium acetate to acetic acid, the acetate ion concentration rises, which suppresses the dissociation of the acid. The Ka expression still holds, but the equilibrium shifts. Students who ignore the added acetate and treat the system as if only the acid were present will miscalculate both [H⁺] and the degree of dissociation.</p>
 
-        <p>A third frequent mistake: <strong>mixing up pKa with Ka</strong>. pKa = −log(Ka). If Ka = 1.8 × 10⁻⁵, then pKa ≈ 4.74. Some students read pKa = 4.74 and assume Ka = 4.74 when solving a problem, introducing a massive error (by a factor of roughly 10⁴).</p>
+        <p>A third frequent mistake: <strong>mixing up pKa with Ka</strong>. pKa = −log(Ka). If Ka = 1.8 × 10⁻⁵, then pKa ≈ 4.74. Some students read pKa = 4.74 and assume Ka = 4.74 when solving a problem, which is wrong by a factor of more than 2 lakh.</p>
 
         <p>For weak bases, the same logic applies to Kb:</p>
         <p style="text-align: center; font-weight: 500;">Kb = [BH⁺][OH⁻] / [B]</p>
@@ -66,11 +66,11 @@
         <p>Buffer problems in NEET are typically framed around the Henderson-Hasselbalch equation, introduced in <em>Equilibrium</em>:</p>
         <p style="text-align: center; font-weight: 500;">pH = pKa + log([A⁻]/[HA])</p>
 
-        <p>The first trap is <strong>forgetting that [A⁻] and [HA] are equilibrium concentrations, not molar ratios</strong>. If a buffer contains 0.5 mol of acetate and 1.0 mol of acetic acid in 2 L, then [A⁻] = 0.25 M and [HA] = 0.5 M. The ratio is still 0.25/0.5 = 0.5, so the numerical outcome is the same. However, some students mistakenly use the mole ratio directly without dividing by volume, which causes errors when the volumes are not equal or when you add more solvent.</p>
+        <p>The first trap is spending time on volume when you do not need it. If a buffer contains 0.5 mol of acetate and 1.0 mol of acetic acid in 2 L, then [A⁻] = 0.25 M and [HA] = 0.5 M, and the ratio is 0.5. The mole ratio 0.5/1.0 is also 0.5. Both species are in the same solution, so the volume cancels and you can use the mole ratio directly. When two solutions are mixed, first find the moles of each (molarity × volume), then take the ratio.</p>
 
         <p>A second common mistake is <strong>reversing the ratio</strong>. The correct form is [A⁻]/[HA], i.e., conjugate base over weak acid. If you write [HA]/[A⁻] instead, your pH will be off by an amount equal to 2 × log(ratio), a catastrophic error.</p>
 
-        <p>Third trap: <strong>neglecting the volume change when acid or base is added to a buffer</strong>. If you add HCl to a buffer, the HCl neutralizes some of the conjugate base and produces more weak acid. If you add NaOH, the reverse occurs. Many students correctly identify which species increases and which decreases but then fail to account for dilution caused by the addition itself, or they forget to subtract the moles of acid/base consumed.</p>
+        <p>Third trap: skipping the neutralisation step when acid or base is added to a buffer. HCl converts some of the conjugate base into weak acid, and NaOH does the reverse. Do this in moles: subtract the added acid or base from one species, add the same amount to the other, and then use the new mole ratio. Dilution alone does not change the pH from the Henderson-Hasselbalch equation, because the volume cancels.</p>
 
         <p style="background: #FFF6E0; border-left: 4px solid #E8A020; padding: 1.5rem; margin: 2rem 0; border-radius: 4px;">
             <strong>Key Tip:</strong> Always write out the ICE table (Initial, Change, Equilibrium) for Ka/Kb problems and buffer calculations. This forces you to be explicit about which values are initial, which are changes, and which are equilibrium. It takes 10 extra seconds but prevents most numerical errors.
@@ -78,12 +78,12 @@
 
         <h2>Weak Acid Approximation and When It Fails</h2>
 
-        <p>In <em>Equilibrium</em>, the weak acid approximation simplifies calculations. For a weak acid at concentration C with dissociation constant Ka, if the degree of dissociation is very small (typically α < 5%), you can assume that [HA]_eq ≈ C, so:</p>
+        <p>In <em>Equilibrium</em>, the weak acid approximation simplifies calculations. For a weak acid at concentration C with dissociation constant Ka, if the degree of dissociation is very small (typically α &lt; 5%), you can assume that [HA]_eq ≈ C, so:</p>
         <p style="text-align: center; font-weight: 500;">Ka ≈ α²C, where α = √(Ka/C)</p>
 
-        <p>A widespread error is <strong>applying the approximation when it is not valid</strong>. If Ka is relatively large or C is very small, α may exceed 5%, and the approximation breaks down. Students who use the simplified equation in such cases get a wrong answer. Always check the approximation: calculate α, and if it exceeds 5% of C, solve the full quadratic equation instead.</p>
+        <p>A widespread error is <strong>applying the approximation when it is not valid</strong>. If Ka is relatively large or C is very small, α may exceed 5%, and the approximation breaks down. Students who use the simplified equation in such cases get a wrong answer. Always check the approximation: calculate α, and if it is more than 5% (0.05), solve the full quadratic equation instead.</p>
 
-        <p>Another pitfall: <strong>forgetting to take the square root</strong>. The approximation gives Ka ≈ α²C, so [H⁺] = αC = √(Ka × C). Some students stop after computing Ka/C and forget the square root, overstating [H⁺] by a factor of roughly √C.</p>
+        <p>Another pitfall: <strong>forgetting to take the square root</strong>. The approximation gives Ka ≈ α²C, so [H⁺] = αC = √(Ka × C). Some students stop at Ka × C and forget the square root. For 0.1 M acetic acid that gives 1.8 × 10⁻⁶ instead of the correct 1.34 × 10⁻³ M.</p>
 
         <table style="border-collapse: collapse; width: 100%; margin: 2rem 0;">
             <thead>
@@ -110,9 +110,9 @@
                     <td style="padding: 8px; border: 1px solid #ddd;">Remember pKa = −log(Ka); if pKa = 4.74, then Ka ≈ 1.8 × 10⁻⁵</td>
                 </tr>
                 <tr>
-                    <td style="padding: 8px; border: 1px solid #ddd;">Ignoring dilution when adding acid/base to buffer</td>
-                    <td style="padding: 8px; border: 1px solid #ddd;">Focusing only on mole changes, not concentration changes</td>
-                    <td style="padding: 8px; border: 1px solid #ddd;">Account for moles consumed and new total volume; recalculate [A⁻]/[HA]</td>
+                    <td style="padding: 8px; border: 1px solid #ddd;">Skipping the neutralisation step when acid/base is added to a buffer</td>
+                    <td style="padding: 8px; border: 1px solid #ddd;">Putting the original amounts straight into the equation</td>
+                    <td style="padding: 8px; border: 1px solid #ddd;">Subtract the moles consumed from one species, add them to the other, then use the new mole ratio</td>
                 </tr>
                 <tr>
                     <td style="padding: 8px; border: 1px solid #ddd;">Applying weak acid approximation when α > 5%</td>
@@ -129,26 +129,26 @@
         <ul style="margin: 1.5rem 0; padding-left: 2rem;">
             <li><strong>Pre-compute key values.</strong> Memorize log(2) ≈ 0.30, log(10) = 1, and common pKa and pKb values (e.g., acetic acid pKa ≈ 4.74, ammonia pKb ≈ 4.75). This cuts seconds off every problem.</li>
             <li><strong>Scan the answer choices first.</strong> If the choices are 4.5, 5.0, 5.5, and 6.0, and you are calculating pH using Henderson-Hasselbalch, a rough mental estimate often narrows the field. This reduces the need for a complete calculation.</li>
-            <li><strong>Use approximations judiciously.</strong> The weak acid approximation is valid and fast when Ka/C is very small (< 10⁻⁵). Use it. But if Ka is of order 10⁻⁴ or larger, the full equation is safer and not much slower.</li>
-            <li><strong>Double-check your sign.</strong> pH = pKa + log(ratio). If the ratio is > 1, the log term is positive, so pH > pKa. If the ratio is < 1, pH < pKa. A sign error flips your answer.</li>
+            <li><strong>Use approximations judiciously.</strong> The weak acid approximation is valid and fast when Ka/C is less than about 2.5 × 10⁻³, because α then stays below 5%. If Ka/C is larger, solve the quadratic.</li>
+            <li><strong>Double-check your sign.</strong> pH = pKa + log(ratio). If the ratio is > 1, the log term is positive, so pH > pKa. If the ratio is &lt; 1, pH < pKa. A sign error flips your answer.</li>
         </ul>
 
         <div style="background: #1A2F52; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0;">
             <h3 style="margin-top: 0;">Strengthen Your Acid-Base Mastery with Padhle AIM720</h3>
-            <p>Numerical accuracy in equilibria is a skill that grows with guided practice. Our own course <strong>Padhle AIM720</strong> includes video lessons on <em>Equilibrium</em> that break down Ka, Kb, and buffer problems step by step, with worked examples that highlight common traps. You'll see real NEET-style questions and learn the fastest correct method for each type.</p>
+            <p>Numerical accuracy in equilibria is a skill that grows with guided practice. Our own course <strong>Padhle AIM720</strong> has two-way live classes, a weekly mentor call, daily doubt support and weekly tests, so you can get help with Ka, Kb and buffer problems as you practise.</p>
             <p><a href="https://neet.padhle.in" style="color: #FFD700; text-decoration: none; font-weight: 600;">Explore Padhle AIM720 →</a></p>
         </div>
 
         <h2>Frequently Asked Questions</h2>
 
         <h3>When should I use the weak acid approximation?</h3>
-        <p>Use it when the degree of dissociation α is likely to be very small. Calculate α = √(Ka/C). If α < 5% of C, the approximation is reliable and saves time. If α ≥ 5%, solve the quadratic equation: Ka = α²C / (1 − α), rearranged as Kaα² + Kaα − KaC = 0.</p>
+        <p>Use it when the degree of dissociation α is likely to be very small. Calculate α = √(Ka/C). If α &lt; 0.05 (5%), the approximation is reliable and saves time. If α ≥ 5%, solve the quadratic equation: Ka = α²C / (1 − α), rearranged as Cα² + Kaα − Ka = 0.</p>
 
         <h3>How do I handle the common ion effect in Ka problems?</h3>
         <p>Write the equilibrium expression and account for the ion from both sources. For example, if you add acetate ions from sodium acetate, the initial [A⁻] in your ICE table is not zero; it is the concentration of acetate you added. This shifts the equilibrium and reduces [H⁺]. Solve the full Ka expression with this new initial condition.</p>
 
         <h3>Is the Henderson-Hasselbalch equation always correct for buffers?</h3>
-        <p>Yes, it is derived from the Ka expression and is always valid for buffer solutions where both the weak acid and its conjugate base are present in significant amounts. However, you must use equilibrium concentrations, not initial amounts, and account for any changes caused by added acid or base.</p>
+        <p>Yes, it is derived from the Ka expression and is always valid for buffer solutions where both the weak acid and its conjugate base are present in significant amounts. In NEET problems you can use the amounts you mixed, because very little of the weak acid dissociates in a buffer. If acid or base is added, do the neutralisation step first.</p>
 
         <h3>What is the relationship between Ka and Kb for a conjugate pair?</h3>
         <p>For a conjugate acid-base pair (like acetic acid and acetate ion), Ka × Kb = Kw = 1.0 × 10⁻¹⁴ at 25°C. This relationship does not apply to two unrelated species. Use it to find Kb if you know Ka of the conjugate acid, or vice versa.</p>

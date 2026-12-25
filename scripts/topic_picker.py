@@ -47,7 +47,9 @@ NOT_IN_SYLLABUS = re.compile(
     r"|photomorphogen|phytochrome|photoperiod|vernali[sz]|etiolat|\bdental\b|oral health|\bteeth\b|\btooth\b"
     r"|doppler|transistor|radioactiv|compton|davisson|nuclear decay|(?:alpha|beta|gamma)[- ]decay|decay (?:law|constant)|nucle(?:ar|i)\b.*(?:decay|half-life)|cyclotron|potentiometer|communication systems?|heat engine|carnot|refrigerator"
     # 24 Dec 2026: succession is not in the official syllabus or the current NCERT chapter
-    r"|\bsuccession\b", re.I)
+    r"|\bsuccession\b"
+    # 25 Dec 2026: organic sulfur compounds are not a unit in the official syllabus
+    r"|nitrogen and sul(?:f|ph)ur|sul(?:f|ph)ur compounds|\bthiols?\b|thioether", re.I)
 
 
 # Each NEET site has its own angle, so the 7 sites stop writing the same chapter on the
@@ -107,6 +109,9 @@ CHAPTER_WORDS = [
     "germination", "dormancy", "auxin", "gibberellin", "carboxylic", "transition element", "f-block", "lanthan", "haloarene", "ethers",
     # 24 Dec 2026: neetaspirant wrote DNA structure on two days running; neet2027 + neetdropper both wrote Hydrocarbons
     "nucleotide", "dna", "double helix", "replication", "transcription", "aromatic", "benzene", "alkene", "alkyne", "structural organi",
+    # 25 Dec 2026: neet2027 + neetaspirant both wrote nitrogen compounds on the same morning
+    "nitrogen", "nitrile", "amide", "diazonium", "meiosis", "mitosis", "germ cell", "chromosome reduction", "acid-base", "buffer",
+    "vaccin", "antibod", "equations of motion", "projectile",
 ]
 # Different words for the same chapter (15 Dec 2026: neetaspirant "Prokaryotic vs Eukaryotic
 # Cells" and neetexam "Cell Structure: Organelles" went out on the same morning).
@@ -123,7 +128,11 @@ SAME_CHAPTER = {"prokaryot": "cell structure", "organelle": "cell structure", "c
                 "lanthan": "d-block", "haloarene": "haloalkane", "ethers": "alcohol",
                 "nucleotide": "biomolecule", "nucleic acid": "biomolecule", "dna": "molecular basis", "double helix": "molecular basis",
                 "replication": "molecular basis", "transcription": "molecular basis", "aromatic": "hydrocarbon", "benzene": "hydrocarbon",
-                "alkene": "hydrocarbon", "alkyne": "hydrocarbon", "structural organi": "tissue"}
+                "alkene": "hydrocarbon", "alkyne": "hydrocarbon", "structural organi": "tissue",
+                "nitrogen": "amine", "nitrile": "amine", "amide": "amine", "diazonium": "amine", "meiosis": "cell cycle",
+                "mitosis": "cell cycle", "cell division": "cell cycle", "germ cell": "cell cycle", "chromosome reduction": "cell cycle",
+                "acid-base": "ionic equilibrium", "buffer": "ionic equilibrium", "vaccin": "immun", "antibod": "immun",
+                "equations of motion": "kinematic", "projectile": "kinematic"}
 
 
 def _chapters(title):
