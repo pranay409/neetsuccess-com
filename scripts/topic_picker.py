@@ -86,6 +86,8 @@ def other_sites_recent_titles(domain, per_site=12):
 # Chapter words used to make sure a new title is not on the same chapter as a sister
 # site's recent post (the prompt alone was not always followed, e.g. 30 Nov 2026).
 CHAPTER_WORDS = [
+    # 26 Dec 2026: words the check missed (bonding without "chemical", respiratory quotient, crosses, selection)
+    "bonding", "respiratory quotient", "genotype", "phenotype", "punnett", "monohybrid", "dihybrid", "mutation", "speciation", "natural selection",
     "photosynthe", "respiration", "genetic", "mendel", "inheritance", "evolution", "reproduct",
     "gametogenesis", "cell cycle", "cell division", "biomolecule", "enzyme", "plant growth",
     "ecolog", "ecosystem", "biodiversity", "digestion", "breathing", "circulation", "excretion",
@@ -115,7 +117,9 @@ CHAPTER_WORDS = [
 ]
 # Different words for the same chapter (15 Dec 2026: neetaspirant "Prokaryotic vs Eukaryotic
 # Cells" and neetexam "Cell Structure: Organelles" went out on the same morning).
-SAME_CHAPTER = {"prokaryot": "cell structure", "organelle": "cell structure", "cell membrane": "cell structure",
+SAME_CHAPTER = {"bonding": "chemical bonding", "respiratory quotient": "respiration", "genotype": "genetic", "phenotype": "genetic", "punnett": "genetic",
+                "monohybrid": "genetic", "dihybrid": "genetic", "mendel": "genetic", "inheritance": "genetic", "speciation": "evolution", "natural selection": "evolution",
+                "prokaryot": "cell structure", "organelle": "cell structure", "cell membrane": "cell structure",
                 "endocrine": "hormone", "hormonal": "hormone",
                 # 16 Dec 2026: neet2028 + neetsuccess both posted Thermochemistry; bones/muscles repeated within 2 days
                 "thermochem": "thermodynamic", "enthalpy": "thermodynamic", "hess": "thermodynamic",
