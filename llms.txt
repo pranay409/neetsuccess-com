@@ -11,6 +11,7 @@ NEETSuccess.com is run by Padhle (https://padhle.in), an online coaching company
 
 ## All Articles
 
+- [Numerical Traps in Bonding and Molecular Structure: Polarity and Geometry Mistakes](https://neetsuccess.com/numerical-traps-in-bonding-and-molecular-structure-polarity-and-geomet.html): Master polarity and molecular geometry traps in bonding—identify numerical mistakes that cost marks on NEET chemistry.
 - [Numerical Traps in Acid-Base Equilibria: Ka, Kb and Buffer Mistakes](https://neetsuccess.com/numerical-traps-in-acid-base-equilibria-ka-kb-and-buffer-mistakes.html): Master Ka, Kb, and buffer calculations in acid-base equilibria. Avoid numerical traps and common mistakes in NEET Chemistry.
 - [Numerical Traps in Organic Chemistry: Nomenclature and Mechanism Mistakes](https://neetsuccess.com/numerical-traps-in-organic-chemistry-nomenclature-and-mechanism-mistak.html): Master organic chemistry nomenclature & mechanisms. Avoid common numerical traps in NEET UG with NCERT-grounded strategies.
 - [Numerical Traps in Nuclear Physics: Decay, Half-Life and Mass Defect Mistakes](https://neetsuccess.com/numerical-traps-in-nuclear-physics-decay-half-life-and-mass-defect-mis.html): Master nuclear physics numerical traps: decay, half-life, mass defect. NEET UG Physics solutions with NCERT fundamentals.
