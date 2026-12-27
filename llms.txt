@@ -11,6 +11,7 @@ NEETSuccess.com is run by Padhle (https://padhle.in), an online coaching company
 
 ## All Articles
 
+- [Capacitors and Dielectrics for NEET: Energy, Charge and Numerical Traps](https://neetsuccess.com/capacitors-and-dielectrics-for-neet-energy-charge-and-numerical-traps.html): Master capacitors and dielectrics for NEET: energy formulas, charge storage, dielectric effects, and common numerical mistakes explained.
 - [Numerical Traps in Bonding and Molecular Structure: Polarity and Geometry Mistakes](https://neetsuccess.com/numerical-traps-in-bonding-and-molecular-structure-polarity-and-geomet.html): Master polarity and molecular geometry traps in bonding—identify numerical mistakes that cost marks on NEET chemistry.
 - [NEET Success Rate: How Many Students Qualify and Get MBBS Seats (2024 to 2026)](https://neetsuccess.com/neet-success-rate.html): About 56 percent of students who sit NEET UG qualify, but there is roughly one MBBS seat for every 14 of them. Year-wise figures for 2024, 2025 and 2026 with sources.
 - [Numerical Traps in Acid-Base Equilibria: Ka, Kb and Buffer Mistakes](https://neetsuccess.com/numerical-traps-in-acid-base-equilibria-ka-kb-and-buffer-mistakes.html): Master Ka, Kb, and buffer calculations in acid-base equilibria. Avoid numerical traps and common mistakes in NEET Chemistry.

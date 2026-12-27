@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capacitors and Dielectrics for NEET: Energy, Charge and Numerical Traps | NEETSuccess</title>
+    <meta name="description" content="Master capacitors and dielectrics for NEET: energy formulas, charge storage, dielectric effects, and common numerical mistakes explained.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+<link rel="canonical" href="https://neetsuccess.com/capacitors-and-dielectrics-for-neet-energy-charge-and-numerical-traps.html">
+<meta property="og:title" content="Capacitors and Dielectrics for NEET: Energy, Charge and Numerical Traps">
+<meta property="og:description" content="Master capacitors and dielectrics for NEET: energy formulas, charge storage, dielectric effects, and common numerical mistakes explained.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://neetsuccess.com/capacitors-and-dielectrics-for-neet-energy-charge-and-numerical-traps.html">
+<meta property="og:site_name" content="NEETSuccess">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Capacitors and Dielectrics for NEET: Energy, Charge and Numerical Traps">
+<meta name="twitter:description" content="Master capacitors and dielectrics for NEET: energy formulas, charge storage, dielectric effects, and common numerical mistakes explained.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Capacitors and Dielectrics for NEET: Energy, Charge and Numerical Traps", "description": "Master capacitors and dielectrics for NEET: energy formulas, charge storage, dielectric effects, and common numerical mistakes explained.", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "publisher": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://neetsuccess.com/capacitors-and-dielectrics-for-neet-energy-charge-and-numerical-traps.html"}, "articleSection": "Physics"}</script>
+<script type="application/ld+json" id="padhle-faq-schema">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between κ and ε?", "acceptedAnswer": {"@type": "Answer", "text": "κ (or εᵣ) is the relative permittivity or dielectric constant, a dimensionless number that is 1 in vacuum. ε is the absolute permittivity in F/m; for a dielectric material, ε = κε₀, where ε₀ is the permittivity of free space. NEET problems almost always give or ask for κ; ε appears only when you derive a formula. Always use ε = κε₀ to avoid confusion."}}, {"@type": "Question", "name": "Does a dielectric always increase capacitance?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, inserting a dielectric always increases the capacitance C = κε₀A/d. However, the energy stored and the charge on the plates depend on whether the battery is connected. If connected, both increase; if disconnected, the charge stays the same but energy decreases. The confusion lies in conflating capacitance (which always increases) with charge or energy (which depend on the circuit condition)."}}, {"@type": "Question", "name": "Why does the electric field decrease inside a dielectric?", "acceptedAnswer": {"@type": "Answer", "text": "The external electric field E₀ polarizes the dielectric: positive charges shift slightly toward the negative plate and negative charges toward the positive plate. This creates a small opposing field E_induced within the material. The net field E = E₀ − E_induced = E₀/κ. This polarization is a hallmark of dielectrics and is tested in both conceptual and numerical forms on NEET."}}, {"@type": "Question", "name": "How do I solve series-capacitor problems with a dielectric inserted in one?", "acceptedAnswer": {"@type": "Answer", "text": "Find the new capacitance of the modified capacitor first, then recalculate the equivalent capacitance of the series combination. The key is that charge is the same on all capacitors in series, so Q = C_eq × V_total. Use this Q to find the voltage across each capacitor (V = Q/C) and the energy in each (U = Q²/(2C)). Do not assume the voltages are equal; they are only equal in parallel."}}, {"@type": "Question", "name": "What is the SI unit of dielectric constant κ?", "acceptedAnswer": {"@type": "Answer", "text": "Dielectric constant κ (or εᵣ) is dimensionless; it has no unit. It is a pure ratio of the permittivity of a material to the permittivity of free space. Some NEET questions include a trap answer with units (like F/m) for κ; always pick the unitless value."}}]}</script>
+</head>
+<body>
+<!-- padhle-insta-top --><div style="background:linear-gradient(90deg,#962FBF,#D62976,#FA7E1E);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;line-height:1.4;text-align:center;padding:8px 12px"><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#fff;text-decoration:none;font-weight:600">&#128247; Follow @neetchanakya on Instagram</a><span style="opacity:.7"> &nbsp;·&nbsp; </span><a href="/ig/" style="color:#fff;text-decoration:underline">Reel notes</a></div><div style="max-width:800px;margin:20px auto 0;padding:0 24px;font-family:-apple-system,sans-serif;font-size:0.88rem;color:#6b7280;">By <a href="https://neet.padhle.in" style="color:#E8A020;text-decoration:none;font-weight:600;">Priya Nair</a> &middot; 📅 December 27, 2026</div>
+    <!-- Navigation -->
+    <nav style="background:#fff; border-bottom:1px solid #eee; padding:16px 0; position:sticky; top:0; z-index:100;">
+        <div style="max-width:1200px; margin:0 auto; padding:0 20px; display:flex; gap:32px; align-items:center;">
+            <a href="/" style="font-weight:700; font-size:18px; color:#0C1B33; text-decoration:none;">NEETSuccess</a>
+            <div style="display:flex; gap:24px; margin-left:auto;">
+                <a href="/strategy.html" style="color:#333; text-decoration:none; font-size:14px;">Strategy</a>
+                <a href="/motivation.html" style="color:#333; text-decoration:none; font-size:14px;">Motivation</a>
+                <a href="/best-neet-coaching-2025.html" style="color:#333; text-decoration:none; font-size:14px;">Coaching</a>
+                <a href="/resources.html" style="color:#333; text-decoration:none; font-size:14px;">Resources</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section style="background:linear-gradient(135deg, #0C1B33 0%, #1A2F52 100%); color:#fff; padding:60px 20px; text-align:center;">
+        <div style="max-width:900px; margin:0 auto;">
+            <span style="display:inline-block; background:#E8A020; color:#0C1B33; padding:6px 14px; border-radius:20px; font-size:12px; font-weight:600; margin-bottom:16px;">PHYSICS</span>
+            <h1 style="font-size:42px; font-weight:700; margin:16px 0; line-height:1.3;">Capacitors and Dielectrics for NEET: Energy, Charge and Numerical Traps</h1>
+            <p style="font-size:16px; color:#ccc; margin-top:12px;">December 27, 2026</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <article style="max-width:900px; margin:0 auto; padding:40px 20px;">
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:24px;">
+            Capacitors and dielectrics are core topics in Electrostatics, the chapter in the NEET Physics syllabus that tests your grasp of electric fields, potential, and energy storage. This unit often appears with calculation-heavy questions that trap students who skip unit consistency or misunderstand how dielectric constants shift charge and voltage relationships. In a 180-minute paper with no calculator allowed, numerical speed and conceptual clarity are equally vital.
+        </p>
+
+        <h2 style="font-size:28px; font-weight:700; color:#0C1B33; margin-top:40px; margin-bottom:20px;">1. Core Concepts: Capacitance, Charge, and Voltage</h2>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:16px;">
+            Capacitance (C) is defined as the ratio of charge (Q) stored to the potential difference (V) applied: C = Q/V. For a parallel-plate capacitor in vacuum, C = ε₀A/d, where ε₀ is the permittivity of free space (8.85 × 10⁻¹² F/m), A is the plate area, and d is the separation. When you insert a dielectric with relative permittivity κ (also written as εᵣ), the capacitance becomes C = κε₀A/d. This is where students slip: the dielectric increases capacitance by a factor of κ, and therefore for a fixed voltage, the charge stored also increases by κ.
+        </p>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:16px;">
+            Key relationships to anchor:
+        </p>
+        <ul style="font-size:16px; line-height:1.8; color:#333; margin-left:20px; margin-bottom:24px;">
+            <li><strong>Charge:</strong> Q = CV. If V is held constant (battery connected), Q increases by κ when dielectric is inserted.</li>
+            <li><strong>Electric field inside the dielectric:</strong> E = E₀/κ, where E₀ is the field without dielectric. The dielectric weakens the applied field.</li>
+            <li><strong>Voltage across the capacitor:</strong> V = Ed. If charge is fixed (battery disconnected), V decreases by κ when dielectric is inserted.</li>
+        </ul>
+
+        <!-- Highlight Box -->
+        <div style="background:#FFF6E0; border-left:4px solid #E8A020; padding:16px; margin:24px 0; border-radius:4px;">
+            <p style="font-size:15px; color:#333; margin:0;"><strong>Key Tip:</strong> Always identify whether the battery is connected (constant V) or disconnected (constant Q) before inserting a dielectric. This single decision determines whether capacitance and energy increase or decrease.</p>
+        </div>
+
+        <h2 style="font-size:28px; font-weight:700; color:#0C1B33; margin-top:40px; margin-bottom:20px;">2. Energy Storage and Numerical Traps</h2>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:16px;">
+            Energy stored in a capacitor is U = ½QV = ½CV² = Q²/(2C). These three forms are equivalent but lead to different answers if you use the wrong one after a dielectric insertion.
+        </p>
+
+        <table style="border-collapse:collapse; width:100%; margin:24px 0; font-size:15px;">
+            <thead>
+                <tr style="background:#f5f5f5;">
+                    <th style="border:1px solid #ddd; padding:8px; text-align:left; font-weight:600;">Scenario</th>
+                    <th style="border:1px solid #ddd; padding:8px; text-align:left; font-weight:600;">Charge Q</th>
+                    <th style="border:1px solid #ddd; padding:8px; text-align:left; font-weight:600;">Voltage V</th>
+                    <th style="border:1px solid #ddd; padding:8px; text-align:left; font-weight:600;">Energy U</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="border:1px solid #ddd; padding:8px;">Dielectric inserted, battery <strong>connected</strong></td>
+                    <td style="border:1px solid #ddd; padding:8px;">↑ increases by κ</td>
+                    <td style="border:1px solid #ddd; padding:8px;">constant (V₀)</td>
+                    <td style="border:1px solid #ddd; padding:8px;">↑ increases by κ</td>
+                </tr>
+                <tr>
+                    <td style="border:1px solid #ddd; padding:8px;">Dielectric inserted, battery <strong>disconnected</strong></td>
+                    <td style="border:1px solid #ddd; padding:8px;">constant (Q₀)</td>
+                    <td style="border:1px solid #ddd; padding:8px;">↓ decreases by κ</td>
+                    <td style="border:1px solid #ddd; padding:8px;">↓ decreases by κ</td>
+                </tr>
+                <tr>
+                    <td style="border:1px solid #ddd; padding:8px;">Battery connected, increase plate separation d</td>
+                    <td style="border:1px solid #ddd; padding:8px;">↓ decreases</td>
+                    <td style="border:1px solid #ddd; padding:8px;">constant (V₀)</td>
+                    <td style="border:1px solid #ddd; padding:8px;">↓ decreases</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:16px;">
+            A common trap: students memorize that "dielectric increases capacitance" and then apply it without checking the energy. If the battery is disconnected, the charge is fixed, so using U = Q²/(2C), when C increases by κ, U decreases by κ. The question often asks for the change in energy, and picking the wrong sign or factor loses the mark.
+        </p>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:24px;">
+            Another trap: confusing plate separation with dielectric thickness. If the problem says "a dielectric of thickness d is inserted between plates separated by D," the capacitance becomes C = ε₀A/(D − d + d/κ) = ε₀A/(D − d(1 − 1/κ)). This formula assumes the dielectric fills part of the gap; students who ignore this and write C = κε₀A/D get the wrong answer entirely.
+        </p>
+
+        <h2 style="font-size:28px; font-weight:700; color:#0C1B33; margin-top:40px; margin-bottom:20px;">3. Series and Parallel Combinations</h2>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:16px;">
+            Capacitors combine like resistors, but in reverse:
+        </p>
+        <ul style="font-size:16px; line-height:1.8; color:#333; margin-left:20px; margin-bottom:16px;">
+            <li><strong>Parallel:</strong> C_eq = C₁ + C₂ + ... (voltages are equal, charges add)</li>
+            <li><strong>Series:</strong> 1/C_eq = 1/C₁ + 1/C₂ + ... (charges are equal, voltages add)</li>
+        </ul>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:16px;">
+            In series, the charge on each capacitor is the same (Q = C₁V₁ = C₂V₂), so the smaller capacitance dominates the voltage drop. In parallel, the voltage across each is the same, so they share charge in proportion to their capacitance. NEET questions often mix this with dielectric insertion: for example, two identical capacitors in series, then a dielectric is inserted in one. The equivalent capacitance changes, the charge distribution changes, and both voltage and energy on each capacitor shift. Write out the charge and voltage for each capacitor separately; do not assume symmetry after the dielectric is inserted.
+        </p>
+
+        <h2 style="font-size:28px; font-weight:700; color:#0C1B33; margin-top:40px; margin-bottom:20px;">4. Force and Work in Dielectric Insertion</h2>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:16px;">
+            When a dielectric is partially inserted into a capacitor, the system experiences a force that pulls the dielectric in (if the battery is connected) or opposes its insertion (if isolated). This is because the electric field exerts a force on the polarized dielectric molecules. The force can be calculated as F = ½(dC/dx)V² when the battery is connected, where x is the distance the dielectric has moved into the capacitor.
+        </p>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:16px;">
+            The work done by the electric force equals the change in energy of the system. If the battery remains connected, the work done by the external agent (pulling the dielectric) is not equal to the work done by the electric force, because the battery also does work. The relationship is W_external = −W_field − W_battery. Many students incorrectly assume that the work done on the system equals the energy change, forgetting that the battery contributes too. This subtlety appears in harder NEET questions and is worth extra care.
+        </p>
+
+        <h2 style="font-size:28px; font-weight:700; color:#0C1B33; margin-top:40px; margin-bottom:20px;">5. Electrostatics Chapter Context and Exam Patterns</h2>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:16px;">
+            Capacitors and dielectrics sit within the Electrostatics chapter, alongside topics like electric charge, Coulomb's law, electric field, electric potential, and conductors. The chapter blends conceptual understanding with calculation. NEET questions on this unit typically involve:
+        </p>
+        <ul style="font-size:16px; line-height:1.8; color:#333; margin-left:20px; margin-bottom:16px;">
+            <li>Direct calculation of capacitance, charge, or voltage given the geometry and dielectric constant.</li>
+            <li>Energy and work problems with dielectric insertion or plate separation changes.</li>
+            <li>Series and parallel combinations with one or more capacitors modified.</li>
+            <li>Conceptual questions on how electric field and potential change inside a dielectric.</li>
+        </ul>
+
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:24px;">
+            Because calculators are not allowed and you have roughly one minute per question on average across all subjects, simplify numerical answers early. For example, if a problem gives ε₀ = 8.85 × 10⁻¹² F/m but the answer involves this constant, the problem usually cancels it out. Watch for this; if your final answer still has ε₀ in the denominator, recalculate. Also, dielectric constants are typically small integers (κ = 2, 3, 4, 6) or simple values (κ = 2.26 for glass), so if your calculation gives an ugly decimal, you may have made an error.
+        </p>
+
+        <!-- CTA Box -->
+        <div style="background:#0C1B33; color:#fff; padding:24px; border-radius:8px; margin:40px 0; text-align:center;">
+            <h3 style="font-size:20px; font-weight:700; margin-top:0; margin-bottom:12px;">Master Electrostatics with Padhle AIM720</h3>
+            <p style="font-size:15px; line-height:1.6; margin:0 0 16px 0;">Our own course offers two-way live classes, weekly mentor calls, daily doubt support, and weekly tests to build speed and accuracy in Physics and all subjects.</p>
+            <a href="https://neet.padhle.in" style="display:inline-block; background:#E8A020; color:#0C1B33; padding:12px 28px; border-radius:6px; text-decoration:none; font-weight:600; font-size:15px;">Explore Padhle AIM720</a>
+        </div>
+
+        <h2 style="font-size:28px; font-weight:700; color:#0C1B33; margin-top:40px; margin-bottom:20px;">Frequently Asked Questions</h2>
+
+        <h3 style="font-size:18px; font-weight:600; color:#0C1B33; margin-top:24px; margin-bottom:12px;">What is the difference between κ and ε?</h3>
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:24px;">
+            κ (or εᵣ) is the relative permittivity or dielectric constant, a dimensionless number that is 1 in vacuum. ε is the absolute permittivity in F/m; for a dielectric material, ε = κε₀, where ε₀ is the permittivity of free space. NEET problems almost always give or ask for κ; ε appears only when you derive a formula. Always use ε = κε₀ to avoid confusion.
+        </p>
+
+        <h3 style="font-size:18px; font-weight:600; color:#0C1B33; margin-top:24px; margin-bottom:12px;">Does a dielectric always increase capacitance?</h3>
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:24px;">
+            Yes, inserting a dielectric always increases the capacitance C = κε₀A/d. However, the energy stored and the charge on the plates depend on whether the battery is connected. If connected, both increase; if disconnected, the charge stays the same but energy decreases. The confusion lies in conflating capacitance (which always increases) with charge or energy (which depend on the circuit condition).
+        </p>
+
+        <h3 style="font-size:18px; font-weight:600; color:#0C1B33; margin-top:24px; margin-bottom:12px;">Why does the electric field decrease inside a dielectric?</h3>
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:24px;">
+            The external electric field E₀ polarizes the dielectric: positive charges shift slightly toward the negative plate and negative charges toward the positive plate. This creates a small opposing field E_induced within the material. The net field E = E₀ − E_induced = E₀/κ. This polarization is a hallmark of dielectrics and is tested in both conceptual and numerical forms on NEET.
+        </p>
+
+        <h3 style="font-size:18px; font-weight:600; color:#0C1B33; margin-top:24px; margin-bottom:12px;">How do I solve series-capacitor problems with a dielectric inserted in one?</h3>
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:24px;">
+            Find the new capacitance of the modified capacitor first, then recalculate the equivalent capacitance of the series combination. The key is that charge is the same on all capacitors in series, so Q = C_eq × V_total. Use this Q to find the voltage across each capacitor (V = Q/C) and the energy in each (U = Q²/(2C)). Do not assume the voltages are equal; they are only equal in parallel.
+        </p>
+
+        <h3 style="font-size:18px; font-weight:600; color:#0C1B33; margin-top:24px; margin-bottom:12px;">What is the SI unit of dielectric constant κ?</h3>
+        <p style="font-size:16px; line-height:1.8; color:#333; margin-bottom:24px;">
+            Dielectric constant κ (or εᵣ) is dimensionless; it has no unit. It is a pure ratio of the permittivity of a material to the permittivity of free space. Some NEET questions include a trap answer with units (like F/m) for κ; always pick the unitless value.
+        </p>
+
+    </article>
+
+    <!-- Footer -->
+    <!-- padhle-related --><nav aria-label="Related articles" style="max-width:760px;margin:32px auto;padding:0 20px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div style="font-size:18px;font-weight:700;margin-bottom:8px;color:#1F1F1F">Related articles</div><ul style="margin:0;padding-left:18px;font-size:16px;line-height:1.5"><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-nuclear-physics-decay-half-life-and-mass-defect-mis.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Nuclear Physics: Decay, Half-Life and Mass Defect Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-fluid-mechanics-pressure-flow-and-buoyancy-mistakes.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Fluid Mechanics: Pressure, Flow and Buoyancy Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-electromagnetism-magnetic-force-and-field-mistakes.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Electromagnetism: Magnetic Force and Field Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-rotational-motion-moment-of-inertia-and-torque-mist.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Rotational Motion: Moment of Inertia and Torque Mistakes</a></li></ul></nav>
+<!-- padhle-insta --><div style="max-width:760px;margin:24px auto;padding:14px 18px;border-radius:12px;background:#fff;border:1px solid #F1E3D6;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box"><span style="font-size:15px;color:#1F1F1F">Short NEET reels by <b>NEET Chanakya</b> on Instagram</span><span><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#C2410C;font-weight:600;text-decoration:none;margin-right:14px">Follow @neetchanakya</a><a href="/ig/" style="color:#C2410C;font-weight:600;text-decoration:none">Reel notes</a></span></div>
+<footer style="background:#f5f5f5; border-top:1px solid #ddd; padding:40px 20px; margin-top:60px; text-align:center;">
+        <div style="max-width:900px; margin:0 auto; font-size:14px; color:#666; line-height:1.8;">
+            <p style="margin:0;">NEETSuccess.com is run by Padhle, an online coaching company. It is not an official NTA or government website.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+<!-- padhle-tracker --><script>(function(){var E="https://padhle-blog-tracker.lovable.app/api/public/track";var s=location.hostname.replace(/^www\./,"");var v="anon";try{v=localStorage.getItem("pt_vid");if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("pt_vid",v)}}catch(e){}function send(d){d.site=s;d.path=location.pathname;d.visitor_id=v;d.referrer=document.referrer||"";var b=JSON.stringify(d);try{if(navigator.sendBeacon&&navigator.sendBeacon(E,b))return}catch(e){}try{fetch(E,{method:"POST",body:b,keepalive:true,headers:{"Content-Type":"text/plain"}})}catch(e){}}send({event:"view"});document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a&&/(^|\.)padhle\.in$/i.test(a.hostname)){send({event:"click",target:a.href})}},true)})();</script>
+</body>
+</html>
