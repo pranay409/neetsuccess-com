@@ -114,6 +114,8 @@ CHAPTER_WORDS = [
     # 25 Dec 2026: neet2027 + neetaspirant both wrote nitrogen compounds on the same morning
     "nitrogen", "nitrile", "amide", "diazonium", "meiosis", "mitosis", "germ cell", "chromosome reduction", "acid-base", "buffer",
     "vaccin", "antibod", "equations of motion", "projectile",
+    # 27 Dec 2026: ethers (neet2027) and phenols (neet2028) went out on the same morning
+    "phenol", "stereo", "chiral", "enantiomer", "puberty", "adolescen", "menstrua", "dielectric", "epitheli",
 ]
 # Different words for the same chapter (15 Dec 2026: neetaspirant "Prokaryotic vs Eukaryotic
 # Cells" and neetexam "Cell Structure: Organelles" went out on the same morning).
@@ -136,7 +138,9 @@ SAME_CHAPTER = {"bonding": "chemical bonding", "respiratory quotient": "respirat
                 "nitrogen": "amine", "nitrile": "amine", "amide": "amine", "diazonium": "amine", "meiosis": "cell cycle",
                 "mitosis": "cell cycle", "cell division": "cell cycle", "germ cell": "cell cycle", "chromosome reduction": "cell cycle",
                 "acid-base": "ionic equilibrium", "buffer": "ionic equilibrium", "vaccin": "immun", "antibod": "immun",
-                "equations of motion": "kinematic", "projectile": "kinematic"}
+                "equations of motion": "kinematic", "projectile": "kinematic",
+                "phenol": "alcohol", "stereo": "isomer", "chiral": "isomer", "enantiomer": "isomer", "puberty": "reproduct",
+                "adolescen": "reproduct", "menstrua": "reproduct", "gametogenesis": "reproduct", "dielectric": "capacitor", "epitheli": "tissue"}
 
 
 def _chapters(title):
@@ -230,7 +234,13 @@ Only use chapters in the current NEET UG syllabus (NCERT Class 11-12). Animal be
 
 Reply with JSON only: {{"title": "...", "subject": "..."}}"""
 
-    for attempt in range(5):
+    # 27 Dec 2026: neetaspirant failed after 5 rejected ideas. Tell Claude the taken chapters first, allow
+    # more tries, and keep a repeat-chapter title in reserve so a day is never lost.
+    taken = sorted(set().union(set(), *[_chapters(o) for o in others + own_recent_titles()]))
+    if taken:
+        prompt += "\n\nThese chapters were covered in the last days and will be rejected: " + ", ".join(taken) + ". Pick another chapter."
+    reserve = None
+    for attempt in range(9):
         msg = client.messages.create(
             model=MODEL, max_tokens=200,
             messages=[{"role": "user", "content": prompt}],
@@ -256,22 +266,27 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
             print(f"Rejected '{title}': not a chapter in the NEET UG syllabus.")
             prompt += f"\n\nDo not use '{title}': it is not a chapter in the current NEET UG syllabus. Pick an NCERT chapter."
             continue
-        clash = _chapters(title) & set().union(*[_chapters(o) for o in others]) if others else set()
-        if clash and attempt < 4:  # last try: accept rather than fail the day's post
-            print(f"Rejected '{title}': sister site covered {', '.join(sorted(clash))} recently.")
-            prompt += f"\n\nDo not use '{title}': that chapter ({', '.join(sorted(clash))}) was just covered on a sister site. Pick a different chapter."
-            continue
-        own = _chapters(title) & set().union(set(), *[_chapters(o) for o in own_recent_titles()])
-        if own and attempt < 4:  # this site wrote the same chapter in its last 20 posts
-            print(f"Rejected '{title}': this site covered {', '.join(sorted(own))} recently.")
-            prompt += f"\n\nDo not use '{title}': this site already wrote about {', '.join(sorted(own))} recently. Pick a different chapter."
-            continue
         if BLOCKED_TOPIC.search(title):
             print(f"Rejected '{title}': comparison and coaching articles are written by hand.")
             prompt += f"\n\nDo not use '{title}': no titles about coaching institutes, their courses or fees, brands, or comparisons between them."
             continue
         subject = data.get("subject") or (subjects[0] if subjects else "Strategy")
+        clash = _chapters(title) & set().union(*[_chapters(o) for o in others]) if others else set()
+        if clash:
+            reserve = reserve or (title, subject)
+            print(f"Rejected '{title}': sister site covered {', '.join(sorted(clash))} recently.")
+            prompt += f"\n\nDo not use '{title}': that chapter ({', '.join(sorted(clash))}) was just covered on a sister site. Pick a different chapter."
+            continue
+        own = _chapters(title) & set().union(set(), *[_chapters(o) for o in own_recent_titles()])
+        if own:  # this site wrote the same chapter in its last 20 posts
+            reserve = reserve or (title, subject)
+            print(f"Rejected '{title}': this site covered {', '.join(sorted(own))} recently.")
+            prompt += f"\n\nDo not use '{title}': this site already wrote about {', '.join(sorted(own))} recently. Pick a different chapter."
+            continue
         return title, subject
+    if reserve:
+        print(f"Using reserve title '{reserve[0]}' (its chapter was covered recently).")
+        return reserve
     raise RuntimeError("Could not get a fresh topic from Claude")
 
 
