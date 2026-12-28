@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master Ksp numericals, concentration equilibria, and solubility products for NEET Chemistry. Learn real examples, solve problems in one minute, avoid 4 common mistakes.">
+    <meta name="theme-color" content="#0C1B33">
+    <title>Concentration Equilibria and Solubility Products for NEET: Ksp Numericals and Common Mistakes | NEETSuccess</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        nav {
+            background: white;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav .logo {
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: #0C1B33;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+        nav a {
+            text-decoration: none;
+            color: #555;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #0C1B33;
+        }
+        .hero {
+            background: linear-gradient(135deg, #0C1B33 0%, #1A2F52 100%);
+            color: white;
+            padding: 4rem 1.5rem;
+            text-align: center;
+        }
+        .hero .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .hero .subject-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        .hero .meta {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+        .article {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+        article h2 {
+            font-size: 1.6rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: #0C1B33;
+            font-weight: 700;
+        }
+        article h3 {
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: #1A2F52;
+            font-weight: 600;
+        }
+        article p {
+            margin-bottom: 1rem;
+            text-align: justify;
+            line-height: 1.7;
+        }
+        article ul, article ol {
+            margin: 1rem 0 1rem 2rem;
+            line-height: 1.8;
+        }
+        article li {
+            margin-bottom: 0.6rem;
+        }
+        .highlight-box {
+            background: #FFF6E0;
+            border-left: 4px solid #E8A020;
+            padding: 1.2rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+        .highlight-box strong {
+            color: #E8A020;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+        table thead {
+            background: #f5f5f5;
+        }
+        table th, table td {
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        table th {
+            font-weight: 600;
+            color: #0C1B33;
+        }
+        table tr:nth-child(even) {
+            background: #fafafa;
+        }
+        .cta-box {
+            background: #0C1B33;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2.5rem 0;
+            text-align: center;
+        }
+        .cta-box h3 {
+            color: white;
+            margin-bottom: 0.8rem;
+        }
+        .cta-box p {
+            margin-bottom: 1.2rem;
+            text-align: center;
+        }
+        .cta-box a {
+            display: inline-block;
+            background: #E8A020;
+            color: #0C1B33;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        .cta-box a:hover {
+            background: #d49015;
+        }
+        footer {
+            background: #f5f5f5;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 3rem;
+            border-top: 1px solid #e0e0e0;
+        }
+        footer .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .faq-section h3 {
+            margin-top: 1.5rem;
+            font-size: 1.1rem;
+            color: #1A2F52;
+            font-weight: 600;
+        }
+        .faq-section p {
+            margin-top: 0.6rem;
+            margin-bottom: 1.5rem;
+        }
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+            }
+            nav a {
+                font-size: 0.85rem;
+            }
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+            article h2 {
+                font-size: 1.4rem;
+            }
+            table {
+                font-size: 0.85rem;
+            }
+            table th, table td {
+                padding: 8px;
+            }
+        }
+    </style>
+<link rel="canonical" href="https://neetsuccess.com/concentration-equilibria-and-solubility-products-for-neet-ksp-numerica.html">
+<meta property="og:title" content="Concentration Equilibria and Solubility Products for NEET: Ksp Numericals and Common Mistakes">
+<meta property="og:description" content="Master Ksp numericals, concentration equilibria, and solubility products for NEET Chemistry. Learn real examples, solve problems in one minute, avoid 4 common mistakes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://neetsuccess.com/concentration-equilibria-and-solubility-products-for-neet-ksp-numerica.html">
+<meta property="og:site_name" content="NEETSuccess">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Concentration Equilibria and Solubility Products for NEET: Ksp Numericals and Common Mistakes">
+<meta name="twitter:description" content="Master Ksp numericals, concentration equilibria, and solubility products for NEET Chemistry. Learn real examples, solve problems in one minute, avoid 4 common mistakes.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Concentration Equilibria and Solubility Products for NEET: Ksp Numericals and Common Mistakes", "description": "Master Ksp numericals, concentration equilibria, and solubility products for NEET Chemistry. Learn real examples, solve problems in one minute, avoid 4 common mistakes.", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "publisher": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://neetsuccess.com/concentration-equilibria-and-solubility-products-for-neet-ksp-numerica.html"}, "articleSection": "Chemistry"}</script>
+<script type="application/ld+json" id="padhle-faq-schema">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I know when to use the common ion effect?", "acceptedAnswer": {"@type": "Answer", "text": "Use the common ion effect whenever the solution already contains one of the ions produced by the sparingly soluble salt. For example, if you dissolve AgCl in a solution that already has Cl⁻ (from NaCl, HCl, etc.), the solubility of AgCl decreases because the equilibrium shifts left to maintain a constant Ksp."}}, {"@type": "Question", "name": "Can I ignore the contribution of the sparingly soluble salt to the common ion concentration?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the initial concentration of the common ion is much larger than the solubility of the salt. For instance, if [Cl⁻] initial = 0.1 M and solubility s = 10⁻⁹ M, then [Cl⁻] total ≈ 0.1 M. Always verify: is s << [Cl⁻] initial ? If yes, your approximation is valid and saves time."}}, {"@type": "Question", "name": "What is the difference between Ksp and Q?", "acceptedAnswer": {"@type": "Answer", "text": "Ksp is the equilibrium constant for a sparingly soluble salt at a given temperature. Q is the ion product calculated using the actual (not necessarily equilibrium) concentrations in solution. When Q < Ksp, more salt dissolves; when Q > Ksp, the salt precipitates; when Q = Ksp, the system is at equilibrium."}}, {"@type": "Question", "name": "Why do I make arithmetic errors with square roots and powers of 10?", "acceptedAnswer": {"@type": "Answer", "text": "Separate the coefficient from the power of 10. For example, √(1.44 × 10⁻⁸) = √1.44 × √(10⁻⁸) = 1.2 × 10⁻⁴. Practice this mentally: √10⁻⁸ means you need to find the square root of 10⁻⁸, which is 10⁻⁴ (since (10⁻⁴)² = 10⁻⁸)."}}, {"@type": "Question", "name": "Can Ksp problems appear in every Chemistry test, or only some tests?", "acceptedAnswer": {"@type": "Answer", "text": "Ionic Equilibrium, the chapter covering Ksp and related concepts, usually carries a few questions in NEET each year, though the exact number varies. Problems may focus on solubility calculations, precipitation predictions, or the common ion effect. Mastering all three will ensure you're ready regardless of what appears."}}]}</script>
+</head>
+<body>
+<!-- padhle-insta-top --><div style="background:linear-gradient(90deg,#962FBF,#D62976,#FA7E1E);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;line-height:1.4;text-align:center;padding:8px 12px"><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#fff;text-decoration:none;font-weight:600">&#128247; Follow @neetchanakya on Instagram</a><span style="opacity:.7"> &nbsp;·&nbsp; </span><a href="/ig/" style="color:#fff;text-decoration:underline">Reel notes</a></div><div style="max-width:800px;margin:20px auto 0;padding:0 24px;font-family:-apple-system,sans-serif;font-size:0.88rem;color:#6b7280;">By <a href="https://neet.padhle.in" style="color:#E8A020;text-decoration:none;font-weight:600;">Arjun Mehta</a> &middot; 📅 December 29, 2026</div>
+    <nav>
+        <div class="container">
+            <div class="logo">NEETSuccess</div>
+            <ul>
+                <li><a href="/strategy.html">Strategy</a></li>
+                <li><a href="/motivation.html">Motivation</a></li>
+                <li><a href="/best-neet-coaching-2025.html">Coaching</a></li>
+                <li><a href="/resources.html">Resources</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="subject-badge">Chemistry</div>
+            <h1>Concentration Equilibria and Solubility Products for NEET: Ksp Numericals and Common Mistakes</h1>
+            <div class="meta">Published on December 29, 2026</div>
+        </div>
+    </section>
+
+    <article class="article">
+        <div class="container">
+            <p>Equilibrium problems, especially those involving solubility products (Ksp), routinely appear in NEET Chemistry. With only one minute per question on average and no calculators allowed, your approach must be quick, conceptual, and error-free. This article walks you through the core ideas from the Ionic Equilibrium chapter, shows you exactly how to solve Ksp numericals under exam pressure, and reveals the four mistakes that cost most students marks.</p>
+
+            <h2>Understanding Ksp in the Context of Ionic Equilibrium</h2>
+            <p>The solubility product constant, Ksp, is derived directly from the equilibrium expression of a sparingly soluble salt. When a salt like AgCl dissolves in water, the system reaches equilibrium:</p>
+            <p style="text-align: center; font-style: italic;">AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)</p>
+            <p>The equilibrium constant for this process is written as:</p>
+            <p style="text-align: center; font-style: italic;">Ksp = [Ag⁺][Cl⁻]</p>
+            <p>Notice that the solid is not included in the expression—only the ions in solution. This is a key point that the Ionic Equilibrium chapter emphasizes. For a salt of the type MX₂, such as CaF₂, the expression becomes Ksp = [Ca²⁺][F⁻]². The charge on each ion determines its power in the Ksp expression.</p>
+            <p>Ksp is constant at a fixed temperature and depends only on the nature of the salt and the temperature. At 298 K (room temperature, the standard for NEET), each salt has a known Ksp value. A smaller Ksp means the salt is less soluble; a larger Ksp means it dissolves more readily.</p>
+
+            <h2>Setting Up and Solving Ksp Numericals</h2>
+            <p>Ksp numericals follow a predictable pattern. The most common type gives you the Ksp and asks you to find the solubility (or vice versa). Let's walk through a worked example:</p>
+            <p><strong>Example:</strong> The Ksp of AgCl at 298 K is 1.8 × 10⁻¹⁰. Calculate the solubility of AgCl in pure water and then in a 0.1 M NaCl solution.</p>
+            <p><strong>Part 1: Solubility in pure water</strong></p>
+            <p>Let the solubility of AgCl be <em>s</em> mol/L. When AgCl dissolves:</p>
+            <p>AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)</p>
+            <p>At equilibrium: [Ag⁺] = <em>s</em> and [Cl⁻] = <em>s</em></p>
+            <p>Substituting into the Ksp expression:</p>
+            <p style="text-align: center; font-style: italic;">Ksp = [Ag⁺][Cl⁻] = s × s = s²</p>
+            <p style="text-align: center; font-style: italic;">1.8 × 10⁻¹⁰ = s²</p>
+            <p style="text-align: center; font-style: italic;">s = √(1.8 × 10⁻¹⁰) = 1.34 × 10⁻⁵ mol/L</p>
+            <p><strong>Part 2: Solubility in 0.1 M NaCl</strong></p>
+            <p>Now the solution already contains 0.1 M Cl⁻ from NaCl (a common ion). Let AgCl still dissolve to the extent <em>s</em> mol/L:</p>
+            <p>[Ag⁺] = <em>s</em> (small, from AgCl)</p>
+            <p>[Cl⁻] = 0.1 + <em>s</em> ≈ 0.1 M (since <em>s</em> is negligible)</p>
+            <p style="text-align: center; font-style: italic;">Ksp = s × 0.1 = 1.8 × 10⁻¹⁰</p>
+            <p style="text-align: center; font-style: italic;">s = 1.8 × 10⁻⁹ mol/L</p>
+            <p>Notice that solubility decreased dramatically in the presence of a common ion. This is the common ion effect—a central concept in Ionic Equilibrium.</p>
+
+            <div class="highlight-box">
+                <strong>Key Tip:</strong> When solving Ksp problems, always identify whether you are calculating solubility from Ksp, or finding Ksp from solubility data. Set up an ICE table (Initial, Change, Equilibrium) if the initial concentration is not zero, and use the approximation [ion] ≈ [initial] when the change is negligible. Never forget to account for stoichiometry—if one mole of salt produces two moles of ion, your expression must reflect that.
+            </div>
+
+            <h2>Common Mistakes and How to Avoid Them</h2>
+            <p>Four mistakes appear in almost every batch of NEET answer sheets. Recognizing and avoiding these will save you marks:</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Mistake</th>
+                        <th>What Students Do</th>
+                        <th>The Fix</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Wrong stoichiometry in Ksp</strong></td>
+                        <td>For CaF₂, they write Ksp = [Ca²⁺][F⁻] instead of [Ca²⁺][F⁻]²</td>
+                        <td>Always match the power of each ion to its coefficient in the dissolution equation. CaF₂ → Ca²⁺ + 2F⁻, so [F⁻] is squared.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ignoring the common ion effect</strong></td>
+                        <td>They calculate solubility the same way whether adding NaCl or not</td>
+                        <td>When a common ion is present, its concentration from the added salt far exceeds the ion produced by the sparingly soluble salt. Use this in your Ksp expression.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Not approximating when valid</strong></td>
+                        <td>They solve a quadratic when <em>s</em> is negligible, wasting time</td>
+                        <td>If Ksp is very small and you get <em>s</em> as a result that is orders of magnitude smaller than the initial concentration, your approximation was correct. Verify: does <em>s</em> &lt;&lt; 0.1? If yes, you could have dropped it from [Cl⁻] = 0.1 + <em>s</em>.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Miscalculating square roots and powers</strong></td>
+                        <td>They make arithmetic errors: √(1.6 × 10⁻⁸) = 4 × 10⁻⁴ becomes 4 × 10⁻⁸</td>
+                        <td>Rewrite in standard form: √(1.6 × 10⁻⁸) = √1.6 × √10⁻⁸ = 1.26 × 10⁻⁴. Work with the exponent separately: √10⁻⁸ = 10⁻⁴.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>Applying Ksp to Predict Precipitation</h2>
+            <p>NEET also tests your ability to decide whether a precipitate forms. This requires the ion product, Q, which has the same form as Ksp but uses the actual concentrations in the solution, not equilibrium values.</p>
+            <p>If Q &lt; Ksp, the solution is unsaturated and no precipitate forms. If Q = Ksp, the solution is saturated and at equilibrium. If Q &gt; Ksp, the solution is supersaturated and a precipitate must form until Q drops back to equal Ksp.</p>
+            <p><strong>Example:</strong> You mix 50 mL of 0.001 M AgNO₃ with 50 mL of 0.001 M NaCl. Will AgCl precipitate? (Ksp of AgCl = 1.8 × 10⁻¹⁰)</p>
+            <p>After mixing, both solutions are diluted by half:</p>
+            <p>[Ag⁺] = 0.001 × (50/100) = 0.0005 M = 5 × 10⁻⁴ M</p>
+            <p>[Cl⁻] = 0.001 × (50/100) = 0.0005 M = 5 × 10⁻⁴ M</p>
+            <p>Calculate Q:</p>
+            <p style="text-align: center; font-style: italic;">Q = [Ag⁺][Cl⁻] = (5 × 10⁻⁴)(5 × 10⁻⁴) = 2.5 × 10⁻⁷</p>
+            <p>Since Q = 2.5 × 10⁻⁷ &gt;&gt; Ksp = 1.8 × 10⁻¹⁰, a white precipitate of AgCl forms immediately.</p>
+
+            <h2>Exam Strategy: Speed and Accuracy</h2>
+            <p>In a NEET Chemistry question, you have roughly one minute. For a Ksp numerical:</p>
+            <ol>
+                <li><strong>Read and identify:</strong> Is this about solubility, precipitation, or the common ion effect?</li>
+                <li><strong>Write the balanced dissolution equation</strong> and the Ksp expression—do this in 15 seconds.</li>
+                <li><strong>Set up the ICE table or ion concentrations</strong> clearly. Use algebra, not trial-and-error.</li>
+                <li><strong>Substitute and solve.</strong> If you need a square root, estimate it quickly (√1.6 ≈ 1.26, √1.44 = 1.2).</li>
+                <li><strong>Check your answer's reasonableness.</strong> Does the solubility decrease when a common ion is added? Yes—it should. Does the Ksp you calculate match the given value? Yes—it should.</li>
+            </ol>
+
+            <div class="cta-box">
+                <h3>Prepare Smarter with Our Live Chemistry Classes</h3>
+                <p>Master Ionic Equilibrium, Ksp, and all 45 Chemistry questions through structured two-way live classes, weekly mentor calls, daily doubt support, and weekly tests. Our own course Padhle AIM720 is built for NEET success.</p>
+                <a href="https://neet.padhle.in">Explore Padhle AIM720</a>
+            </div>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-section">
+                <h3>How do I know when to use the common ion effect?</h3>
+                <p>Use the common ion effect whenever the solution already contains one of the ions produced by the sparingly soluble salt. For example, if you dissolve AgCl in a solution that already has Cl⁻ (from NaCl, HCl, etc.), the solubility of AgCl decreases because the equilibrium shifts left to maintain a constant Ksp.</p>
+
+                <h3>Can I ignore the contribution of the sparingly soluble salt to the common ion concentration?</h3>
+                <p>Yes, if the initial concentration of the common ion is much larger than the solubility of the salt. For instance, if [Cl⁻]<sub>initial</sub> = 0.1 M and solubility <em>s</em> = 10⁻⁹ M, then [Cl⁻]<sub>total</sub> ≈ 0.1 M. Always verify: is <em>s</em> &lt;&lt; [Cl⁻]<sub>initial</sub>? If yes, your approximation is valid and saves time.</p>
+
+                <h3>What is the difference between Ksp and Q?</h3>
+                <p>Ksp is the equilibrium constant for a sparingly soluble salt at a given temperature. Q is the ion product calculated using the actual (not necessarily equilibrium) concentrations in solution. When Q &lt; Ksp, more salt dissolves; when Q &gt; Ksp, the salt precipitates; when Q = Ksp, the system is at equilibrium.</p>
+
+                <h3>Why do I make arithmetic errors with square roots and powers of 10?</h3>
+                <p>Separate the coefficient from the power of 10. For example, √(1.44 × 10⁻⁸) = √1.44 × √(10⁻⁸) = 1.2 × 10⁻⁴. Practice this mentally: √10⁻⁸ means you need to find the square root of 10⁻⁸, which is 10⁻⁴ (since (10⁻⁴)² = 10⁻⁸).</p>
+
+                <h3>Can Ksp problems appear in every Chemistry test, or only some tests?</h3>
+                <p>Ionic Equilibrium, the chapter covering Ksp and related concepts, usually carries a few questions in NEET each year, though the exact number varies. Problems may focus on solubility calculations, precipitation predictions, or the common ion effect. Mastering all three will ensure you're ready regardless of what appears.</p>
+            </div>
+
+        </div>
+    </article>
+
+    <!-- padhle-related --><nav aria-label="Related articles" style="max-width:760px;margin:32px auto;padding:0 20px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div style="font-size:18px;font-weight:700;margin-bottom:8px;color:#1F1F1F">Related articles</div><ul style="margin:0;padding-left:18px;font-size:16px;line-height:1.5"><li style="margin:6px 0"><a href="https://neetsuccess.com/concentration-cells-and-emf-calculations-for-neet-common-numerical-mis.html" style="color:#C2410C;text-decoration:none">Concentration Cells and EMF Calculations for NEET: Common Numerical Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-bonding-and-molecular-structure-polarity-and-geomet.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Bonding and Molecular Structure: Polarity and Geometry Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-acid-base-equilibria-ka-kb-and-buffer-mistakes.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Acid-Base Equilibria: Ka, Kb and Buffer Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-organic-chemistry-nomenclature-and-mechanism-mistak.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Organic Chemistry: Nomenclature and Mechanism Mistakes</a></li></ul></nav>
+<!-- padhle-insta --><div style="max-width:760px;margin:24px auto;padding:14px 18px;border-radius:12px;background:#fff;border:1px solid #F1E3D6;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box"><span style="font-size:15px;color:#1F1F1F">Short NEET reels by <b>NEET Chanakya</b> on Instagram</span><span><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#C2410C;font-weight:600;text-decoration:none;margin-right:14px">Follow @neetchanakya</a><a href="/ig/" style="color:#C2410C;font-weight:600;text-decoration:none">Reel notes</a></span></div>
+<footer>
+        <div class="container">
+            <p>NEETSuccess.com is run by Padhle, an online coaching company. It is not an official NTA or government website.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+<!-- padhle-tracker --><script>(function(){var E="https://padhle-blog-tracker.lovable.app/api/public/track";var s=location.hostname.replace(/^www\./,"");var v="anon";try{v=localStorage.getItem("pt_vid");if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("pt_vid",v)}}catch(e){}function send(d){d.site=s;d.path=location.pathname;d.visitor_id=v;d.referrer=document.referrer||"";var b=JSON.stringify(d);try{if(navigator.sendBeacon&&navigator.sendBeacon(E,b))return}catch(e){}try{fetch(E,{method:"POST",body:b,keepalive:true,headers:{"Content-Type":"text/plain"}})}catch(e){}}send({event:"view"});document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a&&/(^|\.)padhle\.in$/i.test(a.hostname)){send({event:"click",target:a.href})}},true)})();</script>
+</body>
+</html>
