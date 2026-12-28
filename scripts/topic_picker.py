@@ -30,6 +30,8 @@ BLOCKED_TOPIC = re.compile(
     r"|aim720|yodd?ha|vijay batch|\bpadhle\b|\ballen\b|\baakash\b|unacademy|vedantu|physics wallah|\bbyju"
     # 22 Dec 2026: neetgov wrote wrong facts on these two (ranks are not made from percentiles; PwD seats are not supernumerary)
     r"|supernumerary|marks? (?:to|vs\.?) rank|rank (?:predict|calculat|conversion)|score calculator|safe score|expected cut-?off"
+    # 28 Dec 2026: every daily cutoff article so far had made-up marks; the sourced page is neet-2026-expected-cutoff.html on neetsuccess.com
+    r"|expected marks|\bcut-?offs?\b"
     r"|\bbatch(?:es)? (?:fee|for|details)|best (?:online )?(?:batch|course|platform|app|institute|test series)", re.I)
 
 
@@ -41,7 +43,7 @@ NOT_IN_SYLLABUS = re.compile(
     r"apoptosis|programmed cell death|animal behavio|ethology|imprinting|classical conditioning|operant conditioning"
     r"|surface chemistry|adsorption|colloid|solid state|crystal (?:system|lattice|defect)|unit cell|states of matter|gaseous state"
     r"|\bs[- ]block|alkali(?:ne)? (?:earth )?metal|polymers?\b|everyday life|metallurg|isolation of elements|environmental chem"
-    r"|digestion|digestive|alimentary|mineral nutrition|nitrogen (?:cycle|fixation)|transport in plants|transpiration|water potential|translocation in plants"
+    r"|digestion|digestive|stomach|intestin|gastric|peristalsis|alimentary|mineral nutrition|nitrogen (?:cycle|fixation)|transport in plants|transpiration|water potential|translocation in plants"
     r"|asexual|vegetative propagation|reproduction in organisms|animal husbandry|poultry|fisher(?:y|ies)|apiculture|bee-?keeping|plant breeding"
     r"|tissue culture|single cell protein|food production|environmental issues|pollution|greenhouse effect|ozone (?:layer|depletion)|thermoregulation"
     r"|photomorphogen|phytochrome|photoperiod|vernali[sz]|etiolat|\bdental\b|oral health|\bteeth\b|\btooth\b"
@@ -61,7 +63,7 @@ SITE_FOCUS = {
     "neet2028.org": "students writing NEET in 2028 (now in Class 11): building strong basics early, Class 11 chapters, habits and long-term planning",
     "neetsuccess.com": "scoring strategy: time management in the exam, avoiding silly mistakes, how toppers-style revision works, mock test analysis, last-month plans",
     "neetexam.org": "facts about the NEET exam itself: pattern, marking scheme, chapter weightage, previous-year question trends and high-yield question practice",
-    "neetgov.com": "getting a government medical college seat: state-wise cutoffs, counselling rounds, quotas, fees, bonds and college choices",
+    "neetgov.com": "getting a government medical college seat: counselling rounds, quotas, fees, bonds and college choices",
 }
 OTHER_SITES = [d for d in SITE_FOCUS]
 
