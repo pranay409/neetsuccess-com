@@ -11,6 +11,7 @@ NEETSuccess.com is run by Padhle (https://padhle.in), an online coaching company
 
 ## All Articles
 
+- [Concentration Cell Numericals for NEET: Nernst Equation and Common Mistakes](https://neetsuccess.com/concentration-cell-numericals-for-neet-nernst-equation-and-common-mist.html): Master concentration cell numericals and Nernst equation for NEET Chemistry with solved examples and common mistakes.
 - [Concentration Equilibria and Solubility Products for NEET: Ksp Numericals and Common Mistakes](https://neetsuccess.com/concentration-equilibria-and-solubility-products-for-neet-ksp-numerica.html): Master Ksp numericals, concentration equilibria, and solubility products for NEET Chemistry. Learn real examples, solve problems in one minute, avoid 4 common mistakes.
 - [Concentration Cells and EMF Calculations for NEET: Common Numerical Mistakes](https://neetsuccess.com/concentration-cells-and-emf-calculations-for-neet-common-numerical-mis.html): Master concentration cells and EMF calculations for NEET Chemistry. Avoid common numerical mistakes in electrochemistry with NCERT-grounded strategies.
 - [Capacitors and Dielectrics for NEET: Energy, Charge and Numerical Traps](https://neetsuccess.com/capacitors-and-dielectrics-for-neet-energy-charge-and-numerical-traps.html): Master capacitors and dielectrics for NEET: energy formulas, charge storage, dielectric effects, and common numerical mistakes explained.
