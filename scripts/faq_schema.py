@@ -34,7 +34,7 @@ def add_faq_schema(page):
     items, seen = [], set()
     for m in Q_RE.finditer(page):
         q, a = _text(m.group("q")), _text(m.group("a"))
-        if len(a) < 30 or q.lower() in seen or (ADVERT.search(q) and re.search(r"padhle|aim720|guidance|mentor", a, re.I)):
+        if len(a) < 30 or q.lower() in seen or (ADVERT.search(q) and re.search(r"padhle|aim720|guidance|mentor|our own course", a, re.I)):
             continue
         seen.add(q.lower())
         items.append({"@type": "Question", "name": q,
