@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master Ksp calculation MCQ traps: avoid equilibrium shifts, unit confusion, and salt-type mistakes in solubility product questions.">
+    <title>Concentration Equilibria MCQ Traps: Solubility Product Mistakes Under Time Pressure | NEETSuccess</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        nav {
+            background: #fff;
+            border-bottom: 1px solid #eee;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            text-decoration: none;
+            color: #0C1B33;
+            font-weight: 500;
+            font-size: 0.95rem;
+            margin-left: 2rem;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #1A2F52;
+        }
+        nav .logo {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #0C1B33;
+        }
+        .hero {
+            background: linear-gradient(135deg, #0C1B33 0%, #1A2F52 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        .hero .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .subject-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        .hero .date {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        article {
+            padding: 3rem 2rem;
+        }
+        article .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: #0C1B33;
+        }
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: #1A2F52;
+        }
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        .highlight-box {
+            background: #FFF6E0;
+            border-left: 4px solid #E8A020;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 4px;
+        }
+        .highlight-box strong {
+            color: #E8A020;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 2rem 0;
+            background: white;
+        }
+        table th,
+        table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        table thead {
+            background: #f5f5f5;
+            font-weight: 600;
+        }
+        table tr:nth-child(even) {
+            background: #fafafa;
+        }
+        .cta-box {
+            background: #0C1B33;
+            color: white;
+            padding: 2rem;
+            margin: 3rem 0;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .cta-box h3 {
+            color: white;
+            margin-top: 0;
+        }
+        .cta-box a {
+            display: inline-block;
+            background: #E8A020;
+            color: #0C1B33;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: background 0.3s ease;
+        }
+        .cta-box a:hover {
+            background: #d9931a;
+        }
+        footer {
+            background: #f5f5f5;
+            padding: 2rem;
+            text-align: center;
+            border-top: 1px solid #eee;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        footer .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+    </style>
+<link rel="canonical" href="https://neetsuccess.com/concentration-equilibria-mcq-traps-solubility-product-mistakes-under-t.html">
+<meta property="og:title" content="Concentration Equilibria MCQ Traps: Solubility Product Mistakes Under Time Pressure">
+<meta property="og:description" content="Master Ksp calculation MCQ traps: avoid equilibrium shifts, unit confusion, and salt-type mistakes in solubility product questions.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://neetsuccess.com/concentration-equilibria-mcq-traps-solubility-product-mistakes-under-t.html">
+<meta property="og:site_name" content="NEETSuccess">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Concentration Equilibria MCQ Traps: Solubility Product Mistakes Under Time Pressure">
+<meta name="twitter:description" content="Master Ksp calculation MCQ traps: avoid equilibrium shifts, unit confusion, and salt-type mistakes in solubility product questions.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Concentration Equilibria MCQ Traps: Solubility Product Mistakes Under Time Pressure", "description": "Master Ksp calculation MCQ traps: avoid equilibrium shifts, unit confusion, and salt-type mistakes in solubility product questions.", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "publisher": {"@type": "Organization", "name": "NEETSuccess", "url": "https://neetsuccess.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://neetsuccess.com/concentration-equilibria-mcq-traps-solubility-product-mistakes-under-t.html"}, "articleSection": "Chemistry"}</script>
+<script type="application/ld+json" id="padhle-faq-schema">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I know when to use s vs. s×2 vs. s×3 for ion concentrations?", "acceptedAnswer": {"@type": "Answer", "text": "Write out the dissolution equation first. For example, Ca 3 (PO 4 ) 2 → 3 Ca 2+ + 2 PO 4 3− . If s moles of Ca 3 (PO 4 ) 2 dissolve, then [Ca 2+ ] = 3s and [PO 4 3− ] = 2s. The coefficient in front of each ion is the multiplier applied to s."}}, {"@type": "Question", "name": "What if the question mentions solubility in the presence of a common ion but does not state the common ion concentration explicitly?", "acceptedAnswer": {"@type": "Answer", "text": "Read the stem twice. The common ion concentration is usually embedded in a phrase like \"in a 0.1 M NaCl solution\" or \"in a buffer of pH 4.\" If truly not stated, the question may be incomplete or you may need to assume that the common ion concentration is so large that it dominates (simplifying the problem). In an MCQ, all information needed to solve the problem is present; re-read before concluding it is missing."}}, {"@type": "Question", "name": "Can I use Ksp to predict the colour change in an indicator or the order of precipitation when multiple salts precipitate together?", "acceptedAnswer": {"@type": "Answer", "text": "K sp tells you whether a salt precipitates at a given ion concentration, but the order of precipitation when multiple salts compete depends on comparing K sp values after converting to solubility (or by calculating which salt reaches its K sp first as you add a reagent). Colour changes and other properties require knowledge from the substance's chemistry, not just K sp . These topics are covered in the Equilibrium chapter and the chapters on specific compounds (such as halogens or transition metals) in NCERT."}}]}</script>
+</head>
+<body>
+<!-- padhle-insta-top --><div style="background:linear-gradient(90deg,#962FBF,#D62976,#FA7E1E);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;line-height:1.4;text-align:center;padding:8px 12px"><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#fff;text-decoration:none;font-weight:600">&#128247; Follow @neetchanakya on Instagram</a><span style="opacity:.7"> &nbsp;·&nbsp; </span><a href="/ig/" style="color:#fff;text-decoration:underline">Reel notes</a></div><div style="max-width:800px;margin:20px auto 0;padding:0 24px;font-family:-apple-system,sans-serif;font-size:0.88rem;color:#6b7280;">By <a href="https://neet.padhle.in" style="color:#E8A020;text-decoration:none;font-weight:600;">Rohan Verma</a> &middot; 📅 December 31, 2026</div>
+    <nav>
+        <div class="container">
+            <div class="logo">NEETSuccess</div>
+            <div>
+                <a href="/strategy.html">Strategy</a>
+                <a href="/motivation.html">Motivation</a>
+                <a href="/best-neet-coaching-2025.html">Coaching</a>
+                <a href="/resources.html">Resources</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="subject-badge">Chemistry</div>
+            <h1>Concentration Equilibria MCQ Traps: Solubility Product Mistakes Under Time Pressure</h1>
+            <div class="date">December 31, 2026</div>
+        </div>
+    </section>
+
+    <article>
+        <div class="container">
+            <p>
+                Solubility product (K<sub>sp</sub>) questions form a cornerstone of NEET Chemistry, particularly within the <strong>Equilibrium</strong> chapter. With only 180 minutes to answer 180 questions—averaging one minute per question—a single calculation error or conceptual mix-up on a Ksp MCQ can cost 1 mark in a highly competitive exam. The challenge is not whether you know what K<sub>sp</sub> is; it is whether you can apply it correctly under time pressure and avoid the traps that MCQ designers place into every option.
+            </p>
+
+            <h2>Why Ksp Questions Trip Up Strong Students</h2>
+            <p>
+                Students who understand Ksp in a classroom setting often stumble during the MCQ because they fall into one of several predictable traps. Under time pressure, the mind reaches for the fastest calculation path—which is often the wrong one. The most common mistakes include confusing the relationship between solubility (s) and Ksp, mixing up the stoichiometry for different salt types, overlooking the effect of common ions, and misreading whether a salt will precipitate or dissolve.
+            </p>
+            <p>
+                Every wrong answer in NEET costs 1 mark, making a blind guess on a Ksp question roughly a break-even gamble. But if you recognize the trap before you mark your answer, you avoid the loss. This article walks through the real MCQ patterns, the hidden assumptions in question stems, and the calculation shortcuts that lead directly into the examiner's trap.
+            </p>
+
+            <h2>The Stoichiometry Trap: 1:1, 1:2, and 2:3 Salts</h2>
+            <p>
+                The first and most frequent trap involves the relationship between solubility (s, in mol/L) and Ksp. This relationship changes depending on how many ions the salt produces. Many students memorize K<sub>sp</sub> = s<sup>2</sup> and apply it to every salt—a fatal error under time pressure.
+            </p>
+            <p>
+                For a salt of type AB (e.g., AgCl):
+                <br>K<sub>sp</sub> = [A<sup>+</sup>][B<sup>−</sup>] = s × s = s<sup>2</sup>
+                <br><br>
+                For a salt of type AB<sub>2</sub> (e.g., CaF<sub>2</sub>):
+                <br>If solubility is s, then [Ca<sup>2+</sup>] = s and [F<sup>−</sup>] = 2s
+                <br>K<sub>sp</sub> = s(2s)<sup>2</sup> = 4s<sup>3</sup> (not s<sup>2</sup>!)
+                <br><br>
+                For a salt of type A<sub>2</sub>B<sub>3</sub> (e.g., Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>):
+                <br>If solubility is s, then [Ca<sup>2+</sup>] = 3s and [PO<sub>4</sub><sup>3−</sup>] = 2s
+                <br>K<sub>sp</sub> = (3s)<sup>3</sup>(2s)<sup>2</sup> = 108s<sup>5</sup>
+            </p>
+            <p>
+                The trap: an MCQ gives you K<sub>sp</sub> for CaF<sub>2</sub> and asks for solubility. If you use s<sup>2</sup>, you get a wrong answer that often appears in the options. The examiner knows you have memorized one formula without understanding the stoichiometry. Use the power rule: for A<sub>m</sub>B<sub>n</sub>, K<sub>sp</sub> = (m·s)<sup>m</sup> × (n·s)<sup>n</sup>.
+            </p>
+
+            <div class="highlight-box">
+                <strong>Key Tip:</strong> Before calculating, identify the salt type (AB, AB<sub>2</sub>, A<sub>2</sub>B<sub>3</sub>, etc.). Write down the ion concentrations in terms of s. Then build K<sub>sp</sub> from scratch every time—do not reuse a formula from memory.
+            </div>
+
+            <h2>Comparing Solubility Across Different Salt Types: A Direct Comparison Trap</h2>
+            <p>
+                An MCQ often presents K<sub>sp</sub> values for two different salts and asks which is more soluble. The trap is to compare K<sub>sp</sub> numbers directly without converting to actual solubility (s).
+            </p>
+            <p>
+                Example: Given K<sub>sp</sub>(AgCl) = 1.8 × 10<sup>−10</sup> and K<sub>sp</sub>(CaF<sub>2</sub>) = 3.4 × 10<sup>−11</sup>, which salt is more soluble?
+                <br><br>
+                AgCl: K<sub>sp</sub> = s<sup>2</sup> → 1.8 × 10<sup>−10</sup> = s<sup>2</sup> → s = 1.34 × 10<sup>−5</sup> mol/L
+                <br><br>
+                CaF<sub>2</sub>: K<sub>sp</sub> = 4s<sup>3</sup> → 3.4 × 10<sup>−11</sup> = 4s<sup>3</sup> → s = 2.06 × 10<sup>−4</sup> mol/L
+                <br><br>
+                CaF<sub>2</sub> is more soluble, even though its K<sub>sp</sub> is smaller. The trap is in the options: they may list 1.8 × 10<sup>−10</sup> &gt; 3.4 × 10<sup>−11</sup>, so AgCl is more soluble (wrong), or they may ask you to compare s values numerically without calculating them. Under one minute, the student who compares K<sub>sp</sub> numbers directly falls into the trap.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Salt Type</th>
+                        <th>General Formula</th>
+                        <th>K<sub>sp</sub> Expression</th>
+                        <th>Relationship: K<sub>sp</sub> and s</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>AB (AgCl)</td>
+                        <td>K<sub>sp</sub> = [A<sup>+</sup>][B<sup>−</sup>]</td>
+                        <td>s<sup>2</sup></td>
+                        <td>s = √(K<sub>sp</sub>)</td>
+                    </tr>
+                    <tr>
+                        <td>AB<sub>2</sub> (CaF<sub>2</sub>)</td>
+                        <td>K<sub>sp</sub> = [A<sup>2+</sup>][B<sup>−</sup>]<sup>2</sup></td>
+                        <td>4s<sup>3</sup></td>
+                        <td>s = ∛(K<sub>sp</sub>/4)</td>
+                    </tr>
+                    <tr>
+                        <td>A<sub>2</sub>B<sub>3</sub> (Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>)</td>
+                        <td>K<sub>sp</sub> = [A<sup>3+</sup>]<sup>3</sup>[B<sup>2−</sup>]<sup>2</sup></td>
+                        <td>108s<sup>5</sup></td>
+                        <td>s = ∜(K<sub>sp</sub>/108)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>The Common Ion Effect and Equilibrium Shift Trap</h2>
+            <p>
+                A second MCQ pattern asks: "If you add NaCl to a solution saturated with AgCl, what happens to the solubility of AgCl?" The correct answer is that solubility decreases. Under time pressure, students often confuse this with Le Chatelier's principle applied incorrectly, or they forget that K<sub>sp</sub> does not change—only the ion concentrations do.
+            </p>
+            <p>
+                The trap: the question stem may list a K<sub>sp</sub> value and then ask you to calculate the new solubility in the presence of a common ion. If you use the original K<sub>sp</sub> and forget to account for the added ion concentration, you will get a wrong answer. The numerical answer may still appear in the options because it matches a common mistake.
+            </p>
+            <p>
+                Example: AgCl has K<sub>sp</sub> = 1.8 × 10<sup>−10</sup>. In pure water, s<sub>0</sub> = 1.34 × 10<sup>−5</sup> mol/L. Now, 0.1 M NaCl is added. The [Cl<sup>−</sup>] is now ≈ 0.1 M (from NaCl), so:
+                <br><br>
+                K<sub>sp</sub> = [Ag<sup>+</sup>][Cl<sup>−</sup>]
+                <br>1.8 × 10<sup>−10</sup> = s × 0.1
+                <br>s = 1.8 × 10<sup>−9</sup> mol/L
+                <br><br>
+                The solubility has dropped by a factor of about 7000. If an option says "solubility increases" or lists the original s<sub>0</sub>, it is a trap.
+            </p>
+
+            <h2>Precipitation and Q vs Ksp Trap</h2>
+            <p>
+                A third major trap involves the ion product Q and when a salt will precipitate. The rule is simple: if Q &gt; K<sub>sp</sub>, precipitation occurs; if Q &lt; K<sub>sp</sub>, the salt remains dissolved; if Q = K<sub>sp</sub>, the solution is saturated (equilibrium). Yet under time pressure, students mix up Q and K<sub>sp</sub>, or they forget to calculate Q correctly from the given concentrations.
+            </p>
+            <p>
+                Example: Given [Ag<sup>+</sup>] = 1 × 10<sup>−6</sup> M, [Cl<sup>−</sup>] = 1 × 10<sup>−5</sup> M, and K<sub>sp</sub>(AgCl) = 1.8 × 10<sup>−10</sup>, will AgCl precipitate?
+                <br><br>
+                Q = (1 × 10<sup>−6</sup>)(1 × 10<sup>−5</sup>) = 1 × 10<sup>−11</sup>
+                <br>K<sub>sp</sub> = 1.8 × 10<sup>−10</sup>
+                <br>Since Q &lt; K<sub>sp</sub>, no precipitation occurs.
+                <br><br>
+                The trap: the question may ask, "Will a precipitate form?" and list options like "Yes, because [Ag<sup>+</sup>] is very low" (plays on confusion between concentration and reaction rate) or "Yes, because Q &lt; K<sub>sp</sub>" (reverses the rule). The only correct option is "No, because Q &lt; K<sub>sp</sub>."
+            </p>
+
+            <h2>Unit and Magnitude Traps Under Time Pressure</h2>
+            <p>
+                Because the NEET exam does not allow calculators, Ksp questions often use numbers that simplify nicely. However, examiners sometimes include an option with an off-by-one-power error (e.g., 10<sup>−9</sup> instead of 10<sup>−10</sup>) or a unit trap (asking for solubility in g/L instead of mol/L). Under one minute per question, students rush through the calculation and mark the first answer that "looks right."
+            </p>
+            <p>
+                The fix: always write down the units alongside your numbers. If a K<sub>sp</sub> value is given in units of mol<sup>2</sup>/L<sup>2</sup> for a 1:1 salt, verify this matches the stoichiometry. If the question asks for solubility in g/L but K<sub>sp</sub> is in mol/L, you must convert using molar mass—this extra step is where the trap lives.
+            </p>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <h3>How do I know when to use s vs. s×2 vs. s×3 for ion concentrations?</h3>
+            <p>
+                Write out the dissolution equation first. For example, Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> → 3 Ca<sup>2+</sup> + 2 PO<sub>4</sub><sup>3−</sup>. If s moles of Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> dissolve, then [Ca<sup>2+</sup>] = 3s and [PO<sub>4</sub><sup>3−</sup>] = 2s. The coefficient in front of each ion is the multiplier applied to s.
+            </p>
+
+            <h3>Can I compare K<sub>sp</sub> values directly to decide which salt is more soluble?</h3>
+            <p>
+                No. You can only compare K<sub>sp</sub> values directly if the salts have the same type (both 1:1, both 1:2, etc.). Otherwise, convert K<sub>sp</sub> to actual solubility s using the formula specific to that salt type, then compare the s values numerically.
+            </p>
+
+            <h3>If the question does not give a K<sub>sp</sub> value, should I look it up from memory or skip the question?</h3>
+            <p>
+                NEET questions always provide the K<sub>sp</sub> value or enough information to calculate it. If a value is missing from the stem, re-read the question carefully—it may be hidden in a table, an earlier part, or the problem may expect you to reason qualitatively (e.g., "which salt is more soluble?") without exact numbers. If genuinely stuck, do not guess; move on and return if time allows.
+            </p>
+
+            <h3>What if the question mentions solubility in the presence of a common ion but does not state the common ion concentration explicitly?</h3>
+            <p>
+                Read the stem twice. The common ion concentration is usually embedded in a phrase like "in a 0.1 M NaCl solution" or "in a buffer of pH 4." If truly not stated, the question may be incomplete or you may need to assume that the common ion concentration is so large that it dominates (simplifying the problem). In an MCQ, all information needed to solve the problem is present; re-read before concluding it is missing.
+            </p>
+
+            <h3>Can I use Ksp to predict the colour change in an indicator or the order of precipitation when multiple salts precipitate together?</h3>
+            <p>
+                K<sub>sp</sub> tells you whether a salt precipitates at a given ion concentration, but the order of precipitation when multiple salts compete depends on comparing K<sub>sp</sub> values after converting to solubility (or by calculating which salt reaches its K<sub>sp</sub> first as you add a reagent). Colour changes and other properties require knowledge from the substance's chemistry, not just K<sub>sp</sub>. These topics are covered in the Equilibrium chapter and the chapters on specific compounds (such as halogens or transition metals) in NCERT.
+            </p>
+
+        </div>
+    </article>
+
+    <div class="cta-box" style="max-width: 900px; margin-left: auto; margin-right: auto; margin-top: 3rem;">
+        <h3>Master Equilibrium and All Concentration Concepts with Our Own Course</h3>
+        <p>Our own course, Padhle AIM720, provides two-way live classes, weekly mentor calls, daily doubt support, and weekly tests to build speed and accuracy under exam conditions. Perfect for tackling MCQ traps in the final weeks.</p>
+        <a href="https://neet.padhle.in">Explore Padhle AIM720</a>
+    </div>
+
+    <!-- padhle-related --><nav aria-label="Related articles" style="max-width:760px;margin:32px auto;padding:0 20px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><div style="font-size:18px;font-weight:700;margin-bottom:8px;color:#1F1F1F">Related articles</div><ul style="margin:0;padding-left:18px;font-size:16px;line-height:1.5"><li style="margin:6px 0"><a href="https://neetsuccess.com/concentration-cell-numericals-for-neet-nernst-equation-and-common-mist.html" style="color:#C2410C;text-decoration:none">Concentration Cell Numericals for NEET: Nernst Equation and Common Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/concentration-equilibria-and-solubility-products-for-neet-ksp-numerica.html" style="color:#C2410C;text-decoration:none">Concentration Equilibria and Solubility Products for NEET: Ksp Numericals and Common Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/concentration-cells-and-emf-calculations-for-neet-common-numerical-mis.html" style="color:#C2410C;text-decoration:none">Concentration Cells and EMF Calculations for NEET: Common Numerical Mistakes</a></li><li style="margin:6px 0"><a href="https://neetsuccess.com/numerical-traps-in-bonding-and-molecular-structure-polarity-and-geomet.html" style="color:#C2410C;text-decoration:none">Numerical Traps in Bonding and Molecular Structure: Polarity and Geometry Mistakes</a></li></ul></nav>
+<!-- padhle-insta --><div style="max-width:760px;margin:24px auto;padding:14px 18px;border-radius:12px;background:#fff;border:1px solid #F1E3D6;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box"><span style="font-size:15px;color:#1F1F1F">Short NEET reels by <b>NEET Chanakya</b> on Instagram</span><span><a href="https://www.instagram.com/neetchanakya/" rel="me" style="color:#C2410C;font-weight:600;text-decoration:none;margin-right:14px">Follow @neetchanakya</a><a href="/ig/" style="color:#C2410C;font-weight:600;text-decoration:none">Reel notes</a></span></div>
+<footer>
+        <div class="container">
+            <p>NEETSuccess.com is run by Padhle, an online coaching company. It is not an official NTA or government website.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+<!-- padhle-tracker --><script>(function(){var E="https://padhle-blog-tracker.lovable.app/api/public/track";var s=location.hostname.replace(/^www\./,"");var v="anon";try{v=localStorage.getItem("pt_vid");if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("pt_vid",v)}}catch(e){}function send(d){d.site=s;d.path=location.pathname;d.visitor_id=v;d.referrer=document.referrer||"";var b=JSON.stringify(d);try{if(navigator.sendBeacon&&navigator.sendBeacon(E,b))return}catch(e){}try{fetch(E,{method:"POST",body:b,keepalive:true,headers:{"Content-Type":"text/plain"}})}catch(e){}}send({event:"view"});document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a&&/(^|\.)padhle\.in$/i.test(a.hostname)){send({event:"click",target:a.href})}},true)})();</script>
+</body>
+</html>
