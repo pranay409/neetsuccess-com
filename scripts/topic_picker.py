@@ -118,6 +118,12 @@ CHAPTER_WORDS = [
     "vaccin", "antibod", "equations of motion", "projectile",
     # 27 Dec 2026: ethers (neet2027) and phenols (neet2028) went out on the same morning
     "phenol", "stereo", "chiral", "enantiomer", "puberty", "adolescen", "menstrua", "dielectric", "epitheli",
+    # 30 Dec 2026: words that let repeats through (concentration cells on 28 + 30 Dec at neetsuccess)
+    "concentration cell", "nernst", "emf", "galvanic", "alkyl halide", "nucleophilic substitution", "stoichiometr", "limiting reagent", "ligand", "solubility", "ksp", "equilibria",
+    "excret", "kidney", "osmoregul", "doppler", "beats", "organ pipe", "quantum number", "atomic structure", "bohr", "colligative", "elasticity", "viscosity", "surface tension",
+    "heat transfer", "kinetic theory", "population", "energy flow", "taxonomy", "protist", "fungi", "algae", "phyla", "animal kingdom", "plant kingdom", "contracepti", "reproductive health",
+    "resonance", "inductive effect", "salt analysis", "titration", "purification", "interference", "diffraction", "lenses", "mirrors", "logic gate", "diode", "harmonic", "friction", "simple harmonic",
+    "merit list", "tie-break",
 ]
 # Different words for the same chapter (15 Dec 2026: neetaspirant "Prokaryotic vs Eukaryotic
 # Cells" and neetexam "Cell Structure: Organelles" went out on the same morning).
@@ -142,7 +148,41 @@ SAME_CHAPTER = {"bonding": "chemical bonding", "respiratory quotient": "respirat
                 "acid-base": "ionic equilibrium", "buffer": "ionic equilibrium", "vaccin": "immun", "antibod": "immun",
                 "equations of motion": "kinematic", "projectile": "kinematic",
                 "phenol": "alcohol", "stereo": "isomer", "chiral": "isomer", "enantiomer": "isomer", "puberty": "reproduct",
-                "adolescen": "reproduct", "menstrua": "reproduct", "gametogenesis": "reproduct", "dielectric": "capacitor", "epitheli": "tissue"}
+                "adolescen": "reproduct", "menstrua": "reproduct", "gametogenesis": "reproduct", "dielectric": "capacitor", "epitheli": "tissue",
+                "concentration cell": "electrochemi", "nernst": "electrochemi", "emf": "electrochemi", "galvanic": "electrochemi",
+                "alkyl halide": "haloalkane", "nucleophilic substitution": "haloalkane", "stoichiometr": "mole concept", "limiting reagent": "mole concept",
+                "ligand": "coordination", "coordination compound": "coordination", "solubility": "ionic equilibrium", "ksp": "ionic equilibrium", "equilibria": "ionic equilibrium",
+                "excret": "excretion", "kidney": "excretion", "osmoregul": "excretion", "doppler": "waves", "beats": "waves", "organ pipe": "waves",
+                "bohr": "atoms", "viscosity": "fluid", "surface tension": "fluid", "heat transfer": "thermal", "energy flow": "ecosystem", "taxonomy": "taxonom",
+                "protist": "kingdom", "fungi": "kingdom", "algae": "kingdom", "phyla": "kingdom", "animal kingdom": "kingdom", "plant kingdom": "kingdom",
+                "contracepti": "reproduct", "reproductive health": "reproduct", "interference": "optics", "diffraction": "optics", "lenses": "optics", "mirrors": "optics",
+                "logic gate": "semiconductor", "diode": "semiconductor", "harmonic": "oscillation", "simple harmonic": "oscillation", "friction": "laws of motion",
+                "photoelectric": "dual nature", "photon": "dual nature"}
+
+
+# 30 Dec 2026: neetaspirant ran out of tries because Claude kept proposing taken chapters. Give it the free ones.
+SYLLABUS_CHAPTERS = [
+    "Units and Measurement", "Kinematics: Motion in a Plane", "Laws of Motion and Friction", "Work Energy and Power", "Rotational Motion", "Gravitation",
+    "Mechanical Properties of Solids: Elasticity", "Fluid Mechanics: Viscosity and Surface Tension", "Thermal Properties and Heat Transfer", "Thermodynamics",
+    "Kinetic Theory of Gases", "Oscillations: Simple Harmonic Motion", "Waves: Standing Waves and Beats", "Electrostatics", "Capacitors", "Current Electricity", "Magnetism and Moving Charges",
+    "Electromagnetic Induction", "Alternating Current", "Electromagnetic Waves", "Ray Optics and Optical Instruments", "Wave Optics: Interference and Diffraction",
+    "Photoelectric Effect and Dual Nature", "Atoms: Bohr Model", "Nuclei: Mass Defect and Binding Energy", "Semiconductor Diodes and Logic Gates",
+    "Mole Concept", "Atomic Structure and Quantum Numbers", "Chemical Bonding", "Thermochemistry", "Solutions and Colligative Properties", "Chemical Equilibrium", "Ionic Equilibrium",
+    "Redox Reactions", "Electrochemistry", "Chemical Kinetics", "Periodic Table Trends", "p-Block Elements", "d-Block and f-Block Elements", "Coordination Compounds",
+    "Purification and Analysis of Organic Compounds", "Organic Chemistry Basics: Inductive Effect and Resonance", "Isomerism", "Hydrocarbons", "Haloalkanes and Haloarenes", "Alcohols, Phenols and Ethers",
+    "Aldehydes, Ketones and Carboxylic Acids", "Amines", "Practical Chemistry: Salt Analysis and Titration",
+    "Diversity in the Living World: Taxonomy", "Biological Classification: Kingdoms Monera, Protista, Fungi", "Plant Kingdom: Algae to Angiosperms", "Animal Kingdom: Phyla and Features",
+    "Morphology of Flowering Plants", "Anatomy of Flowering Plants", "Structural Organisation in Animals: Frog", "Cell Structure", "Biomolecules and Enzymes", "Cell Cycle and Cell Division",
+    "Photosynthesis", "Respiration in Plants", "Plant Growth and Development", "Breathing and Exchange of Gases", "Body Fluids and Circulation", "Excretory Products",
+    "Locomotion and Movement", "Neural Control", "Chemical Coordination: Hormones", "Sexual Reproduction in Flowering Plants", "Human Reproduction", "Reproductive Health",
+    "Principles of Inheritance", "Molecular Basis of Inheritance", "Evolution", "Human Health and Disease", "Microbes in Human Welfare",
+    "Biotechnology: Principles and Processes", "Biotechnology Applications", "Organisms and Populations", "Ecosystem: Energy Flow", "Biodiversity and Conservation",
+]
+
+
+def free_chapters(taken):
+    """Official-syllabus chapters that no NEET site covered in its latest posts."""
+    return [c for c in SYLLABUS_CHAPTERS if not (_chapters(c) & taken)]
 
 
 def _chapters(title):
@@ -239,9 +279,12 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
     # 27 Dec 2026: neetaspirant failed after 5 rejected ideas. Tell Claude the taken chapters first, allow
     # more tries, and keep a repeat-chapter title in reserve so a day is never lost.
     taken = sorted(set().union(set(), *[_chapters(o) for o in others + own_recent_titles()]))
+    free = free_chapters(set(taken))
+    if free and "neetgov" not in domain:  # neetgov writes about admissions, not chapters
+        prompt += "\n\nChapters that are free today. The title must be about one of these: " + "; ".join(free) + "."
     if taken:
         prompt += "\n\nThese chapters were covered in the last days and will be rejected: " + ", ".join(taken) + ". Pick another chapter."
-    reserve = None
+    reserve = last = None
     for attempt in range(9):
         msg = client.messages.create(
             model=MODEL, max_tokens=200,
@@ -275,17 +318,19 @@ Reply with JSON only: {{"title": "...", "subject": "..."}}"""
         subject = data.get("subject") or (subjects[0] if subjects else "Strategy")
         clash = _chapters(title) & set().union(*[_chapters(o) for o in others]) if others else set()
         if clash:
-            reserve = reserve or (title, subject)
+            if not (_chapters(title) & set().union(set(), *[_chapters(o) for o in own_recent_titles()])):
+                reserve = reserve or (title, subject)  # a sister-site repeat is the smaller evil, so it may be used last
             print(f"Rejected '{title}': sister site covered {', '.join(sorted(clash))} recently.")
             prompt += f"\n\nDo not use '{title}': that chapter ({', '.join(sorted(clash))}) was just covered on a sister site. Pick a different chapter."
             continue
         own = _chapters(title) & set().union(set(), *[_chapters(o) for o in own_recent_titles()])
         if own:  # this site wrote the same chapter in its last 20 posts
-            reserve = reserve or (title, subject)
+            last = last or (title, subject)
             print(f"Rejected '{title}': this site covered {', '.join(sorted(own))} recently.")
             prompt += f"\n\nDo not use '{title}': this site already wrote about {', '.join(sorted(own))} recently. Pick a different chapter."
             continue
         return title, subject
+    reserve = reserve or last
     if reserve:
         print(f"Using reserve title '{reserve[0]}' (its chapter was covered recently).")
         return reserve
