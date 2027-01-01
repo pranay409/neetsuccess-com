@@ -11,6 +11,7 @@ NEETSuccess.com is run by Padhle (https://padhle.in), an online coaching company
 
 ## All Articles
 
+- [Kinetic Theory of Gases for NEET: Numerical Traps in Pressure and Temperature](https://neetsuccess.com/kinetic-theory-of-gases-for-neet-numerical-traps-in-pressure-and-tempe.html): Master kinetic theory pressure & temperature traps for NEET. Learn how to avoid common numerical mistakes & secure full marks in Physics.
 - [General Organic Chemistry for NEET: Reaction Mechanisms and MCQ Traps](https://neetsuccess.com/general-organic-chemistry-for-neet-reaction-mechanisms-and-mcq-traps.html): Master organic chemistry reaction mechanisms and MCQ traps for NEET. NCERT-based strategies to avoid common mistakes and score higher.
 - [Concentration Equilibria MCQ Traps: Solubility Product Mistakes Under Time Pressure](https://neetsuccess.com/concentration-equilibria-mcq-traps-solubility-product-mistakes-under-t.html): Master Ksp calculation MCQ traps: avoid equilibrium shifts, unit confusion, and salt-type mistakes in solubility product questions.
 - [Concentration Cell Numericals for NEET: Nernst Equation and Common Mistakes](https://neetsuccess.com/concentration-cell-numericals-for-neet-nernst-equation-and-common-mist.html): Master concentration cell numericals and Nernst equation for NEET Chemistry with solved examples and common mistakes.
