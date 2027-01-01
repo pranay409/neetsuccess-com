@@ -16,7 +16,7 @@ import sys
 _LEAK = re.compile(
     r"\bhmm\b|\blet me (?:re-?calculate|recheck|redo|try|just|check|fix|correct|rewrite|use a simpler|assume)"
     r"|\bI(?:'ve| have)? (?:made|introduced) (?:a|an) (?:\w+ )?(?:error|mistake)|as I(?:'ve| have) written it"
-    r"|\bI need to (?:recalculate|recheck|redo)|\bwait,? (?:no|that|let|actually)\b|still (?:messy|not clean)", re.I)
+    r"|\bI need to (?:recalculate|recheck|redo)|\bwait,? (?:no|that|let|actually)\b|\bwait\s*[—–-]|still (?:messy|not clean)", re.I)
 
 MAX_TOKENS = 16000
 

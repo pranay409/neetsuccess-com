@@ -29,7 +29,7 @@ BLOCKED_TOPIC = re.compile(
     r"\bcoaching\b|\bvs\.? (?:allen|aakash|pw|physics wallah|unacademy|vedantu|byju|padhle)"
     r"|aim720|yodd?ha|vijay batch|\bpadhle\b|\ballen\b|\baakash\b|unacademy|vedantu|physics wallah|\bbyju"
     # 22 Dec 2026: neetgov wrote wrong facts on these two (ranks are not made from percentiles; PwD seats are not supernumerary)
-    r"|supernumerary|marks? (?:to|vs\.?) rank|rank (?:predict|calculat|conversion)|score calculator|safe score|expected cut-?off"
+    r"|stalling|tactics|supernumerary|marks? (?:to|vs\.?) rank|rank (?:predict|calculat|conversion)|score calculator|safe score|expected cut-?off"
     # 28 Dec 2026: every daily cutoff article so far had made-up marks; the sourced page is neet-2026-expected-cutoff.html on neetsuccess.com
     r"|expected marks|\bcut-?offs?\b"
     r"|\bbatch(?:es)? (?:fee|for|details)|best (?:online )?(?:batch|course|platform|app|institute|test series)", re.I)
@@ -123,6 +123,8 @@ CHAPTER_WORDS = [
     "excret", "kidney", "osmoregul", "doppler", "beats", "organ pipe", "quantum number", "atomic structure", "bohr", "colligative", "elasticity", "viscosity", "surface tension",
     "heat transfer", "kinetic theory", "population", "energy flow", "taxonomy", "protist", "fungi", "algae", "phyla", "animal kingdom", "plant kingdom", "contracepti", "reproductive health",
     "resonance", "inductive effect", "salt analysis", "titration", "purification", "interference", "diffraction", "lenses", "mirrors", "logic gate", "diode", "harmonic", "friction", "simple harmonic",
+    "ketone", "carbonyl", "cyanohydrin", "cytoplasm", "cell inclusion", "lysosom", "golgi", "transition metal", "oxidation state", "escape velocity", "gravitational",
+    "muscular", "sliding filament", "ventilation", "gas exchange", "hydrolysis", "reaction mechanism",
     "merit list", "tie-break",
 ]
 # Different words for the same chapter (15 Dec 2026: neetaspirant "Prokaryotic vs Eukaryotic
@@ -157,7 +159,12 @@ SAME_CHAPTER = {"bonding": "chemical bonding", "respiratory quotient": "respirat
                 "protist": "kingdom", "fungi": "kingdom", "algae": "kingdom", "phyla": "kingdom", "animal kingdom": "kingdom", "plant kingdom": "kingdom",
                 "contracepti": "reproduct", "reproductive health": "reproduct", "interference": "optics", "diffraction": "optics", "lenses": "optics", "mirrors": "optics",
                 "logic gate": "semiconductor", "diode": "semiconductor", "harmonic": "oscillation", "simple harmonic": "oscillation", "friction": "laws of motion",
-                "photoelectric": "dual nature", "photon": "dual nature"}
+                "photoelectric": "dual nature", "photon": "dual nature",
+                # 1 Jan 2027: neetdropper wrote ketones 3 days after aldehydes; neetaspirant wrote organelles a day after neetdropper
+                "ketone": "aldehyde", "carbonyl": "aldehyde", "cyanohydrin": "aldehyde", "cytoplasm": "cell structure", "cell inclusion": "cell structure",
+                "lysosom": "cell structure", "golgi": "cell structure", "transition metal": "d-block", "oxidation state": "d-block", "escape velocity": "gravitation",
+                "gravitational": "gravitation", "muscular": "locomotion", "sliding filament": "locomotion", "ventilation": "breathing", "gas exchange": "breathing",
+                "hydrolysis": "ionic equilibrium", "reaction mechanism": "organic chemistry basics"}
 
 
 # 30 Dec 2026: neetaspirant ran out of tries because Claude kept proposing taken chapters. Give it the free ones.
